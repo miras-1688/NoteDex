@@ -9,6 +9,8 @@ NoteDex · 内置照片下载与归一化
 用法：python tools/fetch_photos.py [--force]
 """
 import io, json, os, sys, time, urllib.parse, urllib.request
+import numpy as np
+import cv2
 from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -20,8 +22,8 @@ os.makedirs(CACHE, exist_ok=True)
 
 UA = {"User-Agent": "NoteDexBuilder/1.0 (personal open-source project; github miras-1688)"}
 W, H = 640, 320
-BG = (244, 241, 234, 255)
-PAD_X, PAD_Y = 20, 20
+BG = (255, 255, 255, 255)
+PAD_X, PAD_Y = 22, 22
 
 def api(**params):
     params.setdefault("format", "json")
@@ -46,76 +48,190 @@ def _median(vals):
     vals = sorted(vals)
     return vals[len(vals) // 2] if vals else 0
 
-def autocrop_note(img):
-    """自动裁出纸币本体范围：以图片边缘像素的中位色作为背景估计，找与背景差异明显的区域的包围盒。
-    背景太花/找不到合理包围盒时返回 None（保持原图）。"""
-    rgb = img.convert("RGB")
-    sw = 220
-    if rgb.width > sw:
-        sh = max(1, round(rgb.height * sw / rgb.width))
-        small = rgb.resize((sw, sh), Image.BILINEAR)
-    else:
-        small = rgb
-    w, h = small.size
-    px = small.load()
-    # 背景色估计：四边像素
-    border = []
-    for x in range(w):
-        border.append(px[x, 0]); border.append(px[x, h - 1])
-    for y in range(1, h - 1):
-        border.append(px[0, y]); border.append(px[w - 1, y])
-    bg = (_median([c[0] for c in border]), _median([c[1] for c in border]), _median([c[2] for c in border]))
-    # 背景越均匀越可信
-    thr = 26
-    rows = [0] * h; cols = [0] * w
-    for y in range(h):
-        for x in range(w):
-            c = px[x, y]
-            if abs(c[0] - bg[0]) + abs(c[1] - bg[1]) + abs(c[2] - bg[2]) > thr:
-                rows[y] += 1; cols[x] += 1
-    def span(counts, need, n):
-        lo = next((i for i, v in enumerate(counts) if v >= need), None)
-        hi = next((i for i in range(n - 1, -1, -1) if counts[i] >= need), None)
-        return lo, hi
-    y0, y1 = span(rows, max(2, int(w * 0.06)), h)
-    x0, x1 = span(cols, max(2, int(h * 0.06)), w)
-    if y0 is None or x0 is None or y1 is None or x1 is None:
+
+def _order_pts(pts):
+    """四角排序：左上、右上、右下、左下"""
+    pts = np.array(pts, dtype=np.float32).reshape(4, 2)
+    s = pts.sum(axis=1)
+    d = np.diff(pts, axis=1).ravel()  # y - x
+    tl = pts[np.argmin(s)]; br = pts[np.argmax(s)]
+    tr = pts[np.argmin(d)]; bl = pts[np.argmax(d)]
+    out = np.array([tl, tr, br, bl], dtype=np.float32)
+    # 极端透视下按此规则排的边可能交叉，用面积符号兜底
+    def area2(q):
+        x = q[:, 0]; y = q[:, 1]
+        return abs(np.dot(x, np.roll(y, -1)) - np.dot(y, np.roll(x, -1))) / 2
+    if area2(out) < 1:
+        # 退化为按角度中心排序
+        c = pts.mean(axis=0)
+        ang = np.arctan2(pts[:, 1] - c[1], pts[:, 0] - c[0])
+        pts2 = pts[np.argsort(ang)]
+        out = np.array([pts2[0], pts2[1], pts2[2], pts2[3]], dtype=np.float32)
+    return out
+
+
+def find_note_quad(bgr):
+    """在照片里找纸币的四个角，返回原图坐标 4x2 或 None"""
+    h, w = bgr.shape[:2]
+    scale = 640.0 / max(w, h) if max(w, h) > 640 else 1.0
+    small = cv2.resize(bgr, None, fx=scale, fy=scale, interpolation=cv2.INTER_AREA) if scale != 1.0 else bgr
+    sh, sw = small.shape[:2]
+    border = np.concatenate([small[:2].reshape(-1, 3), small[-2:].reshape(-1, 3), small[:, :2].reshape(-1, 3), small[:, -2:].reshape(-1, 3)])
+    bg = np.median(border, axis=0).astype(np.float32)
+    dist = np.linalg.norm(small.astype(np.float32) - bg, axis=2)
+    fg = (dist > 26).astype(np.uint8) * 255
+    fg = cv2.morphologyEx(fg, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_RECT, (7, 7)), iterations=2)
+    fg = cv2.morphologyEx(fg, cv2.MORPH_OPEN, cv2.getStructuringElement(cv2.MORPH_RECT, (3, 3)))
+    cnts, _ = cv2.findContours(fg, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+    if not cnts:
         return None
-    bw, bh = x1 - x0 + 1, y1 - y0 + 1
-    if bw < w * 0.35 or bh < h * 0.25:
+    c = max(cnts, key=cv2.contourArea)
+    area = cv2.contourArea(c)
+    if area < sw * sh * 0.15:
+        return None
+    peri = cv2.arcLength(c, True)
+    quad = None
+    for eps in (0.015, 0.02, 0.03, 0.04, 0.05):
+        approx = cv2.approxPolyDP(c, eps * peri, True)
+        if len(approx) == 4 and cv2.isContourConvex(approx):
+            quad = approx.reshape(4, 2).astype(np.float32)
+            break
+    if quad is None:
+        quad = cv2.boxPoints(cv2.minAreaRect(c)).astype(np.float32)
+    return quad / scale
+
+
+def warp_note(bgr, quad):
+    """透视矫正：把四角拉成平直矩形，返回摆正的纸币 BGR 图或 None"""
+    q = _order_pts(quad)
+    tl, tr, br, bl = q
+    wa = np.linalg.norm(tr - tl); wb = np.linalg.norm(br - bl)
+    ha = np.linalg.norm(bl - tl); hb = np.linalg.norm(br - tr)
+    wlen = max(1.0, (wa + wb) / 2); hlen = max(1.0, (ha + hb) / 2)
+    ar = wlen / hlen
+    if ar < 0.35 or ar > 3.6:
+        return None
+    portrait = ar < 1.0
+    if portrait:
+        # 竖着拍的：旋转四角顺序成全横
+        q = np.array([bl, tl, tr, br], dtype=np.float32)
+        tl, tr, br, bl = q
+        wa = np.linalg.norm(tr - tl); wb = np.linalg.norm(br - bl)
+        ha = np.linalg.norm(bl - tl); hb = np.linalg.norm(br - tr)
+        wlen = max(1.0, (wa + wb) / 2); hlen = max(1.0, (ha + hb) / 2)
+        ar = wlen / hlen
+    if ar < 1.45 or ar > 3.4:
+        return None
+    out_w = min(1100, max(700, int(wlen)))
+    out_h = int(round(out_w / ar))
+    dst = np.array([[0, 0], [out_w - 1, 0], [out_w - 1, out_h - 1], [0, out_h - 1]], dtype=np.float32)
+    M = cv2.getPerspectiveTransform(q.astype(np.float32), dst)
+    warped = cv2.warpPerspective(bgr, M, (out_w, out_h), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
+    return warped
+
+
+def _content_box(w, h, pad_x=PAD_X, pad_y=PAD_Y):
+    return (W - pad_x * 2, H - pad_y * 2)
+
+
+def rectify_note(img, do_crop=True):
+    """输入任何含纸币的照片（PIL），输出：摆正、去背景、纯白底 640x320 的统一图片（PIL）。
+    找不到纸币四角时返回 None。"""
+    bgr = cv2.cvtColor(np.array(img.convert("RGB")), cv2.COLOR_RGB2BGR)
+    quad = find_note_quad(bgr)
+    warped = warp_note(bgr, quad) if quad is not None else None
+    if warped is not None:
+        # 校验：摆正后的四角应该仍是纸币本身；若某个角是近白的纯背景，说明四边形找偏了
+        hh, ww0 = warped.shape[:2]
+        ph, pw = max(4, hh // 10), max(4, ww0 // 10)
+        corners = [warped[:ph, :pw], warped[:ph, -pw:], warped[-ph:, :pw], warped[-ph:, -pw:]]
+        bad_corner = 0
+        for cp in corners:
+            g = cv2.cvtColor(cp, cv2.COLOR_BGR2GRAY).astype(np.float32)
+            if g.std() < 8 and g.mean() > 228:
+                bad_corner += 1
+        if bad_corner >= 2:
+            fb = _fallback_bbox(bgr)
+            if fb is not None:
+                warped = fb
+    if warped is None and not do_crop:
+        return None
+    if warped is None:
+        # 兜底：按整图（先按背景估计裁 bbox）当作平面纸币
+        bgr2 = _fallback_bbox(bgr)
+        if bgr2 is None:
+            return None
+        warped = bgr2
+    return compose_white(warped)
+
+
+def compose_white(warped):
+    """把（已摆正/已裁好的）纸币 BGR 图等比放进 640x320 纯白底画布，四周留统一白边"""
+    wh, ww = warped.shape[:2]
+    # 去掉最外圈可能残留的少量背景边
+    mx = max(2, int(ww * 0.008)); my = max(2, int(wh * 0.015))
+    core = warped[my:wh - my, mx:ww - mx]
+    ch, cw = core.shape[:2]
+    max_w, max_h = _content_box(cw, ch)
+    s = min(max_w / cw, max_h / ch)
+    nw, nh = max(1, round(cw * s)), max(1, round(ch * s))
+    interp = cv2.INTER_AREA if s < 1 else cv2.INTER_CUBIC
+    resized = cv2.resize(core, (nw, nh), interpolation=interp)
+    canvas = np.full((H, W, 3), 255, dtype=np.uint8)  # 纯白底
+    x = (W - nw) // 2; y = (H - nh) // 2
+    canvas[y:y + nh, x:x + nw] = resized
+    return Image.fromarray(cv2.cvtColor(canvas, cv2.COLOR_BGR2RGB))
+
+
+def normalize_bbox_only(img):
+    """不做透视矫正，只按背景裁 bbox 后放到白底（适用于本身就是平扫的图）"""
+    bgr = cv2.cvtColor(np.array(img.convert("RGB")), cv2.COLOR_RGB2BGR)
+    fb = _fallback_bbox(bgr)
+    if fb is None:
+        return normalize(img, do_crop=False)
+    return compose_white(fb)
+
+
+def _fallback_bbox(bgr):
+    """找不到四角时的兜底：按边缘背景色估计裁出前景包围盒（不矫正透视）"""
+    h, w = bgr.shape[:2]
+    scale = 480.0 / max(w, h) if max(w, h) > 480 else 1.0
+    small = cv2.resize(bgr, None, fx=scale, fy=scale, interpolation=cv2.INTER_AREA) if scale != 1.0 else bgr
+    sh, sw = small.shape[:2]
+    border = np.concatenate([small[:2].reshape(-1, 3), small[-2:].reshape(-1, 3), small[:, :2].reshape(-1, 3), small[:, -2:].reshape(-1, 3)])
+    bg = np.median(border, axis=0).astype(np.float32)
+    dist = np.linalg.norm(small.astype(np.float32) - bg, axis=2)
+    fg = (dist > 26)
+    rows = fg.sum(axis=1); cols = fg.sum(axis=0)
+    ys = np.where(rows > sw * 0.06)[0]; xs = np.where(cols > sh * 0.06)[0]
+    if len(xs) == 0 or len(ys) == 0:
+        return None
+    x0, x1, y0, y1 = xs[0], xs[-1] + 1, ys[0], ys[-1] + 1
+    bw, bh = x1 - x0, y1 - y0
+    if bw < sw * 0.3 or bh < sh * 0.2:
         return None
     ar = bw / max(1, bh)
     if ar < 1.3 or ar > 3.4:
         return None
-    # 纸币铺满整张图（贴边）时无需再裁
-    if bw >= w * 0.98 and bh >= h * 0.98:
-        return None
-    # 映射回原图坐标并留一点边
-    sx, sy = img.width / w, img.height / h
-    mx, my = bw * 0.015, bh * 0.02
-    box = (int(max(0, (x0 - mx) * sx)), int(max(0, (y0 - my) * sy)), int(min(img.width, (x1 + 1 + mx) * sx)), int(min(img.height, (y1 + 1 + my) * sy)))
-    if (box[2] - box[0]) < 300 or (box[3] - box[1]) < 120:
-        return None
-    return img.crop(box)
+    sx, sy = w / sw, h / sh
+    box = bgr[int(y0 * sy):int(y1 * sy), int(x0 * sx):int(x1 * sx)]
+    return box.copy() if box.size else None
+
 
 def normalize(img, do_crop=True):
-    img = img.convert("RGBA")
-    if do_crop:
-        try:
-            cropped = autocrop_note(img)
-            if cropped is not None:
-                img = cropped
-        except Exception:
-            pass
-    # 放到统一暖白底上：无论原图尺寸/留白如何，纸币本体都按同样的内容框（W-2PAD x H-2PAD）等比缩放居中
-    canvas = Image.new("RGBA", (W, H), BG)
+    """对外保留旧函数名：统一走“摆正 + 纯白底 640x320”管线；失败时退回白底居中缩放。"""
+    out = rectify_note(img, do_crop=do_crop)
+    if out is not None:
+        return out
+    # 兜底：原图整体缩小放白底
+    rgb = img.convert("RGB")
     max_w, max_h = W - PAD_X * 2, H - PAD_Y * 2
-    scale = min(max_w / img.width, max_h / img.height)
-    nw, nh = max(1, round(img.width * scale)), max(1, round(img.height * scale))
-    resized = img.resize((nw, nh), Image.LANCZOS)
-    x, y = (W - nw) // 2, (H - nh) // 2
-    canvas.alpha_composite(resized, (x, y))
-    return canvas.convert("RGB")
+    s = min(max_w / rgb.width, max_h / rgb.height)
+    nw, nh = max(1, round(rgb.width * s)), max(1, round(rgb.height * s))
+    canvas = Image.new("RGB", (W, H), (255, 255, 255))
+    canvas.paste(rgb.resize((nw, nh), Image.LANCZOS), ((W - nw) // 2, (H - nh) // 2))
+    return canvas
+
 
 def main(force=False):
     src = json.load(open(os.path.join(HERE, "photo_sources.json"), encoding="utf-8"))["photos"]

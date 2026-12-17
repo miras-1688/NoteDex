@@ -561,3 +561,12 @@ img.flag-img { object-fit: cover; background: #fff; display: block; }
 .bp-info b { font-size: 12px; color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .bp-size { font-family: var(--font-num); font-weight: 700; font-size: 11px; color: var(--ink-soft); }
 .bp-info select { min-height: 38px; padding: 6px 28px 6px 10px; font-size: 13px; border-radius: 12px; box-shadow: 0 2px 0 rgba(43, 45, 91, .6); }
+
+/* ── 恢复被隐藏面额的提示条 ── */
+.restore-banner {
+  display: block; width: 100%; margin-bottom: 12px; padding: 10px 14px;
+  background: #fff3c9; border: 3px dashed var(--sun-d); border-radius: 16px;
+  font-family: var(--font-body); font-size: 13px; font-weight: 900; color: var(--ink);
+  text-align: center; box-shadow: 0 3px 0 rgba(217, 154, 0, .35); cursor: pointer;
+}
+.restore-banner:active { transform: translateY(2px); box-shadow: 0 1px 0 rgba(217, 154, 0, .35); }

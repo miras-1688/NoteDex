@@ -107,9 +107,9 @@
       ]
     },
     "VN:50000": {
-      "url": "https://mint-coin.org/data/big/vnm121k-1_1.jpg",
-      "credit": "Vietnam 50,000 đồng 聚合物钞正面 · 来源网页 mint-coin.org",
-      "source": "https://mint-coin.org/product_108442.html",
+      "url": "https://static.anumis.ru/global/images/photos/0343/huge/3461358.jpg",
+      "credit": "越南 50,000 纸币正面 · 来源网页 volkhov.anumis.ru",
+      "source": "https://volkhov.anumis.ru/auc343/id1697590/bony/",
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "VN:20000": {
@@ -125,16 +125,10 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "VN:5000": {
-      "url": "https://static.baza.farpost.ru/v/1521421441664_bulletin",
-      "credit": "Vietnam 5,000 đồng 纸钞正面 · 来源网页 farpost.ru",
-      "source": "https://www.farpost.ru/vladivostok/hobby/antiques/banknotes/vjetnam-5000-dong-1991-g-unc-press-61825818.html",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
-      "crop": [
-        8,
-        242,
-        530,
-        480
-      ]
+      "url": "https://numizm.at/upload/cache_images/registered/90/61/906191/906191_1631_771.jpg",
+      "credit": "越南 5,000 纸币正面 · 来源网页 numizm.at",
+      "source": "https://numizm.at/catalog/products/k12_91535_5000_dongov_1991_goda_vetnam/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "VN:2000": {
       "url": "https://21coins.ru/image/cache/catalog/bonds/vietnam/vietnam-1988-2000dong-fabrika2-1200x800.jpg",
@@ -410,7 +404,13 @@
       "url": "https://media2.allnumis.com/15948/08-04-2016/5-dollars-2014_15948_82035506b1e93fL.jpg",
       "credit": "新加坡 5 纸币正面 · 来源网页 allnumis.com",
       "source": "https://www.allnumis.com/banknotes-catalog/singapore/2004-2014-nd-issue-portret-of-president-yusof-polymer/5-dollars-nd-2014-7779",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "crop": [
+        12,
+        8,
+        1010,
+        510
+      ]
     },
     "SG:10": {
       "url": "https://numizmat.ru/upload/iblock/bd7/8dbvl10j265a0606vurc97gxxder5c0q.jpg",
@@ -476,6 +476,714 @@
       "url": "https://www.leftovercurrency.com/app/uploads/2015/11/1000-brunei-dollars-banknote-ministry-of-finance-building.jpg",
       "credit": "文莱 1,000 纸币正面 · 来源网页 leftovercurrency.com",
       "source": "https://www.leftovercurrency.com/exchange/brunei-dollars/current-brunei-dollar-banknotes/1000-brunei-dollars-banknote-ministry-of-finance-building/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "CN:1": {
+      "url": "https://i.ebayimg.com/images/g/gGoAAOSwmOBb51KM/s-l1600.jpg",
+      "credit": "中国 1 纸币正面 · 来源网页 ebay.ie",
+      "source": "https://www.ebay.ie/itm/China-1-Yuan-Banknote-1999-P-895a/143166628719?hash=item215565636f:g:gGoAAOSwmOBb51KM",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "CN:5": {
+      "url": "https://numizmat.ru/upload/resize_cache/iblock/b1c/1000_1000_1/3bhwx27aicmueoctufp8op7atxcxxj2q.jpg",
+      "credit": "中国 5 纸币正面 · 来源网页 numizmat.ru",
+      "source": "https://numizmat.ru/archive/banknoty-azii/bt_0925_5_yuaney_2020_goda_kitay/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "CN:10": {
+      "url": "https://www.mir-monet.ru/uploadedFiles/eshopimages/big/img_9557_2.jpg",
+      "credit": "中国 10 纸币正面 · 来源网页 mir-monet.ru",
+      "source": "https://www.mir-monet.ru/store/imperiya-do-1911g/10-yuaney-2019g-kitay-mao-sostoyanie-unc/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "CN:20": {
+      "url": "https://numizmat.ru/upload/iblock/6ed/ai9ebjofmnbhyssv2suaolm4es2djswu.jpg",
+      "credit": "中国 20 纸币正面 · 来源网页 numizmat.ru",
+      "source": "https://numizmat.ru/catalog/banknoty-azii/bt_0929_20_yuaney_2019_goda_kitay/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "CN:50": {
+      "url": "https://numizmat.ru/upload/iblock/079/hd1022qx3ipwr6xxddpouxc7gpkg43x3.jpg",
+      "credit": "中国 50 纸币正面 · 来源网页 numizmat.ru",
+      "source": "https://numizmat.ru/catalog/banknoty-azii/bt_0928_50_yuaney_2019_goda_kitay/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "CN:100": {
+      "url": "https://coinsbolhov.ru/upload/iblock/c6e/c6e1b58581e317b5b1565b5521282067.jpg",
+      "credit": "中国 100 纸币正面 · 来源网页 coinsbolhov.ru",
+      "source": "https://coinsbolhov.ru/catalog/banknoty/inostrannye-banknoty/banknoty-azii/100_yuaney_2015_goda_kitay_11_6963/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "HK:10-gov": {
+      "url": "https://en.shopofmoney.com/upload/iblock/e7b/x9ey7h6o48sdtropatbrpxyrasf2pv2k.jpg",
+      "credit": "香港 10 纸币正面 · 来源网页 en.shopofmoney.com",
+      "source": "https://en.shopofmoney.com/catalog/aziya/gonkong/gonkong-10-dollarov-bumaga-p400c/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "HK:20-hsbc": {
+      "url": "https://www.numiscollection.com/upload/image/hong-kong-20-dollars--head-of-lion---hsbc---2023--2024----serial-mx-p-image-188856-grande.jpg",
+      "credit": "香港 20 纸币正面 · 来源网页 numiscollection.com",
+      "source": "https://www.numiscollection.com/hong-kong-20-dollars-head-of-lion-hsbc-2023-2024-serial-mx-a61358-en.html",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "HK:20-boc": {
+      "url": "https://media2.allnumis.com/271/17-02-2020/20-dollars-2018-1-i_271_6913980920992635L.jpg",
+      "credit": "香港 20 纸币正面 · 来源网页 allnumis.com",
+      "source": "https://www.allnumis.com/banknotes-catalog/hong-kong/2018-issue-bank-of-china-hong-kong-limited/20-dollars-2018-1-i-13329",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "HK:20-sc": {
+      "url": "https://www.numiscollection.com/upload/image/hong-kong-20-dollars--standard-chartered-bank---2018--2020----unc-p-image-111006-grande.jpg",
+      "credit": "香港 20 纸币正面 · 来源网页 numiscollection.com",
+      "source": "https://www.numiscollection.com/hong-kong-20-dollars-standard-chartered-bank-2018-2020-unc-a23600-en.html",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "HK:50-hsbc": {
+      "url": "https://en.shopofmoney.com/upload/iblock/f46/8hj7olvqwabqbrczslaxfrzo1jis27s0.jpg",
+      "credit": "香港 50 纸币正面 · 来源网页 en.shopofmoney.com",
+      "source": "https://en.shopofmoney.com/catalog/aziya/gonkong/gonkong-50-dollarov-hsbc-202a-94/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "HK:50-boc": {
+      "url": "https://media2.allnumis.com/271/17-02-2020/50-dollars-2018-1-i_271_6948242551a1aafaL.jpg",
+      "credit": "香港 50 纸币正面 · 来源网页 allnumis.com",
+      "source": "https://www.allnumis.com/banknotes-catalog/hong-kong/2018-issue-bank-of-china-hong-kong-limited/50-dollars-2018-1-i-13328",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "HK:50-sc": {
+      "url": "https://shopofmoney.com/upload/iblock/d65/lls8wbt0h6pexu5e01oxxrmpdhy5k6mu.jpg",
+      "credit": "香港 50 纸币正面 · 来源网页 shopofmoney.com",
+      "source": "https://shopofmoney.com/catalog/aziya/gonkong/gonkong-50-dollarov-scb-303a-unc/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "HK:100-hsbc": {
+      "url": "https://en.shopofmoney.com/upload/iblock/7e7/tgen9luboi01qdh0j2q70c6g58za9t7h.jpg",
+      "credit": "香港 100 纸币正面 · 来源网页 en.shopofmoney.com",
+      "source": "https://en.shopofmoney.com/catalog/aziya/gonkong/gonkong-100-dollarov-hsbc-203-94/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "HK:100-sc": {
+      "url": "https://www.numiscollection.com/upload/image/hong-kong-100-dollars--standard-chartered-bank---opera---2018---2019----unc-p-image-181453-grande.jpg",
+      "credit": "香港 100 纸币正面 · 来源网页 numiscollection.com",
+      "source": "https://www.numiscollection.com/hong-kong-100-dollars-standard-chartered-bank-opera-2018-2019-unc-a57455-en.html",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "HK:500-hsbc": {
+      "url": "https://en.shopofmoney.com/upload/iblock/6f1/6f1ef8d075cee64c1d781e7c33e5b267.jpg",
+      "credit": "香港 500 纸币正面 · 来源网页 en.shopofmoney.com",
+      "source": "https://en.shopofmoney.com/catalog/aziya/gonkong/gonkong-500-dollarov-hsbc-2019/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "HK:500-boc": {
+      "url": "https://www.leftovercurrency.com/app/uploads/2019/02/500-hong-kong-dollars-banknote-bank-of-china-2018-issue-reverse-1.jpg",
+      "credit": "香港 500 纸币正面 · 来源网页 leftovercurrency.com",
+      "source": "https://www.leftovercurrency.com/exchange/hong-kong-dollars/current-bank-of-china-hong-kong-dollar-banknotes/500-hong-kong-dollars-banknote-bank-of-china-2018-issue/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "HK:500-sc": {
+      "url": "https://www.leftovercurrency.com/app/uploads/2016/11/500-hong-kong-dollars-banknote-standard-chartered-bank-2003-issue-obverse-1.jpg",
+      "credit": "香港 500 纸币正面 · 来源网页 leftovercurrency.com",
+      "source": "https://www.leftovercurrency.com/exchange/hong-kong-dollars/withdrawn-standard-chartered-bank-hong-kong-dollar-banknotes/500-hong-kong-dollars-banknote-standard-chartered-bank-2003-issue/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "HK:1000-hsbc": {
+      "url": "https://www.leftovercurrency.com/app/uploads/2016/11/1000-hong-kong-dollars-banknote-hsbc-2003-issue-obverse-1.jpg",
+      "credit": "香港 1,000 纸币正面 · 来源网页 leftovercurrency.com",
+      "source": "https://www.leftovercurrency.com/exchange/hong-kong-dollars/withdrawn-hsbc-hong-kong-dollar-banknotes/1000-hong-kong-dollars-banknote-hsbc-2003-issue/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "HK:1000-boc": {
+      "url": "https://www.leftovercurrency.com/app/uploads/1970/01/1000-hong-kong-dollars-banknote-bank-of-china-2003-issue-reverse.jpg",
+      "credit": "香港 1,000 纸币正面 · 来源网页 leftovercurrency.com",
+      "source": "https://www.leftovercurrency.com/exchange/hong-kong-dollars/withdrawn-bank-of-china-hong-kong-dollar-banknotes/1000-hong-kong-dollars-banknote-bank-of-china-2003-issue/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "HK:1000-sc": {
+      "url": "https://www.leftovercurrency.com/app/uploads/1970/01/1000-hong-kong-dollars-banknote-standard-chartered-bank-2003-issue-reverse.jpg",
+      "credit": "香港 1,000 纸币正面 · 来源网页 leftovercurrency.com",
+      "source": "https://www.leftovercurrency.com/exchange/hong-kong-dollars/withdrawn-standard-chartered-bank-hong-kong-dollar-banknotes/1000-hong-kong-dollars-banknote-standard-chartered-bank-2003-issue/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "MO:10-bnu": {
+      "url": "https://numizmat.ru/upload/iblock/c3b/7lqumoi0z2c0y6ou2d0fw5ekr236mr74.jpg",
+      "credit": "澳门 10 纸币正面 · 来源网页 numizmat.ru",
+      "source": "https://numizmat.ru/archive/banknoty-azii/bw_00332_10_patak_2024_goda_makao_banco_nacional_ultramarino/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "MO:10-boc": {
+      "url": "https://shopofmoney.com/upload/iblock/838/83881504267b29541cd0f8d57f4aef54.jpg",
+      "credit": "澳门 10 纸币正面 · 来源网页 shopofmoney.com",
+      "source": "https://shopofmoney.com/catalog/aziya/makao-10-patak-bank-of-china_2013_2/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "MO:20-bnu": {
+      "url": "https://numizmat.ru/upload/iblock/fa4/cnfekc93fywu535tm7m5e05wfwupmh2d.jpg",
+      "credit": "澳门 20 纸币正面 · 来源网页 numizmat.ru",
+      "source": "https://numizmat.ru/catalog/banknoty-azii/bw_00334_20_patak_2024_goda_makao_banco_nacional_ultramarino/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "MO:20-boc": {
+      "url": "https://img.ma-shops.co.uk/abram/pic/2126_hong_kong_-1290.jpg",
+      "credit": "澳门 20 纸币正面 · 来源网页 ma-shops.co.uk",
+      "source": "https://www.ma-shops.co.uk/abram/item.php?id=2126",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "crop": [
+        150,
+        125,
+        1095,
+        615
+      ]
+    },
+    "MO:50-bnu": {
+      "url": "https://www.realbanknotes.com/upload/158/Macau_p32_50_Patacas_f.jpg",
+      "credit": "澳门 50 纸币正面 · 来源网页 realbanknotes.com",
+      "source": "https://www.realbanknotes.com/banknote/23611-Macau-p32-50-Patacas-from-1945",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "MO:50-boc": {
+      "url": "https://shopofmoney.com/upload/iblock/deb/ix653mml4fbk29n58r3pmvvniy3sh9rx.jpg",
+      "credit": "澳门 50 纸币正面 · 来源网页 shopofmoney.com",
+      "source": "https://shopofmoney.com/catalog/aziya/makao/makao-50-patak-bank-of-china-110c/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "MO:100-boc": {
+      "url": "https://en.shopofmoney.com/upload/iblock/27b/d34p7zyf7b6wafyyd1p02uil9w4ba434.jpg",
+      "credit": "澳门 100 纸币正面 · 来源网页 en.shopofmoney.com",
+      "source": "https://en.shopofmoney.com/catalog/aziya/makao/makao-100-patak-bank-of-china-111c/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "MO:100-bnu": {
+      "url": "https://www.realbanknotes.com/upload/158/Macau_p53a_100_Patacas_f.jpg",
+      "credit": "澳门 100 纸币正面 · 来源网页 realbanknotes.com",
+      "source": "https://www.realbanknotes.com/banknote/9170-Macau-p53a-100-Patacas-from-1973",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "MO:500-bnu": {
+      "url": "https://www.realbanknotes.com/upload/158/Macau_p90C_500_Pataca_2025_f.jpg",
+      "credit": "澳门 500 纸币正面 · 来源网页 realbanknotes.com",
+      "source": "https://www.realbanknotes.com/banknote/86163-Macau-p90C-500-Pataca-from-2025",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "MO:500-boc": {
+      "url": "https://shopofmoney.com/upload/iblock/951/g43nd8yu127rqtoc46oy0ncr24g29pzz.jpg",
+      "credit": "澳门 500 纸币正面 · 来源网页 shopofmoney.com",
+      "source": "https://shopofmoney.com/catalog/aziya/makao/makao-500-patak-bank-of-china/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "MO:1000-bnu": {
+      "url": "https://en.shopofmoney.com/upload/iblock/aed/aedc810a1f20ad4f1ffcd5cd141a7e1d.jpg",
+      "credit": "澳门 1,000 纸币正面 · 来源网页 en.shopofmoney.com",
+      "source": "https://en.shopofmoney.com/catalog/aziya/makao/makao-1000-patak-p84c/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "MO:1000-boc": {
+      "url": "https://en.shopofmoney.com/upload/iblock/b9e/46faln03lsk7dot8qt47wwd3kw0jo8gx.jpg",
+      "credit": "澳门 1,000 纸币正面 · 来源网页 en.shopofmoney.com",
+      "source": "https://en.shopofmoney.com/catalog/aziya/makao-1000-patak-bank-of-china/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "TW:100": {
+      "url": "https://www.leftovercurrency.com/app/uploads/2018/02/100-new-taiwan-dollars-banknote-1964-issue-1-2048x904.jpg",
+      "credit": "台湾 100 纸币正面 · 来源网页 leftovercurrency.com",
+      "source": "https://www.leftovercurrency.com/exchange/new-taiwan-dollars/withdrawn-new-taiwan-dollar-banknotes/100-new-taiwan-dollars-banknote-1964-issue/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "TW:200": {
+      "url": "https://www.banknote24.eu/contents/media/l_Taiwan-200-dollars-2002-Unc-pn-1992a-Banknote24-a.jpg",
+      "credit": "台湾 200 纸币正面 · 来源网页 banknote24.eu",
+      "source": "https://www.banknote24.eu/contents/en-us/p8846_Product-4481.html",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "TW:500": {
+      "url": "https://coinsbolhov.ru/upload/iblock/c41/c412c85ac14244fc21f32690e9b3423b.jpg",
+      "credit": "台湾 500 纸币正面 · 来源网页 coinsbolhov.ru",
+      "source": "https://coinsbolhov.ru/catalog/banknoty/inostrannye-banknoty/banknoty-azii/11_82849_500_dollarov_2005_goda_tayvan/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "TW:1000": {
+      "url": "https://coinsbolhov.ru/upload/iblock/bd5/bd58df52aa5b660cc17c628e5e2ea151.jpg",
+      "credit": "台湾 1,000 纸币正面 · 来源网页 coinsbolhov.ru",
+      "source": "https://coinsbolhov.ru/catalog/banknoty/inostrannye-banknoty/banknoty-azii/11_82850_1000_dollarov_2005_goda_tayvan/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "TW:2000": {
+      "url": "https://media.numisbids.com/sales/hosted/katz/089/image01116.jpg?1688119526",
+      "credit": "台湾 2,000 纸币正面 · 来源网页 cept.lu",
+      "source": "https://cept.lu/en/2000-taiwan-dollar-to-myr.html",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "JP:1000": {
+      "url": "https://static.anumis.ru/global/images/photos/0324/huge/3184743.jpg",
+      "credit": "日本 1,000 纸币正面 · 来源网页 petrozavodsk.anumis.ru",
+      "source": "https://petrozavodsk.anumis.ru/auc324/id1562499/bony/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "JP:5000": {
+      "url": "https://numizmat.ru/upload/iblock/b15/8zg48bzwn75udgsge9bw907f4y1ijyi4.jpg",
+      "credit": "日本 5,000 纸币正面 · 来源网页 numizmat.ru",
+      "source": "https://numizmat.ru/catalog/banknoty-azii/bw_2127_5000_yen_2004_goda_yaponiya/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "JP:10000": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Series_F_10000_yen_front.jpg",
+      "credit": "日本 10,000 纸币正面 · 来源网页 commons.wikimedia.org",
+      "source": "https://commons.wikimedia.org/wiki/File:Series_F_10000_yen_front.jpg",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "KR:1000": {
+      "url": "https://cdn.monetnik.ru/storage/market-lot/58/42/779358/2756206_big.jpg",
+      "credit": "韩国 1,000 纸币正面 · 来源网页 monetnik.ru",
+      "source": "https://www.monetnik.ru/banknoty/mira/aziya/yuzhnaya-koreya/yuzhnaya-koreya-1000-von-779358/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "KR:5000": {
+      "url": "https://cdn.monetnik.ru/storage/market-lot/57/91/779357/2756204_big.jpg",
+      "credit": "韩国 5,000 纸币正面 · 来源网页 monetnik.ru",
+      "source": "https://www.monetnik.ru/banknoty/mira/aziya/yuzhnaya-koreya/yuzhnaya-koreya-5000-von-779357/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "KR:10000": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/10000_won_banknote.jpg",
+      "credit": "韩国 10,000 纸币正面 · 来源网页 en.wikipedia.org",
+      "source": "https://en.wikipedia.org/wiki/File:10000_won_banknote.jpg",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "KR:50000": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/50000_won_banknote.jpg/1280px-50000_won_banknote.jpg",
+      "credit": "韩国 50,000 纸币正面 · 来源网页 ru.wikipedia.org",
+      "source": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:50000_won_banknote.jpg",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "KP:100": {
+      "url": "https://www.mcoin.ru/img_catalog_3/8-28439-58235-img.jpg?w=500",
+      "credit": "朝鲜 100 纸币正面 · 来源网页 mcoin.ru",
+      "source": "https://www.mcoin.ru/eng/catalog/goods/8/2/70/28439/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "KP:200": {
+      "url": "https://newcoin.ru/wa-data/public/shop/products/58/26/22658/images/76198/76198.970.jpg",
+      "credit": "朝鲜 200 纸币正面 · 来源网页 newcoin.ru",
+      "source": "https://newcoin.ru/200-von-kndr-2005-god-banknota-regulyarnogo-denezhnogo-obrashcheniya-4551_1/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "KP:500": {
+      "url": "https://newcoin.ru/wa-data/public/shop/products/60/26/22660/images/76205/76205.970.jpg",
+      "credit": "朝鲜 500 纸币正面 · 来源网页 newcoin.ru",
+      "source": "https://newcoin.ru/500-von-kndr-2007-god-obrazets-bumazhnogo-denezhnogo-znaka-2191/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "KP:1000": {
+      "url": "https://avatars.mds.yandex.net/get-mpic/17667404/2a0000019c66bcbb0b79dc94a858885bb561/orig",
+      "credit": "朝鲜 1,000 纸币正面 · 来源网页 Yandex Market",
+      "source": "https://market.yandex.ru/card/banknota-nominalom-1000-von-kndr-2002-2006-goda-r-45-33964/4649343404?utm_source_service=img&icookie=9%2FPRj3wPL2SeclHrDp49QTnUvmoaRbn%2Bph9aEogcz0T7OT2SH4gGmhoQ6jd%2FFe9MP%2Ftchi%2FFznWtVVGUmmy%2BbyHeY6M%3D&wprid=1797533720078297-5583525886825944874-dlewjrsu6ps5cdul-BAL&src_pof=972",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "KP:2000": {
+      "url": "https://newcoin.ru/wa-data/public/shop/products/64/26/22664/images/76218/76218.970.jpg",
+      "credit": "朝鲜 2,000 纸币正面 · 来源网页 newcoin.ru",
+      "source": "https://newcoin.ru/2000-von-kndr-2008-god-banknota-regulyarnogo-denezhnogo-obrashcheniya-7236/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "KP:5000": {
+      "url": "https://avatars.mds.yandex.net/get-mpic/5251330/2a0000019c65bb909e46c0492212d5f09b28/orig",
+      "credit": "朝鲜 5,000 纸币正面 · 来源网页 Yandex Market",
+      "source": "https://market.yandex.ru/card/banknota-nominalom-5000-von-kndr-2002-2006-goda-sostoyaniye-unc-r-46-33951/103779817743?utm_source_service=img&icookie=QieubB9T%2B1VJzKeScs7cWE0bPxc0QAAW26uYcUdB209BcW5Gp4Lh%2B%2FzR%2FM89x%2B7lfeTIoVCttbJTioKJ%2BgdF4KcyKBQ%3D&wprid=1797534753564887-2789668081761965431-oeqqzgoecugj52y5-BAL&src_pof=972",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "MN:10": {
+      "url": "https://numizm.at/upload/cache_images/registered/60/23/602315/602315_1340_737.jpg",
+      "credit": "蒙古 10 纸币正面 · 来源网页 numizm.at",
+      "source": "https://numizm.at/catalog/products/k12_43982_10_tugrikov_1955_goda_mongoliya/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "MN:20": {
+      "url": "https://www.numisunivers.com/images/Image/MNG20P63b.jpg",
+      "credit": "蒙古 20 纸币正面 · 来源网页 numisunivers.com",
+      "source": "https://www.numisunivers.com/en/mongolia-banknote-of-20-togrog-2002-new-p63b-xml-917_714_890_901-17048.html",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "MN:50": {
+      "url": "https://coinsbolhov.ru/upload/iblock/c94/8o9ji9f2zejlhufajk3ub61cspw8h9jc.jpg",
+      "credit": "蒙古 50 纸币正面 · 来源网页 coinsbolhov.ru",
+      "source": "https://coinsbolhov.ru/catalog/banknoty/inostrannye-banknoty/banknoty-azii/11_86773_50_tugrikov_2019_goda_mongoliya/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "MN:100": {
+      "url": "https://numizmat.ru/upload/resize_cache/iblock/7c6/1000_1000_1/73lqn3va8uwgiy2pomqtlqixkt3fv7gf.jpg",
+      "credit": "蒙古 100 纸币正面 · 来源网页 numizmat.ru",
+      "source": "https://numizmat.ru/catalog/banknoty-azii/bt_1223_100_tugrikov_2008_goda_mongoliya/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "MN:500": {
+      "url": "https://numizm.at/upload/cache_images/registered/90/79/907927/907927_1759_855.jpg",
+      "credit": "蒙古 500 纸币正面 · 来源网页 numizm.at",
+      "source": "https://numizm.at/catalog/products/t11_51802_500_tugrikov_2003_goda_mongoliya/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "MN:1000": {
+      "url": "https://numizmat.ru/upload/iblock/ae7/xv6nee01b7wly1prv029gl9wx0t7gy0s.jpg",
+      "credit": "蒙古 1,000 纸币正面 · 来源网页 numizmat.ru",
+      "source": "https://numizmat.ru/catalog/banknoty-azii/bw_1306_1000_tugrikov_2020_goda_mongoliya/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "MN:5000": {
+      "url": "https://bonist-shop.ru/image/cache/catalog/mongoliya/bonscan_08-18-2021_00017-1280x720.jpg",
+      "credit": "蒙古 5,000 纸币正面 · 来源网页 bonist-shop.ru",
+      "source": "https://bonist-shop.ru/mongoliya-5000-tugrikov-2018-god-mongolia-5000-tugrik-2018-year-p-68-d-unc",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "MN:10000": {
+      "url": "https://coinsbolhov.ru/upload/cache_images/registered/77/80/778016/778016_1629_780.jpg",
+      "credit": "蒙古 10,000 纸币正面 · 来源网页 coinsbolhov.ru",
+      "source": "https://coinsbolhov.ru/catalog/banknoty/inostrannye-banknoty/banknoty-azii/11_86782_10000_tugrikov_2021_goda_mongoliya_100_let_mongolskoy_narodnoy_revolyutsii/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "MN:20000": {
+      "url": "https://numizm.at/upload/cache_images/registered/60/23/602301/602301_1202_585.jpg",
+      "credit": "蒙古 20,000 纸币正面 · 来源网页 numizm.at",
+      "source": "https://numizm.at/catalog/products/k12_43975_20000_tugrikov_2013_goda_mongoliya/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "IN:10": {
+      "url": "https://media2.allnumis.com/309/06-09-2015/_309_36526003aecf9f38L.jpg",
+      "credit": "印度 10 纸币正面 · 来源网页 allnumis.com",
+      "source": "https://www.allnumis.com/banknotes-catalog/india/2011-2015-issue-10-rupees-with-rupee-symbol/10-rupees-2012-l-7146",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "IN:20": {
+      "url": "https://media2.allnumis.com/15948/20-rupees-2012_15948_0659519fb373d139cL.jpg",
+      "credit": "印度 20 纸币正面 · 来源网页 allnumis.com",
+      "source": "https://www.allnumis.com/banknotes-catalog/india/2013-issue/20-rupees-2012-5090",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "IN:50": {
+      "url": "https://www.numiscollection.com/upload/image/india-50-rupees---gandhi---2021---pnew-p-image-139944-grande.jpg",
+      "credit": "印度 50 纸币正面 · 来源网页 numiscollection.com",
+      "source": "https://www.numiscollection.com/india-50-rupees-gandhi-2021-pnew-a38054-en.html",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "IN:100": {
+      "url": "https://coinsbolhov.ru/upload/iblock/21f/40sep8238t1gfyegedh8z19osl5qhios.jpg",
+      "credit": "印度 100 纸币正面 · 来源网页 coinsbolhov.ru",
+      "source": "https://coinsbolhov.ru/catalog/banknoty/inostrannye-banknoty/banknoty-azii/11_89372_100_rupiy_2020_goda_indiya/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "IN:200": {
+      "url": "https://numizm.at/upload/cache_images/registered/88/30/883088/883088_1763_804.jpg",
+      "credit": "印度 200 纸币正面 · 来源网页 numizm.at",
+      "source": "https://numizm.at/catalog/products/k12_89482_200_rupiy_2017_goda_indiya/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "IN:500": {
+      "url": "https://numizm.at/upload/cache_images/registered/88/70/887080/887080_1817_802.jpg",
+      "credit": "印度 500 纸币正面 · 来源网页 numizm.at",
+      "source": "https://numizm.at/catalog/products/k12_89807_500_rupiy_2017_goda_indiya/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "PK:10": {
+      "url": "https://filtorg.ru/images/detailed/71/Screenshot_7_jdom-1k.png",
+      "credit": "巴基斯坦 10 纸币正面 · 来源网页 filtorg.ru",
+      "source": "https://filtorg.ru/product/pakistan-10-rupiy-2019-unc/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "PK:20": {
+      "url": "https://numizm.at/upload/cache_images/registered/63/48/63484/63484_1499_813.jpg",
+      "credit": "巴基斯坦 20 纸币正面 · 来源网页 numizm.at",
+      "source": "https://numizm.at/catalog/products/20_rupiy_20071_goda_pakistan_b2_4133/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "PK:50": {
+      "url": "https://newcoin.ru/wa-data/public/shop/products/43/55/25543/images/84717/84717.970.jpg",
+      "credit": "巴基斯坦 50 纸币正面 · 来源网页 newcoin.ru",
+      "source": "https://newcoin.ru/50-rupiy-pakistan-2019-god-banknota-regulyarnogo-denezhnogo-obrashcheniya-1629/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "PK:100": {
+      "url": "https://coinsbolhov.ru/upload/iblock/059/0fygqxykhsc7gddqgngd79mhkh6vtb27.jpg",
+      "credit": "巴基斯坦 100 纸币正面 · 来源网页 coinsbolhov.ru",
+      "source": "https://coinsbolhov.ru/catalog/banknoty/inostrannye-banknoty/banknoty-azii/11_85798_100_rupiy_2018_goda_pakistan/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "PK:500": {
+      "url": "https://bonist-shop.ru/image/cache/catalog/Pakistan/bonscan_09-26-2021_00035-1280x720.jpg",
+      "credit": "巴基斯坦 500 纸币正面 · 来源网页 bonist-shop.ru",
+      "source": "https://bonist-shop.ru/banknoty-mira/banknoty-azii/pakistan-500-rupij-b-d-1986-2006-pakistan-500-rupees-nd-1986-2006-p-42-6-unc",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "PK:1000": {
+      "url": "https://img.ma-shops.co.uk/cgb/pic/b79_0123a.jpg",
+      "credit": "巴基斯坦 1,000 纸币正面 · 来源网页 ma-shops.co.uk",
+      "source": "https://www.ma-shops.co.uk/cgb/item.php?id=140108",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "PK:5000": {
+      "url": "https://en.shopofmoney.com/upload/iblock/175/dzgjjq7szmrv8db3u7x3igfcmt8ds90g.jpg",
+      "credit": "巴基斯坦 5,000 纸币正面 · 来源网页 en.shopofmoney.com",
+      "source": "https://en.shopofmoney.com/catalog/aziya/pakistan/pakistan-5000-rupiy-2024958/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "BD:2": {
+      "url": "https://newcoin.ru/wa-data/public/shop/products/53/68/26853/images/89062/89062.970.jpg",
+      "credit": "孟加拉国 2 纸币正面 · 来源网页 newcoin.ru",
+      "source": "https://newcoin.ru/2-taka-bangladesh-2011-2024-god-banknota-regulyarnogo-denezhnogo-obrashcheniya/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "BD:5": {
+      "url": "https://moneta-mira.ru/image/cache/catalog/2022-1/banknoty/2022-13/5-bangladesh-1-1240x840-product_popup.jpg",
+      "credit": "孟加拉国 5 纸币正面 · 来源网页 moneta-mira.ru",
+      "source": "https://moneta-mira.ru/banknoty/bangladesh-banknots/5-taka-bangladesha-2014",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "BD:10": {
+      "url": "https://coinsmart.ru/wa-data/public/shop/products/52/77/27752/images/55341/55341.970.jpg",
+      "credit": "孟加拉国 10 纸币正面 · 来源网页 coinsmart.ru",
+      "source": "https://coinsmart.ru/banknota-10-taka-2017-god-bangladesh/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "BD:20": {
+      "url": "https://coinsbolhov.ru/upload/iblock/b36/b36948d17fd1b31c9a91d0cb7fbc2ded.jpg",
+      "credit": "孟加拉国 20 纸币正面 · 来源网页 coinsbolhov.ru",
+      "source": "https://coinsbolhov.ru/catalog/banknoty/inostrannye-banknoty/banknoty-azii/11_83110_20_taka_2017_goda_bangladesh/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "BD:50": {
+      "url": "https://coinsbolhov.ru/upload/iblock/9cf/1414d4g1h8lefm12fw9xrbueok5xttwh.jpg",
+      "credit": "孟加拉国 50 纸币正面 · 来源网页 coinsbolhov.ru",
+      "source": "https://coinsbolhov.ru/catalog/banknoty/inostrannye-banknoty/banknoty-azii/11_90188_50_taka_2021_goda_bangladesh_50_let_nezavisimosti/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "BD:100": {
+      "url": "https://shopofmoney.com/upload/resize_cache/iblock/ebc/1200_1200_1b25474c1f3495a1d659118ac4bb19ea1/ebca1c916671d0a1e6f9c2d22acbcc85.jpg",
+      "credit": "孟加拉国 100 纸币正面 · 来源网页 shopofmoney.com",
+      "source": "https://shopofmoney.com/catalog/aziya/bangladesh/bangladesh-100-taka-p49d/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "BD:200": {
+      "url": "https://www.numiscollection.com/upload/image/bangladesh-200-taka---father-of-the-nation-sheikh-m-rahman---2022---pnew-p-image-141123-grande.jpg",
+      "credit": "孟加拉国 200 纸币正面 · 来源网页 numiscollection.com",
+      "source": "https://www.numiscollection.com/bangladesh-200-taka-father-of-the-nation-sheikh-m-rahman-2022-pnew-a38665-en.html",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "BD:500": {
+      "url": "https://numizm.at/upload/cache_images/registered/63/54/635400/635400_1219_529.jpg",
+      "credit": "孟加拉国 500 纸币正面 · 来源网页 numizm.at",
+      "source": "https://numizm.at/catalog/products/k12_53420_500_taka_2011_goda_bangladesh/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "BD:1000": {
+      "url": "https://bonimira.ru/images/goods/azia/banglades/5782df7ef7fba5e5c86c9f6ce9f94280.jpg",
+      "credit": "孟加拉国 1,000 纸币正面 · 来源网页 bonimira.ru",
+      "source": "https://bonimira.ru/magazin/azia/banglades/bgd-1000-2011.html",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "LK:20": {
+      "url": "https://bonist-shop.ru/image/cache/catalog/SriLanka/bonscan_08-25-2021_00037-1280x720.jpg",
+      "credit": "斯里兰卡 20 纸币正面 · 来源网页 bonist-shop.ru",
+      "source": "https://bonist-shop.ru/banknoty-mira/shri-lanka-20-rupij-1990-god-sri-lanka-20-rupees-1990-year-p-97c-unc",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "LK:50": {
+      "url": "https://www.mcoin.ru/img_catalog_3/8-37394-78025-img.jpg?w=500",
+      "credit": "斯里兰卡 50 纸币正面 · 来源网页 mcoin.ru",
+      "source": "https://mcoin.ru/eng/catalog/goods/8/2/81/37394/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "LK:100": {
+      "url": "https://worbes-verlag.de/out/pictures/master/product/1/sri-lankla_p080a_001.jpg",
+      "credit": "斯里兰卡 100 纸币正面 · 来源网页 worbes-verlag.de",
+      "source": "https://worbes-verlag.de/en/Banknotes-Worldwide/Banknotes-Asia/Sri-Lanka/Sri-Lanka-P-080A-100-Rupien-1974-3.html",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "LK:500": {
+      "url": "https://www.numiscollection.com/upload/image/sri-lanka-500-rupees---elephant---temple---1981-p-image-190243-grande.jpg",
+      "credit": "斯里兰卡 500 纸币正面 · 来源网页 numiscollection.com",
+      "source": "https://www.numiscollection.com/sri-lanka-500-rupees-elephant-temple-1981-a62091-en.html",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "LK:1000": {
+      "url": "https://bonist-shop.ru/image/cache/catalog/SriLanka/bonscan_08-25-2021_00049-1280x720.jpg",
+      "credit": "斯里兰卡 1,000 纸币正面 · 来源网页 bonist-shop.ru",
+      "source": "https://bonist-shop.ru/shri-lanka-1000-rupij-1987-god-sri-lanka-1000-rupees-1987-year-p-101a-unc",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "LK:2000": {
+      "url": "https://numizmat.ru/upload/iblock/6e5/5bka1wd32hp2wjzwymtffv60bmdpvvm5.jpg",
+      "credit": "斯里兰卡 2,000 纸币正面 · 来源网页 numizmat.ru",
+      "source": "https://numizmat.ru/catalog/banknoty-azii/bw_1939_2000_rupiy_2025_goda_shri_lanka_75_letie_tsentralnogo_banka/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "LK:5000": {
+      "url": "https://media2.allnumis.com/309/16-01-2019/_309_261287753a816be3L.jpg",
+      "credit": "斯里兰卡 5,000 纸币正面 · 来源网页 allnumis.com",
+      "source": "https://www.allnumis.com/banknotes-catalog/sri-lanka/2010-issue/5000-rupees-2016-04-vii-12040",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "NP:5": {
+      "url": "https://i.ebayimg.com/images/g/AasAAOSw9Q1mCBsP/s-l1600.jpg",
+      "credit": "尼泊尔 5 纸币正面 · 来源网页 ebay.com",
+      "source": "https://www.ebay.com/itm/145695514436",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "NP:10": {
+      "url": "https://www.mir-monet.ru/uploadedFiles/eshopimages/big/img_8887_2.jpg",
+      "credit": "尼泊尔 10 纸币正面 · 来源网页 mir-monet.ru",
+      "source": "https://www.mir-monet.ru/store/nepal-1/10-rupiy-1985g-nepal-gazeli-sostoyanie-unc/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "NP:20": {
+      "url": "https://numizmat.ru/upload/iblock/3ff/o47inrcy6hoabaa6ehbn88rle9qy0wc4.jpg",
+      "credit": "尼泊尔 20 纸币正面 · 来源网页 numizmat.ru",
+      "source": "https://numizmat.ru/catalog/banknoty-azii/bw_0762_20_rupiy_2020_goda_nepal/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "NP:50": {
+      "url": "https://numizm.at/upload/cache_images/registered/47/61/476188/476188_1145_570.jpg",
+      "credit": "尼泊尔 50 纸币正面 · 来源网页 numizm.at",
+      "source": "https://numizm.at/catalog/products/k12_06610_50_rupiy_1997_goda_nepal/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "NP:100": {
+      "url": "https://numizm.at/upload/cache_images/registered/91/15/911518/911518_1800_842.jpg",
+      "credit": "尼泊尔 100 纸币正面 · 来源网页 numizm.at",
+      "source": "https://numizm.at/catalog/products/t11_52304_100_rupiy_2019_goda_nepal/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "NP:500": {
+      "url": "https://www.mcoin.ru/img_catalog_3/8-41281-86112-img.jpg?w=500",
+      "credit": "尼泊尔 500 纸币正面 · 来源网页 mcoin.ru",
+      "source": "https://www.mcoin.ru/eng/catalog/goods/8/2/64/41281/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "NP:1000": {
+      "url": "https://bonist-shop.ru/image/cache/catalog/nepal/bonscan_07-17-2021_00027-1280x720.jpg",
+      "credit": "尼泊尔 1,000 纸币正面 · 来源网页 bonist-shop.ru",
+      "source": "https://bonist-shop.ru/banknoty-mira/nepal-1000-rupij-b-d-1981-1996-god-nepal-1000-rupee-nd-1981-1996-year-p-36d-unc",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "BT:1": {
+      "url": "https://www.numiscollection.com/upload/image/bhutan-1-ngultrum---dragons---simtokha-palace---2019--2021----pnew-p-image-139539-grande.jpg",
+      "credit": "不丹 1 纸币正面 · 来源网页 numiscollection.com",
+      "source": "https://www.numiscollection.com/bhutan-1-ngultrum-dragons-simtokha-palace-2019-2021-pnew-a37828-en.html",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "BT:5": {
+      "url": "https://bonist-shop.ru/image/cache/catalog/butan/P-2-D.1-05220401-1280x720.jpg",
+      "credit": "不丹 5 纸币正面 · 来源网页 bonist-shop.ru",
+      "source": "https://bonist-shop.ru/butan-5-ngultrum-nd-1974-bhutan-5-ngultrum-nd-1974-p-2-unc",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "BT:10": {
+      "url": "https://img.ma-shops.com/schmuckstube/pic/4293_img_20180416_0001.jpg",
+      "credit": "不丹 10 纸币正面 · 来源网页 ma-shops.com",
+      "source": "https://www.ma-shops.com/schmuckstube/item.php?id=4293&curr=USD",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "BT:20": {
+      "url": "https://numizm.at/upload/cache_images/registered/63/58/635874/635874_1215_570.jpg",
+      "credit": "不丹 20 纸币正面 · 来源网页 numizm.at",
+      "source": "https://numizm.at/catalog/products/k12_53537_20_ngultrum_2000_goda_butan/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "BT:50": {
+      "url": "https://shopofmoney.com/upload/resize_cache/iblock/bf8/1152_543_1b25474c1f3495a1d659118ac4bb19ea1/g30bkvoo17wrrh82fj7cy7irq3pernv7.jpg",
+      "credit": "不丹 50 纸币正面 · 来源网页 shopofmoney.com",
+      "source": "https://shopofmoney.com/catalog/aziya/butan/butan-50-ngultrum-2008/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "BT:100": {
+      "url": "https://img.ma-shops.com/abram/pic/3248_bhut37-2291.jpg",
+      "credit": "不丹 100 纸币正面 · 来源网页 ma-shops.com",
+      "source": "https://www.ma-shops.com/abram/item.php?id=3248&lang=ru",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "BT:500": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/500_Ngultrum_banknote_1st_series_%28B%29.png",
+      "credit": "不丹 500 纸币正面 · 来源网页 ru.wikipedia.org",
+      "source": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:500_Ngultrum_banknote_1st_series_(B).png",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "BT:1000": {
+      "url": "https://imperial-mag.ru/img/s/L3Nob3BfMy84LzMvMC9pdGVtXzgzMDgzL2l0ZW1faW1hZ2U4MzA4My5qcGc/large/1000-ngultrum-2008-butan-avers.jpg?signed=TIOFpxLrv72dmouXAD-JXg&at=1674745211",
+      "credit": "不丹 1,000 纸币正面 · 来源网页 imperial-mag.ru",
+      "source": "https://imperial-mag.ru/banknoty/mir/1000-ngultrum-2008-butan",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "MV:5": {
+      "url": "https://www.leftovercurrency.com/app/uploads/2018/10/5-maldivian-rufiyaa-banknote-1.jpg",
+      "credit": "马尔代夫 5 纸币正面 · 来源网页 leftovercurrency.com",
+      "source": "https://www.leftovercurrency.com/exchange/maldivian-rufiyaa/current-maldivian-rufiyaa-banknotes/5-maldivian-rufiyaa-banknote/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "MV:10": {
+      "url": "https://numizmat.ru/upload/iblock/0c4/qdhrh83y3298s1d4hyxmyeskookj2o1d.jpg",
+      "credit": "马尔代夫 10 纸币正面 · 来源网页 numizmat.ru",
+      "source": "https://numizmat.ru/catalog/banknoty-azii/bw_2101_10_rufiy_2018_goda_maldivy/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "MV:20": {
+      "url": "https://bonist-shop.ru/image/cache/catalog/maldivi/16-1280x720.jpg",
+      "credit": "马尔代夫 20 纸币正面 · 来源网页 bonist-shop.ru",
+      "source": "https://bonist-shop.ru/banknoty-azii/maldivy-maldives/maldivskie-ostrova-20-rufiya-1987-maldives-20-rufiyaa-1987-p-12b-unc",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "MV:50": {
+      "url": "https://www.numiscollection.com/upload/image/maldives-50-rufiyaa--pupils---lighthouse---polymer-2022-p-image-179563-grande.jpg",
+      "credit": "马尔代夫 50 纸币正面 · 来源网页 numiscollection.com",
+      "source": "https://www.numiscollection.com/maldives-50-rufiyaa-pupils-lighthouse-polymer-2022-a56484-en.html",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "MV:100": {
+      "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632_webp/988d9031043059.563e72ed9578e.jpg",
+      "credit": "马尔代夫 100 纸币正面 · 来源网页 behance.net",
+      "source": "https://www.behance.net/gallery/31043059/Banknote-Design-MVR-100?locale=it_IT",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "MV:500": {
+      "url": "https://www.numiscollection.com/upload/image/maldives-500-rufiyaa--hand-embroidery---local-crafts---polymer---2015---letter-h-p-image-188861-grande.jpg",
+      "credit": "马尔代夫 500 纸币正面 · 来源网页 numiscollection.com",
+      "source": "https://www.numiscollection.com/maldives-500-rufiyaa-hand-embroidery-local-crafts-polymer-2015-letter-h-a61361-en.html",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "MV:1000": {
+      "url": "https://www.realbanknotes.com/upload/166/Maldives_p31_1000_Rufiyaa_b.jpg",
+      "credit": "马尔代夫 1,000 纸币正面 · 来源网页 realbanknotes.com",
+      "source": "https://www.realbanknotes.com/banknote/50980-maldives-p31-1000-rufiyaa-from-2015",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "AF:10": {
+      "url": "https://numizmat.ru/upload/iblock/37b/noro27b4prj5v6zh5d2ky0elzbr01ivh.jpg",
+      "credit": "阿富汗 10 纸币正面 · 来源网页 numizmat.ru",
+      "source": "https://numizmat.ru/archive/banknoty-azii/bt_1512_10_afgani_2004_goda_sh_1383_afganistan/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "AF:20": {
+      "url": "https://bonist-shop.ru/image/cache/catalog/Afghanistan/reciept_09-15-2022_0024-1280x720.jpg",
+      "credit": "阿富汗 20 纸币正面 · 来源网页 bonist-shop.ru",
+      "source": "https://bonist-shop.ru/banknoty-mira/banknoty-azii/afganistan-20-afgani-sh-1383-2004-g-afghanistan-20-afghanis-sh-1383-2004-r-68b-2-unc",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "AF:50": {
+      "url": "https://www.numiscollection.com/upload/image/afghanistan-50-afghanis-roi-muhammad-zahir---mosque---1961-p-image-119464-grande.jpg",
+      "credit": "阿富汗 50 纸币正面 · 来源网页 numiscollection.com",
+      "source": "https://www.numiscollection.com/afghanistan-50-afghanis-roi-muhammad-zahir-mosque-1961-a27807-en.html",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "AF:100": {
+      "url": "https://www.mcoin.ru/img_catalog_3/8-27704-56731-img.jpg?w=500",
+      "credit": "阿富汗 100 纸币正面 · 来源网页 mcoin.ru",
+      "source": "https://www.mcoin.ru/eng/catalog/goods/8/2/49/27704/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "AF:500": {
+      "url": "https://avatars.mds.yandex.net/get-mpic/4255269/2a00000192db84ccb2668bf09cff4091a44d/orig",
+      "credit": "阿富汗 500 纸币正面 · 来源网页 Yandex Market",
+      "source": "https://market.yandex.ru/card/banknota-afganistan-500-afgani-1979-god-xf-pick-59a/4380191254?utm_source_service=img&icookie=z8d8b%2BvNfDNkwaJYmTr2vcBtwP%2BzIjPUxIcKb7v4oaVqJRD5Zc2zb9KmZ0qJB1JeNzc8PZcsylhb2x%2BdC5QcqNYtERA%3D&wprid=1797534657255563-3074282053431008370-hxb4fwdtnschqpfa-BAL&src_pof=972",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "AF:1000": {
+      "url": "https://bonist-shop.ru/image/cache/catalog/afganistan/57-1280x720.jpg",
+      "credit": "阿富汗 1,000 纸币正面 · 来源网页 bonist-shop.ru",
+      "source": "https://bonist-shop.ru/banknoty-mira/banknoty-azii/afganistan-1000-afgani-sh-1370-1991-g-afghanistan-1000-afghanis-sh-1370-1991-r-61s-unc",
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     }
   }
