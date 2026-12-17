@@ -475,7 +475,7 @@
       foot = '<span class="nc-hint">' + (wanted ? "♥ 在心愿单" : "点击查看") + "</span>";
     }
     var lenCls = String(n.label).length >= 6 ? " sm" : "";
-    return '<div class="note-card ' + cls + (photo ? " has-photo" : "") + '" role="button" tabindex="0" data-key="' + esc(n.key) + '" data-note="' + esc(n.id) + '">' +
+    return '<div class="note-card ' + cls + (photo ? " has-photo" : "") + '" role="button" tabindex="0" data-key="' + esc(n.key) + '" data-note="' + esc(n.id) + '" style="--art:' + esc(n.color || "#6f8fa8") + '">' +
       '<div class="nc-top"><span class="nc-no">No.' + pad2(j + 1) + "</span><span class=\"nc-tags\">" + tags + "</span></div>" +
       '<div class="nc-art' + (photo ? " has-photo" : "") + '">' + artHtml(c, n, o) +
         (o ? '<span class="nc-stamp">✓</span>' : (wanted ? '<span class="nc-want">♥</span>' : "")) +
@@ -535,7 +535,11 @@
       "</div>" +
       (rows.length ? '<div class="notes-grid" id="notesGrid">' + rows.join("") + "</div>"
         : '<div class="empty"><span class="empty-emoji">🗂️</span>' + (countryFilter === "owned" ? "这个地区还没有收录的纸币" : countryFilter === "missing" ? "太棒了，这个地区已经集齐！" : "这个地区还没有面额，点下面添加吧") + "</div>") +
-      '<button class="btn btn-sun wide" id="addNote">＋ 添加面额</button>';
+      '<div class="cd-actions">' +
+        '<button class="btn btn-sky" id="batchPhoto">📷 批量加照片</button>' +
+        '<button class="btn btn-sun" id="addNote">＋ 添加面额</button>' +
+      "</div>" +
+      '<input type="file" id="batchPhotoInput" accept="image/*" multiple hidden>';
 
     el.innerHTML = html;
 
@@ -569,6 +573,16 @@
     }
     var addBtn = $("#addNote");
     if (addBtn) addBtn.addEventListener("click", function () { openAddNoteSheet(c.id); });
+    var bpInput = $("#batchPhotoInput");
+    var bpBtn = $("#batchPhoto");
+    if (bpBtn && bpInput) {
+      bpBtn.addEventListener("click", function () { bpInput.click(); });
+      bpInput.addEventListener("change", function () {
+        var files = Array.prototype.slice.call(bpInput.files || []);
+        bpInput.value = "";
+        if (files.length) openBatchAssignSheet(c.id, files);
+      });
+    }
     var del = $("#delCountry");
     if (del) del.addEventListener("click", function () {
       if (!confirm("删除地区「" + c.name + "」及其全部面额和收录记录？")) return;
@@ -819,6 +833,92 @@
     else if (currentView === "stats") renderStats();
   }
 
+  /* ── 批量加照片：多选 → 自动按文件名里的数字匹配面额 → 可手动改 → 存本机 ── */
+  function openBatchAssignSheet(countryId, files) {
+    var c = catalog().filter(function (x) { return x.id === countryId; })[0];
+    if (!c) return;
+    var order = c.notes.map(function (n, i) { return { n: n, i: i }; });
+    var used = {};
+    var guessed = [];
+    function guess(file) {
+      var digits = (String(file.name).match(/\d+/g) || []);
+      var cands = [];
+      digits.forEach(function (d) { cands.push(d); });
+      if (digits.length > 1) cands.push(digits.join(""));
+      for (var i = 0; i < cands.length; i++) {
+        var v = num(cands[i]);
+        if (!v) continue;
+        for (var j = 0; j < order.length; j++) {
+          var n = order[j].n;
+          if (!used[n.key] && Math.abs(num(n.value) - v) < 1e-6) { used[n.key] = true; return n.key; }
+        }
+      }
+      return "";
+    }
+    files.forEach(function (f) { guessed.push(guess(f)); });
+    // 没猜出来的，顺次分配给还没有照片的面额
+    files.forEach(function (f, idx) {
+      if (guessed[idx]) return;
+      var pick = order.filter(function (x) { return !used[x.n.key] && !hasPhoto(x.n, state.owned[x.n.key]); })[0] ||
+        order.filter(function (x) { return !used[x.n.key]; })[0];
+      if (pick) { used[pick.n.key] = true; guessed[idx] = pick.n.key; }
+    });
+    var urls = files.map(function (f) { return URL.createObjectURL(f); });
+    var rows = files.map(function (f, idx) {
+      var opts = '<option value="">— 跳过这张 —</option>' + order.map(function (x) {
+        var k = x.n.key;
+        var sel = guessed[idx] === k ? " selected" : "";
+        return '<option value="' + esc(k) + '"' + sel + ">No." + pad2(x.i + 1) + " · " + esc(x.n.label) + " " + esc(c.symbol || "") + (x.n.issuer ? " · " + esc(x.n.issuer) : "") + (hasPhoto(x.n, state.owned[k]) ? "（已有照片）" : "") + "</option>";
+      }).join("");
+      return '<div class="bp-row"><img class="bp-thumb" src="' + urls[idx] + '" alt="">' +
+        '<div class="bp-info"><b>' + esc(f.name) + "</b>" +
+        '<span class="bp-size">' + Math.max(1, Math.round(f.size / 1024)) + " KB</span>" +
+        '<select data-bp="' + idx + '">' + opts + "</select></div></div>";
+    }).join("");
+    var html =
+      '<div class="sheet-head"><div class="sh-title">批量加照片 <span class="sh-sub">' + esc(c.name) + " · " + files.length + " 张</span></div>" +
+      '<button class="icon-btn js-close" aria-label="关闭">✕</button></div>' +
+      '<p class="hint">按面额给每张照片选好位置（文件名里带面额数字会自动对上）。保存后会统一裁成 2:1 横版并显示在卡片上；照片只存在这台设备，不会上传或进仓库。还没收录的面额会自动标记为已收录。</p>' +
+      '<div class="bp-list">' + rows + "</div>" +
+      '<button class="btn btn-sun wide" id="bpSave">📷 保存照片</button>';
+    openSheet(html, function () {
+      $("#bpSave").addEventListener("click", function () {
+        var picks = [];
+        $all("#sheet select[data-bp]").forEach(function (sel) {
+          var idx = Number(sel.getAttribute("data-bp"));
+          var val = sel.value;
+          if (val) picks.push({ idx: idx, key: val });
+        });
+        if (!picks.length) { toast("还没有选择要保存的照片"); return; }
+        var done = 0;
+        var chain = Promise.resolve();
+        picks.forEach(function (p) {
+          chain = chain.then(function () {
+            return normalizePhoto(files[p.idx]).then(function (blob) {
+              return photoPut(p.key, blob).then(function () {
+                localPhotos.add(p.key);
+                if (photoURLs.has(p.key)) { URL.revokeObjectURL(photoURLs.get(p.key)); photoURLs.delete(p.key); }
+                if (!state.owned[p.key]) {
+                  state.owned[p.key] = { date: today(), price: "", cond: "UNC", source: "", memo: "" };
+                  if (state.want[p.key]) delete state.want[p.key];
+                }
+                done++;
+              });
+            }).catch(function () {});
+          });
+        });
+        chain.then(function () {
+          urls.forEach(function (u) { URL.revokeObjectURL(u); });
+          save();
+          closeSheet();
+          if (currentView === "country" && currentCountryId) { renderCountry(currentCountryId); hydratePhotos($("#view-country")); }
+          hydratePhotos($("#view-country"));
+          toast("已添加 " + done + " 张照片 📷");
+        });
+      });
+    });
+  }
+
   /* ── 添加自定义面额 ── */
   function swatchRow(selected) {
     return SWATCHES.map(function (col, i) {
@@ -1050,7 +1150,7 @@
           "<li><b>收录范围</b>：全世界 152 个国家和地区、933 个当前流通纸币面额（按 ISO 货币归并，欧元区、西非/中非法郎区等共用货币合并为一张地区卡）。</li>" +
           "<li><b>只按面额算</b>：不区分年份、签名与发行版别；纪念钞、已停止流通的旧版、硬币与辅币不计入。</li>" +
           "<li><b>少见面额</b>：标有「少见」的面额仍计入全套，但会单独提示（如老挝 500 基普、美国 2 美元、台湾 200 / 2,000 元）。</li>" +
-          "<li><b>纸币照片</b>：点「收进图鉴」后，卡片会用动漫卡框显示这张钞的真实照片——内置照片来自 Wikimedia Commons（美元 7 张公共领域；老挝 8 张 CC BY-SA 4.0，署名见 <code>assets/img/notes/CREDITS.json</code>）；其他币种的现行钞票多为发行机构版权作品，没有公开可打包的高清图（如越南暂无公开授权图源），可在详情页用相机拍自己的钞或粘贴图片链接，应用会自动统一成 2:1（640×320）横版。</li>" +
+          "<li><b>纸币照片</b>：点「收进图鉴」后，卡片会用对应纸币色块的动漫卡框显示真实照片——内置照片来自 Wikimedia Commons（美元 7 张公共领域；老挝 8 张 CC BY-SA 4.0，署名见 <code>assets/img/notes/CREDITS.json</code>）；其他币种的现行钞票多为发行机构版权作品，没有公开可打包的图源，可在面额详情页点 📷 拍自己的钞 / 贴图片链接，或在地区页点「批量加照片」一次选多张（自动按文件名面额数字匹配），都会统一成 2:1（640×320）横版并只保存在本机。</li>" +
           "<li><b>数据说明</b>：面额表整理自开源数据（mledoze/countries、iso4217-currencies-data）并人工校对部分地区，仅供参考；发现出入可在地区页自行增删面额。</li>" +
         "</ul>" +
         '<p class="hint tiny center">NoteDex · 开源动漫卡册风纸币图鉴 · MIT License</p>' +
