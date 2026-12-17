@@ -45,7 +45,8 @@ CONT_NAMES = {
     "OC": ("大洋洲", "OCEANIA"),
 }
 CONT_OF_CURATED = {"VN": "AS", "LA": "AS", "KH": "AS", "MM": "AS", "TH": "AS", "MY": "AS", "ID": "AS",
-                   "PH": "AS", "SG": "AS", "BN": "AS", "CN": "AS", "HK": "AS", "MO": "AS", "TW": "AS"}
+                   "PH": "AS", "SG": "AS", "BN": "AS", "CN": "AS", "HK": "AS", "MO": "AS", "TW": "AS",
+                   "US": "NA"}
 
 # 多国/地区共用的货币：合并成一张「货币区」卡片
 GROUP = {
