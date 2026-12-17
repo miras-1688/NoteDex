@@ -475,7 +475,7 @@
       foot = '<span class="nc-hint">' + (wanted ? "♥ 在心愿单" : "点击查看") + "</span>";
     }
     var lenCls = String(n.label).length >= 6 ? " sm" : "";
-    return '<div class="note-card ' + cls + '" role="button" tabindex="0" data-key="' + esc(n.key) + '" data-note="' + esc(n.id) + '">' +
+    return '<div class="note-card ' + cls + (photo ? " has-photo" : "") + '" role="button" tabindex="0" data-key="' + esc(n.key) + '" data-note="' + esc(n.id) + '">' +
       '<div class="nc-top"><span class="nc-no">No.' + pad2(j + 1) + "</span><span class=\"nc-tags\">" + tags + "</span></div>" +
       '<div class="nc-art' + (photo ? " has-photo" : "") + '">' + artHtml(c, n, o) +
         (o ? '<span class="nc-stamp">✓</span>' : (wanted ? '<span class="nc-want">♥</span>' : "")) +
@@ -1050,7 +1050,7 @@
           "<li><b>收录范围</b>：全世界 152 个国家和地区、933 个当前流通纸币面额（按 ISO 货币归并，欧元区、西非/中非法郎区等共用货币合并为一张地区卡）。</li>" +
           "<li><b>只按面额算</b>：不区分年份、签名与发行版别；纪念钞、已停止流通的旧版、硬币与辅币不计入。</li>" +
           "<li><b>少见面额</b>：标有「少见」的面额仍计入全套，但会单独提示（如老挝 500 基普、美国 2 美元、台湾 200 / 2,000 元）。</li>" +
-          "<li><b>纸币照片</b>：点「收进图鉴」后可显示照片——内置照片来自 Wikimedia Commons 公共领域文件（目前为美元 7 张，见 <code>assets/img/notes/CREDITS.json</code>）；其他币种的现行钞票多为发行机构版权作品，没有公开可打包的高清图，可在详情页用相机拍自己的钞或粘贴图片链接，应用会自动统一成 2:1（640×320）横版。</li>" +
+          "<li><b>纸币照片</b>：点「收进图鉴」后，卡片会用动漫卡框显示这张钞的真实照片——内置照片来自 Wikimedia Commons（美元 7 张公共领域；老挝 8 张 CC BY-SA 4.0，署名见 <code>assets/img/notes/CREDITS.json</code>）；其他币种的现行钞票多为发行机构版权作品，没有公开可打包的高清图（如越南暂无公开授权图源），可在详情页用相机拍自己的钞或粘贴图片链接，应用会自动统一成 2:1（640×320）横版。</li>" +
           "<li><b>数据说明</b>：面额表整理自开源数据（mledoze/countries、iso4217-currencies-data）并人工校对部分地区，仅供参考；发现出入可在地区页自行增删面额。</li>" +
         "</ul>" +
         '<p class="hint tiny center">NoteDex · 开源动漫卡册风纸币图鉴 · MIT License</p>' +

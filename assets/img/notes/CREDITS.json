@@ -1,50 +1,106 @@
 {
+ "LA:1000": {
+  "img": "assets/img/notes/LA-1000.webp",
+  "file": "1000 Laotian kip in 2003 Obverse.jpg",
+  "credit": "Panxang rachavong 3000 / Wikimedia Commons · CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:1000_Laotian_kip_in_2003_Obverse.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "LA:10000": {
+  "img": "assets/img/notes/LA-10000.webp",
+  "file": "10000 Laotian kip in 2002 Obverse.jpg",
+  "credit": "Panxang rachavong 3000 / Wikimedia Commons · CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:10000_Laotian_kip_in_2002_Obverse.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "LA:100000": {
+  "img": "assets/img/notes/LA-100000.webp",
+  "file": "100.000 Laotian kip in 2020 Obverse.jpg",
+  "credit": "Bank of Lao PDR (bol.gov.la) / Wikimedia Commons · CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:100.000_Laotian_kip_in_2020_Obverse.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "LA:2000": {
+  "img": "assets/img/notes/LA-2000.webp",
+  "file": "2000 Laotian kip in 2011 Obverse.jpg",
+  "credit": "Panxang rachavong 3000 / Wikimedia Commons · CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2000_Laotian_kip_in_2011_Obverse.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "LA:20000": {
+  "img": "assets/img/notes/LA-20000.webp",
+  "file": "20000 Laotian kip in 2003 Obverse.jpg",
+  "credit": "Panxang rachavong 3000 / Wikimedia Commons · CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:20000_Laotian_kip_in_2003_Obverse.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "LA:500": {
+  "img": "assets/img/notes/LA-500.webp",
+  "file": "500 Laotian kip in 1988 Obverse.jpg",
+  "credit": "Panxang rachavong 3000 / Wikimedia Commons · CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:500_Laotian_kip_in_1988_Obverse.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "LA:5000": {
+  "img": "assets/img/notes/LA-5000.webp",
+  "file": "5000 Laotian kip in 2003 Obverse.jpg",
+  "credit": "Panxang rachavong 3000 / Wikimedia Commons · CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:5000_Laotian_kip_in_2003_Obverse.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "LA:50000": {
+  "img": "assets/img/notes/LA-50000.webp",
+  "file": "50000 Laotian kip in 2004 Obverse.jpg",
+  "credit": "Panxang rachavong 3000 / Wikimedia Commons · CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:50000_Laotian_kip_in_2004_Obverse.jpg",
+  "license": "CC BY-SA 4.0"
+ },
  "US:1": {
   "img": "assets/img/notes/US-1.webp",
   "file": "Obverse of the series 2021 $1 Federal Reserve Note.jpg",
-  "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons (Public domain)",
+  "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons · Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Obverse_of_the_series_2021_$1_Federal_Reserve_Note.jpg",
   "license": "Public domain"
  },
  "US:10": {
   "img": "assets/img/notes/US-10.webp",
   "file": "Obverse of the series 2021 $10 Federal Reserve Note.jpg",
-  "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons (Public domain)",
+  "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons · Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Obverse_of_the_series_2021_$10_Federal_Reserve_Note.jpg",
   "license": "Public domain"
  },
  "US:100": {
   "img": "assets/img/notes/US-100.webp",
   "file": "Obverse of the $100 Federal Reserve Note.jpg",
-  "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons (Public domain)",
+  "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons · Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Obverse_of_the_$100_Federal_Reserve_Note.jpg",
   "license": "Public domain"
  },
  "US:2": {
   "img": "assets/img/notes/US-2.webp",
   "file": "US $2 bill obverse series 2003 A.jpg",
-  "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons (Public domain)",
+  "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons · Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:US_$2_bill_obverse_series_2003_A.jpg",
   "license": "Public domain"
  },
  "US:20": {
   "img": "assets/img/notes/US-20.webp",
   "file": "Obverse of the series 2017A $20 Federal Reserve Note.jpg",
-  "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons (Public domain)",
+  "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons · Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Obverse_of_the_series_2017A_$20_Federal_Reserve_Note.jpg",
   "license": "Public domain"
  },
  "US:5": {
   "img": "assets/img/notes/US-5.webp",
   "file": "Obverse of the series 2021 $5 Federal Reserve Note.jpg",
-  "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons (Public domain)",
+  "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons · Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Obverse_of_the_series_2021_$5_Federal_Reserve_Note.jpg",
   "license": "Public domain"
  },
  "US:50": {
   "img": "assets/img/notes/US-50.webp",
   "file": "Obverse of the $50 Federal Reserve Note.jpg",
-  "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons (Public domain)",
+  "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons · Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Obverse_of_the_$50_Federal_Reserve_Note.jpg",
   "license": "Public domain"
  }

@@ -30,8 +30,17 @@ def api(**params):
     return json.load(urllib.request.urlopen(req, timeout=40))
 
 def fetch_bytes(url):
-    req = urllib.request.Request(url, headers=UA)
-    return urllib.request.urlopen(req, timeout=90).read()
+    last = None
+    for wait in (0, 10, 25, 50):
+        if wait:
+            time.sleep(wait)
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            return urllib.request.urlopen(req, timeout=90).read()
+        except Exception as e:
+            last = e
+            print("   retry in", wait, "->", e)
+    raise last
 
 def normalize(img):
     img = img.convert("RGBA")
@@ -80,7 +89,7 @@ def main(force=False):
             img = Image.open(io.BytesIO(raw))
             normalize(img).save(out_path, "WEBP", quality=86, method=6)
             print("OK  ", k, "->", out_name, os.path.getsize(out_path) // 1024, "KB")
-            time.sleep(0.5)
+            time.sleep(2.0)
         credits[k] = {
             "img": "assets/img/notes/" + out_name,
             "file": src[k]["file"],

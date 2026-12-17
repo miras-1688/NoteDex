@@ -21,8 +21,8 @@
 
 - **全世界 152 个国家和地区、933 个现行流通面额**，按 **亚洲 / 欧洲 / 非洲 / 北美洲 / 南美洲 / 大洋洲** 六大洲分组；共用货币（欧元区、西非/中非法郎区、东加勒比元区、太平洋法郎区、加勒比盾区）合并为一张地区卡。
 - **图鉴式收藏**：每个地区是一张带国旗的卡片，每个面额是一张卡。未收录是虚线空槽，收录后点亮，盖上 ✓ 章，集齐后盖上「⭐ 集齐」章。每个国家还有国旗 SVG（[lipis/flag-icons](https://github.com/lipis/flag-icons)，MIT），离线可用。
-- **收录后显示统一照片**：点「收进图鉴」后，卡片会显示这张钞的照片——统一为 **2:1 横版（640×320）**。
-  - 内置真实照片：目前为**美元 7 张**（公共领域，来自 Wikimedia Commons，来源与署名见 [assets/img/notes/CREDITS.json](assets/img/notes/CREDITS.json)）。
+- **收录后显示统一照片**：点「收进图鉴」后，卡片会显示这张钞的真实照片——**动漫镭射卡框**（彩虹渐变描边 + 墨线内框 + 小星星 + 一道反光）里嵌真实纸币图，统一为 **2:1 横版（640×320）**。
+  - 内置真实照片：**美国 7 张**（美元 1/2/5/10/20/50/100，公共领域）+ **老挝 8 张**（500–100,000 基普，CC BY-SA 4.0），来自 Wikimedia Commons，作者与许可见 [assets/img/notes/CREDITS.json](assets/img/notes/CREDITS.json)。
   - 其他币种：可在面额详情页里点 **📷 加照片**（直接调用手机相机／相册，自动裁进统一 2:1 画框并居中留暖白边）或 **🔗 图片链接**（贴一个图片地址）；点照片可放大看大图。
 - **记录每张钞**：品相（默认 UNC，可选 AUNC / XF / VF / F）、到手价（¥）、到手日期、入手渠道、备注。
 - **心愿单**：没收录的钞可以先点 ♡ 加入心愿单，统计页会单独列出。
@@ -54,15 +54,18 @@
 - 国家/地区、中文名、大洲、货币符号：[mledoze/countries](https://github.com/mledoze/countries)（ODbL）
 - 各货币现行面额：[iso4217-currencies-data](https://www.npmjs.com/package/iso4217-currencies-data)（ODbL，整理自维基百科货币信息框）
 - 国旗：[lipis/flag-icons](https://github.com/lipis/flag-icons)（MIT）
-- 内置真实照片：Wikimedia Commons 公共领域文件（USD）
+- 内置真实照片：Wikimedia Commons（USD 公共领域；LAK CC BY-SA 4.0，见 `assets/img/notes/CREDITS.json`）
 - 重新生成面额表：`python tools/build_world.py`（缓存下载到 `tools/.cache/`，手工校对项在 `tools/curated.json`）
 
 ## 关于纸币照片
 
-现行流通纸币的图案在绝大多数国家和地区受发行机构版权保护；可自由使用的公开图源（Wikimedia Commons 的公共领域 / CC 文件）只覆盖少数币种（例如美元）。因此本项目的做法是：
+现行流通纸币的图案在绝大多数国家和地区受发行机构版权保护；可自由使用的公开图源（Wikimedia Commons 的公共领域 / CC 文件）只覆盖少数币种。因此本项目的做法是：
 
-1. 内置能够合法打包的真实照片（目前是美元 7 张，统一处理成 640×320 WebP）；
-2. 每个面额收录后都可以 **自己拍照 / 选图 / 贴图片链接**，应用自动把任意图片统一成相同的 2:1 比例和尺寸，卡册看起来整齐一致；
+1. 内置能够合法打包的真实照片，统一处理成 640×320 WebP，卡片上套动漫镭射卡框显示：
+   - **美元 7 张**：美国印钞局作品，公共领域；
+   - **老挝 8 张**：Wikimedia Commons 用户 Panxang rachavong 3000 及老挝央行（100,000 基普 2020 版）上传，**CC BY-SA 4.0**，署名与原始链接见 [assets/img/notes/CREDITS.json](assets/img/notes/CREDITS.json)，归一化后的图片同样按 CC BY-SA 4.0 提供。
+   - **越南**：查过 Wikimedia Commons、各语言维基百科和 Openverse，现行越南聚合物钞没有公开授权的图片（越南央行持有版权），所以越南页面暂无内置照片；在面额详情页点 **📷 加照片** 拍自己的钞、或 **🔗 贴图片链接**，显示效果与美国 / 老挝完全相同。
+2. 每个面额收录后都可以 **自己拍照 / 选图 / 贴图片链接**，应用自动把任意图片统一成相同的 2:1 比例和尺寸；
    - 本机上传的照片存在浏览器 IndexedDB 里，不上传服务器、不随 JSON 备份导出；
    - 图片链接会随收藏记录一起云同步。
 3. 没有照片时显示卡通纸币插画（程序绘制的示意图，不是真实纸币图案）。
@@ -168,4 +171,7 @@ NoteDex/
 
 ## License
 
-[MIT](LICENSE)
+- 代码与文档：[MIT](LICENSE)
+- 国旗 SVG：[lipis/flag-icons](https://github.com/lipis/flag-icons)（MIT）
+- 内置照片：美元 7 张为公共领域；老挝 8 张为 CC BY-SA 4.0（署名见 [CREDITS.json](assets/img/notes/CREDITS.json)），相应处理后的图片同样按 CC BY-SA 4.0 提供
+- 面额数据：mledoze/countries 与 iso4217-currencies-data（ODbL）
