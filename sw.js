@@ -1,5 +1,5 @@
-/* NoteDex 离线壳：静态资源走缓存优先 + 后台刷新；个人数据在 localStorage / 同步 API，不进缓存 */
-const CACHE_NAME = "notedex-shell-v12";
+/* NoteDex 离线壳：页面与静态资源都走「网络优先，失败回退缓存」，保证更新后立刻生效；个人数据在 localStorage / 同步 API，不进缓存 */
+const CACHE_NAME = "notedex-shell-v13";
 const SHELL = [
   "./",
   "./index.html",
@@ -40,7 +40,7 @@ self.addEventListener("fetch", (event) => {
   if (url.origin !== self.location.origin) return;
 
   if (request.mode === "navigate") {
-    const network = fetch(request).then((response) => {
+    const network = fetch(request, { cache: "no-store" }).then((response) => {
       if (response.ok) {
         const copy = response.clone();
         caches.open(CACHE_NAME).then((cache) => cache.put("./index.html", copy));
@@ -56,17 +56,14 @@ self.addEventListener("fetch", (event) => {
     SHELL.some((path) => new URL(path, self.location.href).pathname === url.pathname);
   if (!isAsset) return;
 
-  const cached = caches.match(request, { ignoreSearch: true });
-  const refresh = fetch(request).then((response) => {
-    if (response.ok) {
-      const copy = response.clone();
-      caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
-    }
-    return response;
-  }).catch(() => null);
-
-  event.waitUntil(refresh.then(() => undefined));
+  // 网络优先：在线时永远拿最新文件并更新缓存；离线时回退缓存
   event.respondWith(
-    cached.then((response) => response || refresh).then((response) => response || Response.error())
+    fetch(request).then((response) => {
+      if (response && response.ok) {
+        const copy = response.clone();
+        caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
+      }
+      return response;
+    }).catch(() => caches.match(request, { ignoreSearch: true }))
   );
 });
