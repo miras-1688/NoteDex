@@ -76,72 +76,6 @@
       "credit": "Bank of Lao PDR (bol.gov.la) / Wikimedia Commons · CC BY-SA 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:100.000_Laotian_kip_in_2020_Obverse.jpg"
     },
-    "VN:500000": {
-      "url": "https://auction.conros.ru/img/671/5565+.jpg",
-      "credit": "Vietnam 500,000 đồng 聚合物钞正面 · 来源网页 auction.conros.ru",
-      "source": "https://auction.conros.ru/lot/2116736/671/1/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
-    },
-    "VN:200000": {
-      "url": "https://i.ebayimg.com/images/g/MfcAAOSwafNjLKHX/s-l1600.jpg",
-      "credit": "Vietnam 200,000 đồng 聚合物钞正面 · 来源网页 ebay.com",
-      "source": "https://www.ebay.com/itm/224169451114",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
-      "crop": [
-        135,
-        48,
-        1475,
-        552
-      ]
-    },
-    "VN:100000": {
-      "url": "https://i.ebayimg.com/images/g/pFcAAOSw-W1jLKF5/s-l500.jpg",
-      "credit": "Vietnam 100,000 đồng 聚合物钞正面 · 来源网页 ebay.com",
-      "source": "https://www.ebay.com/itm/100-000-VIETNAM-DONG-Polymer-Banknote-100K-VND-Viet-Nam-Travel-Cash-/363089328728?_ul=IL",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
-      "crop": [
-        10,
-        188,
-        486,
-        393
-      ]
-    },
-    "VN:50000": {
-      "url": "https://static.anumis.ru/global/images/photos/0343/huge/3461358.jpg",
-      "credit": "越南 50,000 纸币正面 · 来源网页 volkhov.anumis.ru",
-      "source": "https://volkhov.anumis.ru/auc343/id1697590/bony/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
-    },
-    "VN:20000": {
-      "url": "https://i.ebayimg.com/images/g/u~UAAOSwmFdeyRf0/s-l1600.jpg",
-      "credit": "Vietnam 20,000 đồng 聚合物钞正面 · 来源网页 ebay.nl",
-      "source": "https://www.ebay.nl/itm/194955839465",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
-    },
-    "VN:10000": {
-      "url": "https://avatars.mds.yandex.net/get-mpic/19830206/2a0000019c608b39a560344f472754c82795/orig",
-      "credit": "Vietnam 10,000 đồng 聚合物钞正面 · 来源网页 Yandex Market",
-      "source": "https://market.yandex.ru/card/banknota-nominalom-10000-dong-vyetnama-2006-2024-godov-sostoyaniye-unc-p-119-34435/103814196253",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
-    },
-    "VN:5000": {
-      "url": "https://numizm.at/upload/cache_images/registered/90/61/906191/906191_1631_771.jpg",
-      "credit": "越南 5,000 纸币正面 · 来源网页 numizm.at",
-      "source": "https://numizm.at/catalog/products/k12_91535_5000_dongov_1991_goda_vetnam/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
-    },
-    "VN:2000": {
-      "url": "https://21coins.ru/image/cache/catalog/bonds/vietnam/vietnam-1988-2000dong-fabrika2-1200x800.jpg",
-      "credit": "Vietnam 2,000 đồng 纸钞正面 · 来源网页 21coins.ru",
-      "source": "https://21coins.ru/banknoti/bonds-asia/bonds-vietnam/vietnam-1988-2000dong-fabrika.html",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
-    },
-    "VN:1000": {
-      "url": "https://ir.ozone.ru/s3/multimedia-1-3/9080615631.jpg",
-      "credit": "Vietnam 1,000 đồng 纸钞正面 · 来源网页 ozon.ru",
-      "source": "https://www.ozon.ru/product/banknota-1000-dong-inostrannaya-kupyura-vetnam-3532813748/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
-    },
     "KH:50": {
       "url": "https://21coins.ru/image/cache/catalog/bonds/khambodia/khambodia-2002-50riels-plotina-1200x800.jpg",
       "credit": "柬埔寨 50 纸币正面 · 来源网页 21coins.ru",
@@ -1185,6 +1119,78 @@
       "credit": "阿富汗 1,000 纸币正面 · 来源网页 bonist-shop.ru",
       "source": "https://bonist-shop.ru/banknoty-mira/banknoty-azii/afganistan-1000-afgani-sh-1370-1991-g-afghanistan-1000-afghanis-sh-1370-1991-r-61s-unc",
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+    },
+    "VN:100": {
+      "manual": true,
+      "credit": "越南 100 đồng 纸币正面 · 作者自拍（nekodrop 传入集合）",
+      "source": "用户自摄",
+      "license": "作者自摄，随项目提供"
+    },
+    "VN:200": {
+      "manual": true,
+      "credit": "越南 200 đồng 纸币正面 · 作者自拍（nekodrop 传入集合）",
+      "source": "用户自摄",
+      "license": "作者自摄，随项目提供"
+    },
+    "VN:500": {
+      "manual": true,
+      "credit": "越南 500 đồng 纸币正面 · 作者自拍（nekodrop 传入集合）",
+      "source": "用户自摄",
+      "license": "作者自摄，随项目提供"
+    },
+    "VN:1000": {
+      "manual": true,
+      "credit": "越南 1,000 đồng 纸币正面 · 作者自拍（nekodrop 传入集合）",
+      "source": "用户自摄",
+      "license": "作者自摄，随项目提供"
+    },
+    "VN:2000": {
+      "manual": true,
+      "credit": "越南 2,000 đồng 纸币正面 · 作者自拍（nekodrop 传入集合）",
+      "source": "用户自摄",
+      "license": "作者自摄，随项目提供"
+    },
+    "VN:5000": {
+      "manual": true,
+      "credit": "越南 5,000 đồng 纸币正面 · 作者自拍（nekodrop 传入集合）",
+      "source": "用户自摄",
+      "license": "作者自摄，随项目提供"
+    },
+    "VN:10000": {
+      "manual": true,
+      "credit": "越南 10,000 đồng 纸币正面 · 作者自拍（nekodrop 传入集合）",
+      "source": "用户自摄",
+      "license": "作者自摄，随项目提供"
+    },
+    "VN:20000": {
+      "manual": true,
+      "credit": "越南 20,000 đồng 纸币正面 · 作者自拍（nekodrop 传入集合）",
+      "source": "用户自摄",
+      "license": "作者自摄，随项目提供"
+    },
+    "VN:50000": {
+      "manual": true,
+      "credit": "越南 50,000 đồng 纸币正面 · 作者自拍（nekodrop 传入集合）",
+      "source": "用户自摄",
+      "license": "作者自摄，随项目提供"
+    },
+    "VN:100000": {
+      "manual": true,
+      "credit": "越南 100,000 đồng 纸币正面 · 作者自拍（nekodrop 传入集合）",
+      "source": "用户自摄",
+      "license": "作者自摄，随项目提供"
+    },
+    "VN:200000": {
+      "manual": true,
+      "credit": "越南 200,000 đồng 纸币正面 · 作者自拍（nekodrop 传入集合）",
+      "source": "用户自摄",
+      "license": "作者自摄，随项目提供"
+    },
+    "VN:500000": {
+      "manual": true,
+      "credit": "越南 500,000 đồng 纸币正面 · 作者自拍（nekodrop 传入集合）",
+      "source": "用户自摄",
+      "license": "作者自摄，随项目提供"
     }
   }
 }

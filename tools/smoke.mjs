@@ -45,7 +45,7 @@ await sleep(1800);
 
 ok((await ev("document.querySelectorAll('#homeList .country-card').length")) === 152, "首页渲染 152 个地区卡片");
 ok((await ev("document.querySelectorAll('#homeList .cont-sec').length")) === 6, "按 6 个大洲分组");
-ok((await ev("document.querySelector('.hero .stat b').textContent.trim()")) === "0/933", "初始 0/933");
+ok((await ev("document.querySelector('.hero .stat b').textContent.trim()")) === "0/936", "初始 0/936");
 ok((await ev("!!document.querySelector('#contChips [data-cont=\"EU\"]')")) === true, "大洲分类 chips 存在");
 
 // 大洲筛选

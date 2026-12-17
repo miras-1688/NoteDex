@@ -101,6 +101,53 @@ def find_note_quad(bgr):
     return quad / scale
 
 
+def find_note_quad_alt(bgr):
+    """备用找纸币：按“高饱和 / 较暗”的前景（纸币）而不是背景色差，
+    适合实拍照片（白纸页、透明活页夹、桌面等复杂背景）。"""
+    h, w = bgr.shape[:2]
+    scale = 900.0 / max(w, h) if max(w, h) > 900 else 1.0
+    small = cv2.resize(bgr, None, fx=scale, fy=scale, interpolation=cv2.INTER_AREA) if scale != 1.0 else bgr
+    hsv = cv2.cvtColor(small, cv2.COLOR_BGR2HSV)
+    S = hsv[:, :, 1].astype(np.int16); V = hsv[:, :, 2].astype(np.int16)
+    fg = ((S > 75) | (V < 135)).astype(np.uint8) * 255
+    b = max(4, int(min(small.shape[:2]) * 0.02))
+    fg[:b, :] = 0; fg[-b:, :] = 0; fg[:, :b] = 0; fg[:, -b:] = 0
+    fg = cv2.morphologyEx(fg, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_RECT, (25, 25)), iterations=2)
+    fg = cv2.morphologyEx(fg, cv2.MORPH_OPEN, cv2.getStructuringElement(cv2.MORPH_RECT, (9, 9)))
+    cnts, _ = cv2.findContours(fg, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+    total = small.shape[0] * small.shape[1]
+    best = None; best_area = 0
+    for c in cnts:
+        area = cv2.contourArea(c)
+        if area < total * 0.03 or area > total * 0.8:
+            continue
+        (cx, cy), (rw, rh), ang = cv2.minAreaRect(c)
+        if rw < 1 or rh < 1:
+            continue
+        ar = max(rw, rh) / max(1.0, min(rw, rh))
+        if ar < 1.45 or ar > 3.2:
+            continue
+        if area / (rw * rh) < 0.72:
+            continue
+        if area > best_area:
+            best_area = area; best = c
+    if best is None:
+        return None
+    quad = cv2.boxPoints(cv2.minAreaRect(best)).astype(np.float32)
+    return quad / scale
+
+
+def normalize_camera(img):
+    """实拍照片（活页册/桌面背景）专用：先用前景色找纸币，再透视矫正 + 白底；失败回退通用流程"""
+    bgr = cv2.cvtColor(np.array(img.convert("RGB")), cv2.COLOR_RGB2BGR)
+    quad = find_note_quad_alt(bgr)
+    if quad is not None:
+        warped = warp_note(bgr, quad)
+        if warped is not None:
+            return compose_white(warped)
+    return normalize(img)
+
+
 def warp_note(bgr, quad):
     """透视矫正：把四角拉成平直矩形，返回摆正的纸币 BGR 图或 None"""
     q = _order_pts(quad)
@@ -237,7 +284,7 @@ def main(force=False):
     src = json.load(open(os.path.join(HERE, "photo_sources.json"), encoding="utf-8"))["photos"]
     keys = sorted(src.keys())
     # 批量查 Commons 原图地址（仅 file 类型）
-    commons = [k for k in keys if src[k].get("file") and not src[k].get("url")]
+    commons = [k for k in keys if src[k].get("file") and not src[k].get("url") and not src[k].get("manual")]
     urls = {}
     for i in range(0, len(commons), 30):
         chunk = commons[i:i + 30]
@@ -260,6 +307,14 @@ def main(force=False):
         cc, nid = k.split(":", 1)
         out_name = f"{cc}-{nid}.webp"
         out_path = os.path.join(OUT, out_name)
+        if src[k].get("manual"):
+            credits[k] = {
+                "img": "assets/img/notes/" + out_name,
+                "credit": src[k].get("credit", ""),
+                "source": src[k].get("source", ""),
+                "license": src[k].get("license", "")
+            }
+            continue
         direct = src[k].get("url")
         info = urls.get(k)
         if not direct and not info:
