@@ -21,11 +21,12 @@
 
 - **全世界 152 个国家和地区、933 个现行流通面额**，按 **亚洲 / 欧洲 / 非洲 / 北美洲 / 南美洲 / 大洋洲** 六大洲分组；共用货币（欧元区、西非/中非法郎区、东加勒比元区、太平洋法郎区、加勒比盾区）合并为一张地区卡。
 - **图鉴式收藏**：每个地区是一张带国旗的卡片，每个面额是一张卡。未收录是虚线空槽，收录后点亮，盖上 ✓ 章，集齐后盖上「⭐ 集齐」章。每个国家还有国旗 SVG（[lipis/flag-icons](https://github.com/lipis/flag-icons)，MIT），离线可用。
-- **收录后显示统一照片**：点「收进图鉴」后，卡片会显示这张钞的真实照片——外面套 **按这张钞主色（纸币色块色）配色的动漫卡框**（色块描边 + 墨线内框 + 小星星 + 一道反光），统一为 **2:1 横版（640×320）**。
-  - 内置真实照片（共 24 张，均为正面、统一 640×320 WebP，出处见 [assets/img/notes/CREDITS.json](assets/img/notes/CREDITS.json)）：
+- **收录后显示统一照片**：点「收进图鉴」后，卡片会显示这张钞的真实照片——外面套 **按这张钞主色（纸币色块色）配色的动漫卡框**（色块描边 + 墨线内框 + 小星星 + 一道反光），统一为 **2:1 横版（640×320）**；图片处理时自动裁出纸币本体再等比放进统一内容框，所以每张图清晰可见、大小比例一致。
+  - 内置真实照片（共 79 张，11 个国家全覆盖，均为正面；每张自动裁出纸币本体后等比缩放居中到 640×320 统一画框，纸币在图中的大小比例一致；出处见 [assets/img/notes/CREDITS.json](assets/img/notes/CREDITS.json)）：
     - **美国 7 张**：美元 1/2/5/10/20/50/100，美国印钞局作品，公共领域（Wikimedia Commons）；
     - **老挝 8 张**：500–100,000 基普，CC BY-SA 4.0（Wikimedia Commons）；
-    - **越南 9 张**：1,000–500,000 盾，来自公开网页上的清晰参考图 / 商品图（来源站点与原始链接记录在 CREDITS.json）。
+    - **越南 9 张**：1,000–500,000 盾，公开网页参考图 / 商品图；
+    - **东南亚 55 张**：柬埔寨 11、缅甸 8、泰国 5、马来西亚 6、印度尼西亚 7、菲律宾 5、新加坡 6、文莱 7，取自公开网页上的清晰正面图（来源站点与原始链接记录在 CREDITS.json）。
   - 其他币种：可在面额详情页里点 **📷 加照片**（调用手机相机／相册，自动裁进统一 2:1 画框并居中留暖白边）或 **🔗 图片链接**（贴一个图片地址）；地区页还有 **📷 批量加照片**（一次多选，文件名带面额数字会自动匹配，可手动改）；点照片可放大看大图。
 - **记录每张钞**：品相（默认 UNC，可选 AUNC / XF / VF / F）、到手价（¥）、到手日期、入手渠道、备注。
 - **心愿单**：没收录的钞可以先点 ♡ 加入心愿单，统计页会单独列出。
@@ -57,7 +58,7 @@
 - 国家/地区、中文名、大洲、货币符号：[mledoze/countries](https://github.com/mledoze/countries)（ODbL）
 - 各货币现行面额：[iso4217-currencies-data](https://www.npmjs.com/package/iso4217-currencies-data)（ODbL，整理自维基百科货币信息框）
 - 国旗：[lipis/flag-icons](https://github.com/lipis/flag-icons)（MIT）
-- 内置真实照片：USD 公共领域 / LAK CC BY-SA 4.0（Wikimedia Commons）；VND 为公开网页参考图 —— 均见 `assets/img/notes/CREDITS.json`
+- 内置真实照片：USD 公共领域 / LAK CC BY-SA 4.0（Wikimedia Commons）；VND、KHR、MMK、THB、MYR、IDR、PHP、SGD、BND 为公开网页参考图 —— 均见 `assets/img/notes/CREDITS.json`
 - 重新生成面额表：`python tools/build_world.py`（缓存下载到 `tools/.cache/`，手工校对项在 `tools/curated.json`）
 
 ## 关于纸币照片
@@ -67,8 +68,8 @@
 1. 内置能够合法打包的真实照片，统一处理成 640×320 WebP，卡片上套动漫镭射卡框显示：
    - **美元 7 张**：美国印钞局作品，公共领域；
    - **老挝 8 张**：Wikimedia Commons 用户 Panxang rachavong 3000 及老挝央行（100,000 基普 2020 版）上传，**CC BY-SA 4.0**，署名与原始链接见 [assets/img/notes/CREDITS.json](assets/img/notes/CREDITS.json)，归一化后的图片同样按 CC BY-SA 4.0 提供。
-   - **越南 9 张**：Wikimedia Commons 上没有现行越南聚合物钞的可自由使用图片，这 9 张取自公开网页（俄语钱币商店、电商、eBay 等）上的清晰正面图，经手工挑选（确认面额与现行版、正面无遮挡）、裁切与统一归一化；**图片版权归原站点与越南央行**，在本项目里仅作收藏识别参考，如果你要商用或介意版权，可以在面额详情里用 **📷 换照片** 换成自己拍的、一键**🗑 删照片**，或直接替换 `assets/img/notes/VN-*.webp`。
-   - **其他 100 多个国家**：同样可以用面额详情页的 **📷 加照片 / 🔗 图片链接**，或地区页的 **📷 批量加照片**（一次多选，文件名里写 500000.jpg 之类会自动匹配面额，对不上可以下拉手动选），统一裁成 2:1 并显示同样的卡框；照片只存本机，不进仓库。想内置照片的话，把来源登记到 [tools/photo_sources.json](tools/photo_sources.json)（支持 Wikimedia 文件名或直链 URL + 可选 crop 裁切框），再运行 `python tools/fetch_photos.py` + `python tools/build_world.py` 即可。
+   - **越南 9 张 + 东南亚 55 张**：Wikimedia Commons 上没有这些国家现行钞票的可自由使用图片，它们取自公开网页（钱币商店、电商、eBay 等）上的清晰正面图，逐张人工核对（面额、现行版别、正面无遮挡、避开评级壳 / SPECIMEN / 背面 / 水印图）；**图片版权归原站点与各国发行方**，在本项目里仅作收藏识别参考，如果你要商用或介意版权，可以在面额详情里用 **📷 换照片 / 🗑 删照片** 逐张替换，或直接替换 `assets/img/notes/<国家>-*.webp`。
+   - **其他 100 多个国家/地区**：同样可以用面额详情页的 **📷 加照片 / 🔗 图片链接**，或地区页的 **📷 批量加照片**（一次多选，文件名里写 500000.jpg 之类会自动匹配面额，对不上可以下拉手动选），统一裁成 2:1 并显示同样的卡框；照片只存本机，不进仓库。想内置照片的话，把来源登记到 [tools/photo_sources.json](tools/photo_sources.json)（支持 Wikimedia 文件名或直链 URL + 可选 crop 裁切框），再运行 `python tools/fetch_photos.py` + `python tools/build_world.py` 即可（`normalize()` 会自动裁出纸币本体并放进统一内容框）。
 2. 每个面额收录后都可以 **自己拍照 / 选图 / 贴图片链接**，应用自动把任意图片统一成相同的 2:1 比例和尺寸；
    - 本机上传的照片存在浏览器 IndexedDB 里，不上传服务器、不随 JSON 备份导出；
    - 图片链接会随收藏记录一起云同步。
@@ -177,5 +178,5 @@ NoteDex/
 
 - 代码与文档：[MIT](LICENSE)
 - 国旗 SVG：[lipis/flag-icons](https://github.com/lipis/flag-icons)（MIT）
-- 内置照片：美元 7 张为公共领域；老挝 8 张为 CC BY-SA 4.0（署名见 [CREDITS.json](assets/img/notes/CREDITS.json)），相应处理后的图片同样按 CC BY-SA 4.0 提供；越南 9 张取自公开网页（版权归原站点与发行方，仅作收藏图鉴参考；如需再分发请自行替换）
+- 内置照片：美元 7 张为公共领域；老挝 8 张为 CC BY-SA 4.0（署名见 [CREDITS.json](assets/img/notes/CREDITS.json)），相应处理后的图片同样按 CC BY-SA 4.0 提供；越南 9 张与东南亚 55 张取自公开网页（版权归原站点与发行方，仅作收藏图鉴参考；如需再分发请自行替换）
 - 面额数据：mledoze/countries 与 iso4217-currencies-data（ODbL）
