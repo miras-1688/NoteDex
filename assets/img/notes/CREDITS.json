@@ -1,0 +1,51 @@
+{
+ "US:1": {
+  "img": "assets/img/notes/US-1.webp",
+  "file": "Obverse of the series 2021 $1 Federal Reserve Note.jpg",
+  "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons (Public domain)",
+  "source": "https://commons.wikimedia.org/wiki/File:Obverse_of_the_series_2021_$1_Federal_Reserve_Note.jpg",
+  "license": "Public domain"
+ },
+ "US:10": {
+  "img": "assets/img/notes/US-10.webp",
+  "file": "Obverse of the series 2021 $10 Federal Reserve Note.jpg",
+  "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons (Public domain)",
+  "source": "https://commons.wikimedia.org/wiki/File:Obverse_of_the_series_2021_$10_Federal_Reserve_Note.jpg",
+  "license": "Public domain"
+ },
+ "US:100": {
+  "img": "assets/img/notes/US-100.webp",
+  "file": "Obverse of the $100 Federal Reserve Note.jpg",
+  "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons (Public domain)",
+  "source": "https://commons.wikimedia.org/wiki/File:Obverse_of_the_$100_Federal_Reserve_Note.jpg",
+  "license": "Public domain"
+ },
+ "US:2": {
+  "img": "assets/img/notes/US-2.webp",
+  "file": "US $2 bill obverse series 2003 A.jpg",
+  "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons (Public domain)",
+  "source": "https://commons.wikimedia.org/wiki/File:US_$2_bill_obverse_series_2003_A.jpg",
+  "license": "Public domain"
+ },
+ "US:20": {
+  "img": "assets/img/notes/US-20.webp",
+  "file": "Obverse of the series 2017A $20 Federal Reserve Note.jpg",
+  "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons (Public domain)",
+  "source": "https://commons.wikimedia.org/wiki/File:Obverse_of_the_series_2017A_$20_Federal_Reserve_Note.jpg",
+  "license": "Public domain"
+ },
+ "US:5": {
+  "img": "assets/img/notes/US-5.webp",
+  "file": "Obverse of the series 2021 $5 Federal Reserve Note.jpg",
+  "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons (Public domain)",
+  "source": "https://commons.wikimedia.org/wiki/File:Obverse_of_the_series_2021_$5_Federal_Reserve_Note.jpg",
+  "license": "Public domain"
+ },
+ "US:50": {
+  "img": "assets/img/notes/US-50.webp",
+  "file": "Obverse of the $50 Federal Reserve Note.jpg",
+  "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons (Public domain)",
+  "source": "https://commons.wikimedia.org/wiki/File:Obverse_of_the_$50_Federal_Reserve_Note.jpg",
+  "license": "Public domain"
+ }
+}

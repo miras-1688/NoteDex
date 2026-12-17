@@ -1,16 +1,29 @@
 {
   "name": "NoteDex · 世界纸币图鉴",
   "short_name": "NoteDex",
-  "description": "像素风世界纸币收藏图鉴：按国家收集现行流通纸币，记录品相、到手价与日期，本地优先，可选云同步。",
+  "description": "动漫卡册风世界纸币收藏图鉴：按大洲分类，收集全世界 150+ 国家和地区的现行流通纸币，记录品相、到手价、日期与照片；本地优先，可选云同步。",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#0b1622",
-  "theme_color": "#0b1622",
+  "background_color": "#eaf5ff",
+  "theme_color": "#eaf5ff",
   "lang": "zh-CN",
   "icons": [
-    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" },
-    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
   ]
 }

@@ -10,3 +10,6 @@ Thumbs.db
 *.log
 node_modules/
 _*.html
+
+# 数据构建脚本缓存
+tools/.cache/

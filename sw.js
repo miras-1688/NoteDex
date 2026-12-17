@@ -1,5 +1,5 @@
 /* NoteDex 离线壳：静态资源走缓存优先 + 后台刷新；个人数据在 localStorage / 同步 API，不进缓存 */
-const CACHE_NAME = "notedex-shell-v1";
+const CACHE_NAME = "notedex-shell-v3";
 const SHELL = [
   "./",
   "./index.html",
@@ -51,8 +51,10 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  const isShellAsset = SHELL.some((path) => new URL(path, self.location.href).pathname === url.pathname);
-  if (!isShellAsset) return;
+  const basePath = new URL("./", self.location.href).pathname;
+  const isAsset = url.pathname.startsWith(basePath + "assets/") ||
+    SHELL.some((path) => new URL(path, self.location.href).pathname === url.pathname);
+  if (!isAsset) return;
 
   const cached = caches.match(request, { ignoreSearch: true });
   const refresh = fetch(request).then((response) => {

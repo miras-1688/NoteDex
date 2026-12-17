@@ -1,0 +1,12 @@
+{
+  "_comment": "内置真实照片来源（均为 Wikimedia Commons 公共领域文件）。key = 地区ID:面额ID；file 为 Commons 文件名；run tools/fetch_photos.py 下载并归一化为 640x320 WebP。",
+  "photos": {
+    "US:1":   { "file": "Obverse of the series 2021 $1 Federal Reserve Note.jpg",  "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons (Public domain)", "source": "https://commons.wikimedia.org/wiki/File:Obverse_of_the_series_2021_$1_Federal_Reserve_Note.jpg" },
+    "US:2":   { "file": "US $2 bill obverse series 2003 A.jpg",                       "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons (Public domain)", "source": "https://commons.wikimedia.org/wiki/File:US_$2_bill_obverse_series_2003_A.jpg" },
+    "US:5":   { "file": "Obverse of the series 2021 $5 Federal Reserve Note.jpg",  "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons (Public domain)", "source": "https://commons.wikimedia.org/wiki/File:Obverse_of_the_series_2021_$5_Federal_Reserve_Note.jpg" },
+    "US:10":  { "file": "Obverse of the series 2021 $10 Federal Reserve Note.jpg", "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons (Public domain)", "source": "https://commons.wikimedia.org/wiki/File:Obverse_of_the_series_2021_$10_Federal_Reserve_Note.jpg" },
+    "US:20":  { "file": "Obverse of the series 2017A $20 Federal Reserve Note.jpg", "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons (Public domain)", "source": "https://commons.wikimedia.org/wiki/File:Obverse_of_the_series_2017A_$20_Federal_Reserve_Note.jpg" },
+    "US:50":  { "file": "Obverse of the $50 Federal Reserve Note.jpg",               "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons (Public domain)", "source": "https://commons.wikimedia.org/wiki/File:Obverse_of_the_$50_Federal_Reserve_Note.jpg" },
+    "US:100": { "file": "Obverse of the $100 Federal Reserve Note.jpg",              "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons (Public domain)", "source": "https://commons.wikimedia.org/wiki/File:Obverse_of_the_$100_Federal_Reserve_Note.jpg" }
+  }
+}

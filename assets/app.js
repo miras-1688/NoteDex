@@ -1,53 +1,24 @@
 /*
- * NoteDex · 世界纸币图鉴
- * 纯静态、零依赖；本地优先（localStorage），可选 Cloudflare Worker 云同步。
+ * NoteDex · 世界纸币图鉴（动漫卡册风）
+ * 纯静态、零依赖；本地优先（localStorage + IndexedDB 存照片），可选 Cloudflare Worker 云同步。
  */
 (function () {
   "use strict";
 
   /* ───────── 配置 ───────── */
-  // 云同步服务地址（部署 worker/ 后填在这里，例如 https://notedex-api.xxx.workers.dev）
   var SYNC_API = "https://notedex-api.saobi203086.workers.dev";
   var LS_STATE = "notedex-state-v1";
   var LS_SYNC = "notedex-sync-v1";
   var APP_SALT = "notedex|";
   var CONDS = ["UNC", "AUNC", "XF", "VF", "F"];
   var SOURCES = ["纵原邮币卡市场", "闲鱼", "淘宝", "微拍堂", "旅行", "朋友赠送", "其他"];
-  var SWATCHES = ["#3fbf8a", "#e0a84a", "#e07a5f", "#5a9ad9", "#b57ae0", "#d95a5a", "#4fc0a0", "#c9a24b"];
-
-  /* ───────── 像素图标 ───────── */
-  var PX = {
-    back:  ["..#....", ".##....", "###....", "#######", "###....", ".##....", "..#...."],
-    plus:  ["..###..", "..###..", "#######", "#######", "#######", "..###..", "..###.."],
-    close: ["##...##", "###.###", ".#####.", "..###..", ".#####.", "###.###", "##...##"],
-    check: [".......#", "......##", ".....##.", "#...##..", "##.##...", ".###....", "..#....."],
-    star:  ["...#...", "..###..", "#######", ".#####.", "..###..", ".##.##."],
-    book:  [".######.", "#..##..#", "#..##..#", "#..##..#", "#..##..#", "#..##..#", "#..##..#", ".######."],
-    chart: ["........", "......##", "......##", "...##.##", "...##.##", "##.##.##", "##.##.##", "##.##.##"],
-    gear:  ["########", "..#.....", "..#.....", "########", ".....#..", ".....#..", ".....#..", "########"],
-    logo:  ["############", "#.#......#.#", "#...####...#", "#..#....#..#", "#..#....#..#", "#...####...#", "#.#......#.#", "############"],
-    trash: ["..####..", "########", "........", ".######.", ".#.##.#.", ".#.##.#.", ".#.##.#.", "..####.."]
-  };
-
-  function px(name) {
-    var rows = PX[name] || [];
-    var w = rows[0] ? rows[0].length : 0;
-    var body = "";
-    for (var y = 0; y < rows.length; y++) {
-      var row = rows[y], x = 0;
-      while (x < w) {
-        if (row.charAt(x) === "#") {
-          var s = x;
-          while (x < w && row.charAt(x) === "#") x++;
-          body += '<rect x="' + s + '" y="' + y + '" width="' + (x - s) + '" height="1"/>';
-        } else x++;
-      }
-    }
-    return '<svg class="px-icon" viewBox="0 0 ' + w + " " + rows.length + '" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true">' + body + "</svg>";
-  }
+  var SWATCHES = ["#ff7a6b", "#ffb03b", "#3ddc97", "#5ab8ff", "#9b7bff", "#ff6fa5", "#2fb8c4", "#f2c14e"];
+  var CONT_EMOJI = { AS: "🌏", EU: "🏰", AF: "🦁", NA: "🗽", SA: "🌎", OC: "🏝️" };
+  var PHOTO_W = 640, PHOTO_H = 320, PHOTO_BG = "#f4f1ea";
 
   /* ───────── 小工具 ───────── */
-  function $(sel) { return document.querySelector(sel); }
+  function $(sel, root) { return (root || document).querySelector(sel); }
+  function $all(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"']/g, function (ch) {
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch];
@@ -65,6 +36,7 @@
     return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
   }
   function pad2(n) { return String(n).padStart(2, "0"); }
+  function pad3(n) { return String(n).padStart(3, "0"); }
   function hashStr(s) {
     var h = 2166136261 >>> 0;
     for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; }
@@ -73,6 +45,11 @@
   function rng(seed) {
     var s = seed >>> 0;
     return function () { s = (Math.imul(s, 1664525) + 1013904223) >>> 0; return s / 4294967296; };
+  }
+  function fmtTime(ts) {
+    if (!ts) return "—";
+    var d = new Date(ts);
+    return d.getMonth() + 1 + "/" + d.getDate() + " " + pad2(d.getHours()) + ":" + pad2(d.getMinutes());
   }
 
   var toastTimer = null;
@@ -88,10 +65,13 @@
   /* ───────── 状态 ───────── */
   var state = loadState();
   var sync = loadSync();          // { uid, last }
-  var pushing = false, dirty = false, homeFilter = "all";
+  var pushing = false, dirty = false;
+  var homeCont = "all", homeStatus = "all", homeQuery = "";
+  var countryFilter = "all";
+  var currentView = "home", currentCountryId = null;
 
   function newState() {
-    return { v: 1, updatedAt: 0, owned: {}, hidden: [], extraNotes: {}, extraCountries: [] };
+    return { v: 1, updatedAt: 0, owned: {}, hidden: [], extraNotes: {}, extraCountries: [], want: {} };
   }
   function normalizeState(raw) {
     var s = newState();
@@ -102,6 +82,7 @@
     if (Array.isArray(raw.hidden)) s.hidden = raw.hidden;
     if (raw.extraNotes && typeof raw.extraNotes === "object") s.extraNotes = raw.extraNotes;
     if (Array.isArray(raw.extraCountries)) s.extraCountries = raw.extraCountries;
+    if (raw.want && typeof raw.want === "object") s.want = raw.want;
     return s;
   }
   function loadState() {
@@ -121,7 +102,111 @@
     updateLed();
   }
 
+  /* ───────── 照片：本机 IndexedDB ───────── */
+  var localPhotos = new Set();       // 有本机照片的 note key
+  var photoURLs = new Map();         // key -> objectURL
+  var idbPromise = null;
+
+  function idb() {
+    if (idbPromise) return idbPromise;
+    idbPromise = new Promise(function (res, rej) {
+      if (!window.indexedDB) { rej(new Error("no idb")); return; }
+      var r = indexedDB.open("notedex-photos", 1);
+      r.onupgradeneeded = function () { if (!r.result.objectStoreNames.contains("photos")) r.result.createObjectStore("photos"); };
+      r.onsuccess = function () { res(r.result); };
+      r.onerror = function () { rej(r.error || new Error("idb")); };
+    });
+    return idbPromise;
+  }
+  function photoGet(key) {
+    return idb().then(function (db) {
+      return new Promise(function (res) {
+        var req = db.transaction("photos", "readonly").objectStore("photos").get(key);
+        req.onsuccess = function () { res(req.result || null); };
+        req.onerror = function () { res(null); };
+      });
+    }).catch(function () { return null; });
+  }
+  function photoPut(key, blob) {
+    return idb().then(function (db) {
+      return new Promise(function (res, rej) {
+        var tx = db.transaction("photos", "readwrite");
+        tx.objectStore("photos").put(blob, key);
+        tx.oncomplete = function () { res(true); };
+        tx.onerror = function () { rej(tx.error || new Error("idb")); };
+      });
+    });
+  }
+  function photoDel(key) {
+    return idb().then(function (db) {
+      return new Promise(function (res) {
+        var tx = db.transaction("photos", "readwrite");
+        tx.objectStore("photos").delete(key);
+        tx.oncomplete = function () { res(true); };
+        tx.onerror = function () { res(false); };
+      });
+    }).catch(function () { return false; });
+  }
+  function loadLocalPhotoKeys() {
+    return idb().then(function (db) {
+      return new Promise(function (res) {
+        var req = db.transaction("photos", "readonly").objectStore("photos").getAllKeys();
+        req.onsuccess = function () { (req.result || []).forEach(function (k) { localPhotos.add(k); }); res(); };
+        req.onerror = function () { res(); };
+      });
+    }).catch(function () {});
+  }
+  function hydratePhotos(root) {
+    $all("img[data-lpk]", root || document).forEach(function (img) {
+      var key = img.getAttribute("data-lpk");
+      if (!key) return;
+      var ready = photoURLs.get(key);
+      if (ready) { img.src = ready; return; }
+      photoGet(key).then(function (blob) {
+        if (!blob) return;
+        var url = URL.createObjectURL(blob);
+        photoURLs.set(key, url);
+        $all('img[data-lpk="' + key.replace(/"/g, "") + '"]').forEach(function (im) { im.src = url; });
+      });
+    });
+  }
+  // 把用户选的图统一成 640x320 的横版（等比缩进暖白画布），返回 JPEG Blob
+  function normalizePhoto(file) {
+    return new Promise(function (resolve, reject) {
+      var url = URL.createObjectURL(file);
+      var img = new Image();
+      img.onload = function () {
+        try {
+          var c = document.createElement("canvas");
+          c.width = PHOTO_W; c.height = PHOTO_H;
+          var ctx = c.getContext("2d");
+          ctx.fillStyle = PHOTO_BG; ctx.fillRect(0, 0, PHOTO_W, PHOTO_H);
+          var pad = 20;
+          var s = Math.min((PHOTO_W - pad * 2) / img.width, (PHOTO_H - pad * 2) / img.height);
+          var w = Math.round(img.width * s), h = Math.round(img.height * s);
+          ctx.imageSmoothingEnabled = true; ctx.imageSmoothingQuality = "high";
+          ctx.drawImage(img, Math.round((PHOTO_W - w) / 2), Math.round((PHOTO_H - h) / 2), w, h);
+          URL.revokeObjectURL(url);
+          c.toBlob(function (blob) { blob ? resolve(blob) : reject(new Error("canvas")); }, "image/jpeg", 0.86);
+        } catch (e) { URL.revokeObjectURL(url); reject(e); }
+      };
+      img.onerror = function () { URL.revokeObjectURL(url); reject(new Error("img")); };
+      img.src = url;
+    });
+  }
+
   /* ───────── 图鉴目录 ───────── */
+  function dataContinents() {
+    return (window.NOTEDEX_DATA && window.NOTEDEX_DATA.continents) || [{ id: "AS", name: "亚洲", en: "ASIA" }];
+  }
+  function continentName(id) {
+    var found = dataContinents().filter(function (c) { return c.id === id; })[0];
+    return found ? found.name : "其他";
+  }
+  function flagHtml(c, cls) {
+    if (c && c.flagImg) return '<img class="' + cls + ' flag-img" src="' + esc(c.flagImg) + '" alt="" loading="lazy">';
+    return '<span class="' + cls + '">' + esc((c && c.flag) || "🏳️") + "</span>";
+  }
   function catalog() {
     var base = (window.NOTEDEX_DATA && window.NOTEDEX_DATA.countries) || [];
     var extraC = state.extraCountries || [];
@@ -138,241 +223,377 @@
       list.forEach(function (n) {
         if (!n || !n.id) return;
         var key = c.id + ":" + n.id;
-        if (str_has(used, key) || hidden[key]) return;
+        if (used[key] || hidden[key]) return;
         used[key] = true;
         notes.push(Object.assign({}, n, { key: key, color: n.color || "#6f8fa8" }));
       });
-      out.push(Object.assign({}, c, { notes: notes, custom: extraC.indexOf(c) >= 0 }));
+      out.push(Object.assign({ continent: "AS", flag: "🏳️", tint: "#5ab8ff" }, c, { notes: notes, custom: extraC.indexOf(c) >= 0 }));
     });
     return out;
   }
-  function str_has(o, k) { return Object.prototype.hasOwnProperty.call(o, k); }
-  function findCountry(id) { return catalog().filter(function (c) { return c.id === id; })[0] || null; }
-
   function catalogStats() {
     var cat = catalog();
     var total = 0, owned = 0, completed = 0, spent = 0;
+    var byCont = {};
+    dataContinents().forEach(function (ct) { byCont[ct.id] = { countries: 0, total: 0, owned: 0, completed: 0 }; });
     cat.forEach(function (c) {
-      var o = 0;
+      var o = 0, s = 0;
       c.notes.forEach(function (n) {
         total++;
-        if (state.owned[n.key]) { owned++; o++; spent += num(state.owned[n.key].price); }
+        if (state.owned[n.key]) { owned++; o++; s += num(state.owned[n.key].price); }
       });
-      c._owned = o;
-      c._spent = c.notes.reduce(function (acc, n) { return acc + (state.owned[n.key] ? num(state.owned[n.key].price) : 0); }, 0);
-      if (c.notes.length > 0 && o === c.notes.length) completed++;
+      spent += s;
+      c._owned = o; c._spent = s;
+      var done = c.notes.length > 0 && o === c.notes.length;
+      if (done) completed++;
+      var bc = byCont[c.continent] || (byCont[c.continent] = { countries: 0, total: 0, owned: 0, completed: 0 });
+      bc.countries++; bc.total += c.notes.length; bc.owned += o;
+      if (done) bc.completed++;
     });
-    return { cat: cat, total: total, owned: owned, completed: completed, countries: cat.length, spent: spent };
+    var wantCount = 0;
+    Object.keys(state.want || {}).forEach(function (k) {
+      if (state.want[k] && !state.owned[k]) wantCount++;
+    });
+    return { cat: cat, total: total, owned: owned, completed: completed, countries: cat.length, spent: spent, byCont: byCont, want: wantCount };
+  }
+  function findNote(key) {
+    var i = key.indexOf(":");
+    if (i < 0) return null;
+    var cid = key.slice(0, i), nid = key.slice(i + 1);
+    var c = catalog().filter(function (x) { return x.id === cid; })[0];
+    if (!c) return null;
+    var n = c.notes.filter(function (x) { return x.id === nid; })[0];
+    return n ? { c: c, n: n } : null;
   }
 
-  /* ───────── 像素纸币插画 ───────── */
-  function noteArt(n, country, owned) {
+  /* ───────── 卡片插画 / 照片 ───────── */
+  function hasPhoto(n, o) {
+    if (!o) return false;
+    if (localPhotos.has(n.key)) return true;
+    if (o.photoUrl) return true;
+    return !!n.img;
+  }
+  function photoSrc(n, o) {
+    if (!o) return "";
+    if (!localPhotos.has(n.key)) {
+      if (o.photoUrl) return o.photoUrl;
+      if (n.img) return n.img;
+    }
+    return "";
+  }
+  function illustrationHtml(c, n) {
     var r = rng(hashStr(n.key || n.id || "note"));
-    var s = "";
-    // 外框
-    s += '<rect x="0.5" y="0.5" width="35" height="21" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1"/>';
-    s += '<rect x="2.5" y="2.5" width="31" height="17" fill="none" stroke="rgba(255,255,255,.22)" stroke-width="1"/>';
-    // 四角像素块
-    [[3, 3], [30, 3], [3, 16], [30, 16]].forEach(function (p) {
-      s += '<rect x="' + p[0] + '" y="' + p[1] + '" width="3" height="3" fill="rgba(255,255,255,.30)"/>';
-      s += '<rect x="' + (p[0] + 1) + '" y="' + (p[1] + 1) + '" width="1" height="1" fill="rgba(0,0,0,.28)"/>';
-    });
-    // 中央像素椭圆（浮雕底纹）
-    var rows = [10, 14, 18, 20, 20, 22, 22, 22, 22, 20, 20, 18, 14, 10];
-    for (var i = 0; i < rows.length; i++) {
-      var w = rows[i];
-      s += '<rect x="' + ((36 - w) / 2) + '" y="' + (4 + i) + '" width="' + w + '" height="1" fill="rgba(255,255,255,' + (i % 2 ? ".10" : ".16") + ')"/>';
+    var col = n.color || "#6f8fa8";
+    var deco = "";
+    for (var i = 0; i < 5; i++) {
+      var x = Math.round(22 + r() * 276), y = Math.round(14 + r() * 132), rad = Math.round(8 + r() * 24);
+      deco += '<circle cx="' + x + '" cy="' + y + '" r="' + rad + '" fill="rgba(255,255,255,' + (0.07 + r() * 0.09).toFixed(2) + ')"/>';
     }
-    // 椭圆内横线装饰
-    for (var k = 0; k < 3; k++) {
-      s += '<rect x="' + (12 + Math.floor(r() * 4)) + '" y="' + (7 + k * 3) + '" width="' + (8 + Math.floor(r() * 5)) + '" height="1" fill="rgba(255,255,255,.16)"/>';
+    var sym = esc(c.symbol || "¤");
+    return '<svg class="art-illu" viewBox="0 0 320 160" preserveAspectRatio="none" aria-hidden="true">' +
+      '<rect width="320" height="160" fill="' + esc(col) + '"/>' + deco +
+      '<rect x="10" y="10" width="300" height="140" rx="18" fill="none" stroke="rgba(255,255,255,.72)" stroke-width="3"/>' +
+      '<circle cx="52" cy="80" r="27" fill="rgba(255,255,255,.22)"/>' +
+      '<circle cx="268" cy="80" r="27" fill="rgba(255,255,255,.22)"/>' +
+      '<path d="M282 20l4.5 9 10 1.4-7.2 7 1.7 9.9-9-4.7-9 4.7 1.7-9.9-7.2-7 10-1.4z" fill="rgba(255,255,255,.55)"/>' +
+      '<text x="52" y="90" text-anchor="middle" font-size="28" font-weight="800" fill="rgba(255,255,255,.95)" font-family="\'Baloo 2\', \'PingFang SC\', sans-serif">' + sym + "</text>" +
+      '<text x="268" y="90" text-anchor="middle" font-size="28" font-weight="800" fill="rgba(255,255,255,.95)" font-family="\'Baloo 2\', \'PingFang SC\', sans-serif">' + sym + "</text>" +
+      "</svg>" +
+      '<span class="art-val' + (String(n.label).length >= 6 ? " sm" : "") + '">' + esc(n.label) + "</span>";
+  }
+  function artHtml(c, n, o) {
+    if (!o) {
+      return '<div class="art-ghost"><span class="ghost-q">?</span><span class="ghost-val">' + esc(n.label) + " " + esc(c.symbol || "") + "</span></div>";
     }
-    // 左右竖纹
-    for (var v = 0; v < 4; v++) {
-      var yy = 5 + Math.floor(r() * 10);
-      var hh = 1 + Math.floor(r() * 3);
-      s += '<rect x="' + (5 + v) + '" y="' + yy + '" width="1" height="' + (2 + hh) + '" fill="rgba(0,0,0,.16)"/>';
-      s += '<rect x="' + (30 - v) + '" y="' + yy + '" width="1" height="' + (2 + hh) + '" fill="rgba(0,0,0,.16)"/>';
+    if (localPhotos.has(n.key)) {
+      return '<img class="note-photo" data-lpk="' + esc(n.key) + '" alt="' + esc(c.name + " " + n.label) + '">';
     }
-    // 随机细点（防伪网纹感）
-    for (var d = 0; d < 8; d++) {
-      var dx = 4 + Math.floor(r() * 28), dy = 4 + Math.floor(r() * 14);
-      var light = r() > 0.45;
-      s += '<rect x="' + dx + '" y="' + dy + '" width="1" height="1" fill="' + (light ? "rgba(255,255,255,.35)" : "rgba(0,0,0,.25)") + '"/>';
-    }
-    if (!owned) {
-      s += '<rect x="0" y="0" width="36" height="22" fill="#0b1622" opacity=".45"/>';
-    }
-    return '<svg class="note-svg" viewBox="0 0 36 22" preserveAspectRatio="none" shape-rendering="crispEdges" aria-hidden="true">' + s + "</svg>";
+    if (o.photoUrl) return '<img class="note-photo" src="' + esc(o.photoUrl) + '" alt="' + esc(c.name + " " + n.label) + '" loading="lazy">';
+    if (n.img) return '<img class="note-photo" src="' + esc(n.img) + '" alt="' + esc(c.name + " " + n.label) + '" loading="lazy">';
+    return illustrationHtml(c, n);
   }
 
   /* ───────── 路由 ───────── */
   function route() {
     var hash = location.hash || "#/";
     var m = hash.match(/^#\/c\/([^/?#]+)/);
-    var views = ["home", "country", "stats", "settings"];
-    views.forEach(function (v) { $("#view-" + v).classList.remove("active"); });
+    ["home", "country", "stats", "settings"].forEach(function (v) { $("#view-" + v).classList.remove("active"); });
     var tab = "home";
-    if (hash.indexOf("#/stats") === 0) { renderStats(); tab = "stats"; $("#view-stats").classList.add("active"); }
-    else if (hash.indexOf("#/settings") === 0) { renderSettings(); tab = "settings"; $("#view-settings").classList.add("active"); }
-    else if (m) { renderCountry(decodeURIComponent(m[1])); tab = "home"; $("#view-country").classList.add("active"); }
-    else { renderHome(); $("#view-home").classList.add("active"); }
-    document.querySelectorAll("#tabbar a").forEach(function (a) {
-      a.classList.toggle("active", a.getAttribute("data-tab") === tab);
-    });
+    if (hash.indexOf("#/stats") === 0) { currentView = "stats"; renderStats(); $("#view-stats").classList.add("active"); tab = "stats"; }
+    else if (hash.indexOf("#/settings") === 0) { currentView = "settings"; renderSettings(); $("#view-settings").classList.add("active"); tab = "settings"; }
+    else if (m) {
+      currentView = "country";
+      var cid = decodeURIComponent(m[1]);
+      if (currentCountryId !== cid) { countryFilter = "all"; currentCountryId = cid; }
+      renderCountry(cid);
+      $("#view-country").classList.add("active");
+    } else {
+      currentView = "home"; currentCountryId = null;
+      renderHome();
+      $("#view-home").classList.add("active");
+    }
+    $all("#tabbar a").forEach(function (a) { a.classList.toggle("active", a.getAttribute("data-tab") === tab); });
     window.scrollTo(0, 0);
+    hydratePhotos(document);
   }
 
-  /* ───────── 首页：图鉴 ───────── */
-  function symClass(c) {
-    var s = String(c.symbol || "?");
-    var ascii = /^[\x20-\x7E]+$/.test(s);
-    return (s.length > 2 ? " long" : "") + (ascii ? "" : " uni");
-  }
+  /* ───────── 首页 ───────── */
   function countryCard(c, idx) {
     var total = c.notes.length, o = c._owned || 0;
     var pct = total ? Math.round(o / total * 100) : 0;
     var badge;
-    if (total && o === total) badge = '<span class="cc-badge done">' + px("check") + ' 集齐</span>';
+    if (total && o === total) badge = '<span class="cc-badge done">⭐ 集齐</span>';
     else if (o > 0) badge = '<span class="cc-badge doing">' + o + "/" + total + "</span>";
     else badge = '<span class="cc-badge todo">未开始</span>';
-    var symCls = symClass(c);
-    return '<a class="country-card" href="#/c/' + encodeURIComponent(c.id) + '" style="--tint:' + esc(c.tint || "#3fbf8a") + '">' +
-      '<div class="cc-top"><span class="cc-no">No.' + pad2(idx + 1) + "</span>" + badge + "</div>" +
-      '<div class="cc-emblem"><i class="cc-disc"></i><span class="cc-sym' + symCls + '">' + esc(c.symbol || "?") + "</span></div>" +
-      '<div class="cc-name">' + esc(c.name) + "<small>" + esc(c.en || c.code || "") + "</small></div>" +
+    return '<a class="country-card" href="#/c/' + encodeURIComponent(c.id) + '" style="--tint:' + esc(c.tint || "#5ab8ff") + '">' +
+      '<div class="cc-top"><span class="cc-no">No.' + pad3(idx + 1) + "</span>" + badge + "</div>" +
+      '<div class="cc-emblem"><span class="cc-sym">' + esc(c.symbol || "¤") + "</span>" + flagHtml(c, "cc-flag") + "</div>" +
+      '<div class="cc-name">' + esc(c.name) + "</div>" +
+      '<div class="cc-en">' + esc(c.en || "") + " · " + esc(c.code || "") + "</div>" +
       '<div class="pbar"><i style="width:' + pct + '%"></i></div>' +
       '<div class="cc-meta"><span class="cc-count">' + o + " / " + total + "</span>" +
-      '<span class="cc-spent">' + (c._spent ? money(c._spent) : (total && o === total ? "COMPLETE" : "")) + "</span></div>" +
+      '<span class="cc-spent">' + (c._spent ? money(c._spent) : (total && o === total ? "已集齐 ✨" : "")) + "</span></div>" +
       "</a>";
   }
 
   function renderHome() {
     var st = catalogStats();
     var pct = st.total ? Math.round(st.owned / st.total * 100) : 0;
-    var filtered = st.cat.map(function (c, i) { return { c: c, i: i }; }).filter(function (x) {
-      var o = x.c._owned || 0, t = x.c.notes.length;
-      if (homeFilter === "done") return t > 0 && o === t;
-      if (homeFilter === "doing") return o > 0 && o < t;
-      if (homeFilter === "todo") return o === 0;
-      return true;
-    });
+    var conts = dataContinents();
+    var contChips = '<button class="chip' + (homeCont === "all" ? " on" : "") + '" data-cont="all">全部 <i>' + st.countries + "</i></button>" +
+      conts.map(function (ct) {
+        var b = st.byCont[ct.id] || { countries: 0 };
+        return '<button class="chip' + (homeCont === ct.id ? " on" : "") + '" data-cont="' + ct.id + '">' + (CONT_EMOJI[ct.id] || "") + " " + esc(ct.name) + " <i>" + b.countries + "</i></button>";
+      }).join("");
+    var statusChips = [["all", "全部"], ["doing", "收集中"], ["done", "已集齐"], ["todo", "未开始"]].map(function (x) {
+      return '<button class="chip chip-status' + (homeStatus === x[0] ? " on" : "") + '" data-status="' + x[0] + '">' + x[1] + "</button>";
+    }).join("");
+
     var html =
       '<div class="hero">' +
-        '<div class="hero-title"><span class="cursor">▶</span> 我的纸币图鉴</div>' +
+        '<div class="hero-row">' +
+          '<div><div class="hero-title">🗺️ 我的纸币图鉴</div><div class="hero-sub">收集全世界的现行流通纸币</div></div>' +
+          '<div class="hero-pct"><b>' + pct + "<small>%</small></b><span>完成度</span></div>" +
+        "</div>" +
         '<div class="stat-row">' +
           '<div class="stat"><b>' + st.owned + "<small>/" + st.total + "</small></b><span>收录张数</span></div>" +
-          '<div class="stat"><b>' + pct + "<small>%</small></b><span>完成度</span></div>" +
           '<div class="stat"><b>' + st.completed + "<small>/" + st.countries + "</small></b><span>集齐地区</span></div>" +
           '<div class="stat"><b>' + money(st.spent) + "</b><span>累计花费</span></div>" +
+          '<div class="stat"><b>' + st.want + "</b><span>心愿单</span></div>" +
         "</div>" +
       "</div>" +
-      '<div class="filters">' +
-        ["all", "doing", "done", "todo"].map(function (f) {
-          var label = { all: "全部", doing: "收集中", done: "已集齐", todo: "未开始" }[f];
-          return '<button class="chip' + (homeFilter === f ? " on" : "") + '" data-filter="' + f + '">' + label + "</button>";
-        }).join("") +
+      '<div class="controls">' +
+        '<div class="searchbox"><span class="sb-ico">🔍</span><input id="q" type="search" placeholder="搜索国家 / 地区 / 货币代码，如 日本、JP、EUR" value="' + esc(homeQuery) + '" autocomplete="off" aria-label="搜索"><button class="sb-clear" id="qClear" hidden aria-label="清除">✕</button></div>' +
+        '<div class="chip-row" id="contChips">' + contChips + "</div>" +
+        '<div class="chip-row status-row" id="statusChips">' + statusChips + "</div>" +
       "</div>" +
-      '<div class="country-grid">' +
-        (filtered.length ? filtered.map(function (x) { return countryCard(x.c, x.i); }).join("")
-          : '<div class="empty">这个筛选下没有地区</div>') +
-      "</div>" +
-      '<button class="btn btn-ghost wide" id="addCountry">' + px("plus") + " 添加自定义地区</button>";
+      '<div id="homeList"></div>' +
+      '<button class="btn btn-ghost wide" id="addCountry">＋ 添加自定义地区</button>';
 
     var el = $("#view-home");
     el.innerHTML = html;
 
-    el.querySelectorAll(".chip[data-filter]").forEach(function (b) {
-      b.addEventListener("click", function () { homeFilter = b.getAttribute("data-filter"); renderHome(); });
+    var q = $("#q");
+    q.addEventListener("input", function () {
+      homeQuery = q.value;
+      $("#qClear").hidden = !q.value;
+      renderHomeList();
     });
-    var addBtn = el.querySelector("#addCountry");
-    if (addBtn) addBtn.addEventListener("click", openAddCountrySheet);
+    $("#qClear").addEventListener("click", function () { homeQuery = ""; q.value = ""; $("#qClear").hidden = true; renderHomeList(); q.focus(); });
+    $("#contChips").addEventListener("click", function (ev) {
+      var b = ev.target.closest("[data-cont]");
+      if (!b) return;
+      homeCont = b.getAttribute("data-cont");
+      $all("#contChips .chip").forEach(function (x) { x.classList.toggle("on", x === b); });
+      renderHomeList();
+    });
+    $("#statusChips").addEventListener("click", function (ev) {
+      var b = ev.target.closest("[data-status]");
+      if (!b) return;
+      homeStatus = b.getAttribute("data-status");
+      $all("#statusChips .chip").forEach(function (x) { x.classList.toggle("on", x === b); });
+      renderHomeList();
+    });
+    $("#addCountry").addEventListener("click", openAddCountrySheet);
+    renderHomeList();
+  }
+
+  function renderHomeList() {
+    var st = catalogStats();
+    var q = homeQuery.trim().toLowerCase();
+    var list = st.cat.filter(function (c) {
+      if (homeCont !== "all" && c.continent !== homeCont) return false;
+      var o = c._owned || 0, t = c.notes.length;
+      if (homeStatus === "done" && !(t > 0 && o === t)) return false;
+      if (homeStatus === "doing" && !(o > 0 && o < t)) return false;
+      if (homeStatus === "todo" && o !== 0) return false;
+      if (q) {
+        var hay = [c.name, c.en, c.code, c.id, c.cur, String(c.symbol || "")].join(" ").toLowerCase();
+        if (hay.indexOf(q) < 0) return false;
+      }
+      return true;
+    });
+    var groups = [];
+    dataContinents().forEach(function (ct) {
+      var items = list.filter(function (c) { return c.continent === ct.id; });
+      if (items.length) groups.push({ ct: ct, items: items });
+    });
+    var others = list.filter(function (c) { return !dataContinents().some(function (ct) { return ct.id === c.continent; }); });
+    if (others.length) groups.push({ ct: { id: "other", name: "其他" }, items: others });
+
+    var el = $("#homeList");
+    if (!list.length) {
+      el.innerHTML = '<div class="empty"><span class="empty-emoji">🔍</span>没有找到匹配的地区<br><small>试试换个关键词，或点「全部」看完整图鉴</small></div>';
+      return;
+    }
+    el.innerHTML = groups.map(function (g) {
+      var gt = 0, go = 0;
+      g.items.forEach(function (c) { gt += c.notes.length; go += c._owned || 0; });
+      return '<section class="cont-sec">' +
+        '<div class="cont-head"><span class="cont-emoji">' + (CONT_EMOJI[g.ct.id] || "🌐") + "</span><h2>" + esc(g.ct.name) + "</h2>" +
+        '<span class="cont-meta">' + g.items.length + " 个地区 · 已收 " + go + "/" + gt + " 张</span></div>" +
+        '<div class="country-grid">' + g.items.map(function (c) { return countryCard(c, st.cat.indexOf(c)); }).join("") + "</div>" +
+        "</section>";
+    }).join("");
   }
 
   /* ───────── 地区详情 ───────── */
   function noteCard(c, n, j) {
     var o = state.owned[n.key];
+    var wanted = !o && state.want && state.want[n.key];
     var cls = o ? "owned" : "locked";
-    var lenCls = n.label.length >= 6 ? "v-sm" : (n.label.length >= 5 ? "v-md" : "v-lg");
+    var photo = hasPhoto(n, o);
     var tags = "";
     if (n.mat) tags += "<i>" + esc(n.mat) + "</i>";
     if (n.rare) tags += '<i class="rare">少见</i>';
     var foot;
     if (o) {
       foot = '<span class="nc-rank">' + esc(o.cond || "UNC") + "</span>" +
-        (num(o.price) ? '<span class="nc-price">' + money(o.price) + "</span>" : "");
+        (num(o.price) ? '<span class="nc-price">' + money(o.price) + "</span>" : "") +
+        (o.date ? '<span class="nc-date">' + esc(String(o.date).slice(5)) + "</span>" : "");
     } else {
-      foot = '<span class="nc-rank dim">未收录</span>';
+      foot = '<span class="nc-hint">' + (wanted ? "♥ 在心愿单" : "点击查看") + "</span>";
     }
-    return '<button class="note-card ' + cls + '" data-key="' + esc(n.key) + '" data-note="' + esc(n.id) + '" style="--art:' + esc(o ? n.color : "#22364a") + '">' +
+    var lenCls = String(n.label).length >= 6 ? " sm" : "";
+    return '<div class="note-card ' + cls + '" role="button" tabindex="0" data-key="' + esc(n.key) + '" data-note="' + esc(n.id) + '">' +
       '<div class="nc-top"><span class="nc-no">No.' + pad2(j + 1) + "</span><span class=\"nc-tags\">" + tags + "</span></div>" +
-      '<div class="nc-art">' + noteArt(n, c, !!o) + '<span class="nc-val ' + lenCls + '">' + esc(n.label) + "</span>" +
-        (o ? '<span class="nc-stamp">' + px("check") + "</span>" : "") +
+      '<div class="nc-art' + (photo ? " has-photo" : "") + '">' + artHtml(c, n, o) +
+        (o ? '<span class="nc-stamp">✓</span>' : (wanted ? '<span class="nc-want">♥</span>' : "")) +
       "</div>" +
       '<div class="nc-foot">' +
         '<span class="nc-name">' + esc(n.label) + " " + esc(c.symbol || "") + (n.issuer ? ' <em>· ' + esc(n.issuer) + "</em>" : "") + "</span>" +
         '<span class="nc-sub">' + foot + "</span>" +
       "</div>" +
-      "</button>";
+      (!o ? '<button class="quick-add" data-quick="' + esc(n.key) + '" aria-label="快速收录" title="快速收录">＋</button>' : "") +
+      "</div>";
   }
 
   function renderCountry(id) {
     var st = catalogStats();
-    var c = st.cat.filter(function (x) { return x.id === id; })[0];
+    var idx = -1;
+    for (var i = 0; i < st.cat.length; i++) if (st.cat[i].id === id) { idx = i; break; }
     var el = $("#view-country");
-    if (!c) {
-      el.innerHTML = '<div class="empty">没有找到这个地区。<br><a class="link" href="#/">返回图鉴</a></div>';
+    if (idx < 0) {
+      el.innerHTML = '<div class="empty"><span class="empty-emoji">🧭</span>没有找到这个地区<br><a class="link" href="#/">← 返回图鉴</a></div>';
       return;
     }
+    var c = st.cat[idx];
     var total = c.notes.length, o = c._owned || 0;
     var pct = total ? Math.round(o / total * 100) : 0;
-    var spent = c._spent || 0;
-    var symCls = symClass(c);
     var isDone = total > 0 && o === total;
+    var rows = [];
+    c.notes.forEach(function (n, j) {
+      var owned = !!state.owned[n.key];
+      if (countryFilter === "owned" && !owned) return;
+      if (countryFilter === "missing" && owned) return;
+      rows.push(noteCard(c, n, j));
+    });
+    var tint = esc(c.tint || "#5ab8ff");
     var html =
       '<div class="page-head">' +
-        '<a class="icon-btn" href="#/" aria-label="返回图鉴">' + px("back") + "</a>" +
-        '<div class="ph-title">图鉴<small>No.' + pad2(st.cat.indexOf(c) + 1) + " · " + esc(c.en || c.code || "") + "</small></div>" +
-        (c.custom ? '<button class="icon-btn danger" id="delCountry" aria-label="删除地区">' + px("trash") + "</button>" : "") +
+        '<a class="icon-btn" href="#/" aria-label="返回图鉴">←</a>' +
+        '<div class="ph-title">' + flagHtml(c, "ph-flag") + esc(c.name) + "<small>" + esc(c.en || "") + "</small></div>" +
+        (c.custom ? '<button class="icon-btn danger" id="delCountry" aria-label="删除地区">🗑</button>' : "") +
       "</div>" +
-      '<div class="cd-hero" style="--tint:' + esc(c.tint || "#3fbf8a") + '">' +
-        '<div class="cd-emb"><span class="cc-sym' + symCls + '">' + esc(c.symbol || "?") + "</span></div>" +
-        "<div class=\"cd-info\">" +
-          '<div class="cd-name">' + esc(c.name) + "<small>" + esc(c.en || "") + "</small></div>" +
+      '<div class="cd-hero" style="--tint:' + tint + '">' +
+        '<div class="cd-emb">' + flagHtml(c, "cd-flag") + '<span class="cd-sym">' + esc(c.symbol || "¤") + "</span></div>" +
+        '<div class="cd-info">' +
+          '<div class="cd-name">' + esc(c.name) + "</div>" +
           '<div class="cd-cur">' + esc(c.cur || "货币") + " · " + esc(c.code || "") + " · " + total + " 个面额</div>" +
           (c.note ? '<div class="cd-note">' + esc(c.note) + "</div>" : "") +
+          '<div class="cd-prog"><div class="pbar"><i style="width:' + pct + '%"></i></div><span class="cd-prog-txt">' + o + "/" + total + "</span></div>" +
         "</div>" +
-        (isDone ? '<span class="stamp-done">' + px("star") + " 集齐</span>" : "") +
+        (isDone ? '<span class="stamp-done">⭐ 集齐</span>' : "") +
       "</div>" +
-      '<div class="cd-bar" style="--tint:' + esc(c.tint || "#3fbf8a") + '">' +
-        '<span class="cd-count">已收录 <b>' + o + "</b> / " + total + "</span>" +
-        '<div class="pbar"><i style="width:' + pct + '%"></i></div>' +
-        '<span class="cd-spent">' + (spent ? "花费 " + money(spent) : "") + "</span>" +
+      '<div class="cd-toolbar">' +
+        '<div class="seg" id="cfSeg">' +
+          '<button data-cf="all"' + (countryFilter === "all" ? ' class="on"' : "") + ">全部 " + total + "</button>" +
+          '<button data-cf="owned"' + (countryFilter === "owned" ? ' class="on"' : "") + ">已有 " + o + "</button>" +
+          '<button data-cf="missing"' + (countryFilter === "missing" ? ' class="on"' : "") + ">还缺 " + (total - o) + "</button>" +
+        "</div>" +
+        (c._spent ? '<span class="cd-spent">花费 ' + money(c._spent) + "</span>" : "") +
       "</div>" +
-      '<div class="notes-grid">' + c.notes.map(function (n, j) { return noteCard(c, n, j); }).join("") + "</div>" +
-      (c.notes.length ? "" : '<div class="empty">这个地区还没有面额，点下面添加。</div>') +
-      '<button class="btn btn-ghost wide" id="addNote">' + px("plus") + " 添加面额</button>";
+      (rows.length ? '<div class="notes-grid" id="notesGrid">' + rows.join("") + "</div>"
+        : '<div class="empty"><span class="empty-emoji">🗂️</span>' + (countryFilter === "owned" ? "这个地区还没有收录的纸币" : countryFilter === "missing" ? "太棒了，这个地区已经集齐！" : "这个地区还没有面额，点下面添加吧") + "</div>") +
+      '<button class="btn btn-sun wide" id="addNote">＋ 添加面额</button>';
 
     el.innerHTML = html;
 
-    el.querySelectorAll(".note-card").forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        openNoteSheet(c.id, btn.getAttribute("data-note"));
-      });
+    var seg = $("#cfSeg");
+    if (seg) seg.addEventListener("click", function (ev) {
+      var b = ev.target.closest("[data-cf]");
+      if (!b) return;
+      countryFilter = b.getAttribute("data-cf");
+      renderCountry(id);
+      hydratePhotos(el);
     });
-    el.querySelector("#addNote").addEventListener("click", function () { openAddNoteSheet(c.id); });
-    var del = el.querySelector("#delCountry");
+    var grid = $("#notesGrid");
+    if (grid) {
+      grid.addEventListener("click", function (ev) {
+        var qb = ev.target.closest(".quick-add");
+        if (qb) {
+          ev.stopPropagation();
+          var k = qb.getAttribute("data-quick");
+          var ni = k.indexOf(":");
+          openOrQuickCollect(c, c.notes.filter(function (x) { return x.key === k; })[0], k.slice(ni + 1));
+          return;
+        }
+        var card = ev.target.closest(".note-card");
+        if (card) openNoteSheet(c.id, card.getAttribute("data-note"));
+      });
+      grid.addEventListener("keydown", function (ev) {
+        if (ev.key !== "Enter" && ev.key !== " ") return;
+        var card = ev.target.closest(".note-card");
+        if (card) { ev.preventDefault(); openNoteSheet(c.id, card.getAttribute("data-note")); }
+      });
+    }
+    var addBtn = $("#addNote");
+    if (addBtn) addBtn.addEventListener("click", function () { openAddNoteSheet(c.id); });
+    var del = $("#delCountry");
     if (del) del.addEventListener("click", function () {
       if (!confirm("删除地区「" + c.name + "」及其全部面额和收录记录？")) return;
       state.extraCountries = state.extraCountries.filter(function (x) { return x.id !== c.id; });
       delete state.extraNotes[c.id];
       Object.keys(state.owned).forEach(function (k) { if (k.indexOf(c.id + ":") === 0) delete state.owned[k]; });
+      Object.keys(state.want).forEach(function (k) { if (k.indexOf(c.id + ":") === 0) delete state.want[k]; });
       state.hidden = state.hidden.filter(function (k) { return k.indexOf(c.id + ":") !== 0; });
       save(); location.hash = "#/";
     });
   }
 
-  /* ───────── 底部弹层 ───────── */
+  function openOrQuickCollect(c, n, noteId) {
+    if (!n) return;
+    if (!state.owned[n.key]) {
+      state.owned[n.key] = { date: today(), price: "", cond: "UNC", source: "", memo: "" };
+      if (state.want[n.key]) delete state.want[n.key];
+      save();
+      toast("已收进图鉴 ✨");
+      renderCountry(c.id);
+      hydratePhotos($("#view-country"));
+    }
+  }
+
+  /* ───────── 弹层 ───────── */
   var sheetOpen = false;
   function openSheet(html, mount) {
     var wrap = $("#sheetWrap");
@@ -385,41 +606,70 @@
     var closeBtn = $("#sheet .js-close");
     if (closeBtn) closeBtn.addEventListener("click", closeSheet);
     if (mount) mount();
+    hydratePhotos($("#sheet"));
   }
   function closeSheet() {
     var wrap = $("#sheetWrap");
     if (!sheetOpen) return;
     sheetOpen = false;
     wrap.classList.remove("open");
-    document.body.classList.remove("no-scroll");
-    setTimeout(function () { if (!sheetOpen) { wrap.hidden = true; $("#sheet").innerHTML = ""; } }, 200);
+    if ($("#lightbox").hidden) document.body.classList.remove("no-scroll");
+    setTimeout(function () { if (!sheetOpen) { wrap.hidden = true; $("#sheet").innerHTML = ""; } }, 220);
+  }
+
+  function openLightbox(src, caption) {
+    if (!src) return;
+    $("#lbImg").src = src;
+    $("#lbCap").textContent = caption || "";
+    $("#lightbox").hidden = false;
+    document.body.classList.add("no-scroll");
+  }
+  function closeLightbox() {
+    $("#lightbox").hidden = true;
+    if (!sheetOpen) document.body.classList.remove("no-scroll");
   }
 
   /* ── 面额详情 / 编辑 ── */
   function openNoteSheet(countryId, noteId) {
-    var c = findCountry(countryId);
+    var st = catalogStats();
+    var c = st.cat.filter(function (x) { return x.id === countryId; })[0];
     if (!c) return;
     var n = c.notes.filter(function (x) { return x.id === noteId; })[0];
     if (!n) return;
     var key = n.key;
     var o = state.owned[key];
     var j = c.notes.indexOf(n);
-    var lenCls = n.label.length >= 6 ? "v-sm" : (n.label.length >= 5 ? "v-md" : "v-lg");
-    var presetCountry = window.NOTEDEX_DATA.countries.filter(function (x) { return x.id === c.id; })[0];
-    var isPresetNote = !!(presetCountry && presetCountry.notes.some(function (x) { return x.id === noteId; }));
+    var wanted = !!state.want[key] && !o;
+    var lenCls = String(n.label).length >= 6 ? " sm" : "";
+    var preset = (window.NOTEDEX_DATA.countries || []).filter(function (x) { return x.id === c.id; })[0];
+    var isPresetNote = !!(preset && preset.notes.some(function (x) { return x.id === noteId; }));
+    var photo = hasPhoto(n, o);
+    var cap = c.name + " " + n.label + " " + (c.symbol || "") + (n.issuer ? " · " + n.issuer : "");
 
     var condChips = CONDS.map(function (x) {
       return '<button type="button" class="chip' + ((o && (o.cond || "UNC") === x) ? " on" : "") + '" data-cond="' + x + '">' + x + "</button>";
     }).join("");
     var sourceOpts = SOURCES.map(function (x) { return "<option value=\"" + esc(x) + "\">"; }).join("");
 
+    var photoTools = "";
+    if (o) {
+      photoTools =
+        '<div class="photo-tools">' +
+          '<label class="tool-btn">📷 ' + (photo ? "换照片" : "加照片") + '<input type="file" id="fPhoto" accept="image/*" hidden></label>' +
+          '<button type="button" class="tool-btn" id="btnUrl">🔗 图片链接</button>' +
+          (photo ? '<button type="button" class="tool-btn danger" id="btnPhotoDel">🗑 删照片</button>' : "") +
+        "</div>" +
+        '<div class="url-row" id="urlRow" hidden><input id="fPhotoUrl" type="url" placeholder="https://…/note.jpg" value="' + esc(o.photoUrl || "") + '"><button type="button" class="btn btn-sky btn-sm" id="btnUrlSave">保存</button></div>' +
+        '<p class="hint tiny center">照片统一为 2:1 横版（640×320）· 本机上传不会同步到其他设备</p>';
+    }
+
     var html =
       '<div class="sheet-head">' +
         '<div class="sh-title">No.' + pad2(j + 1) + ' <span class="sh-sub">' + esc(c.name) + " · " + esc(n.label) + " " + esc(c.symbol || "") + (n.issuer ? " · " + esc(n.issuer) : "") + "</span></div>" +
-        '<button class="icon-btn js-close" aria-label="关闭">' + px("close") + "</button>" +
+        '<button class="icon-btn js-close" aria-label="关闭">✕</button>' +
       "</div>" +
       '<div class="nd-detail">' +
-        '<div class="nd-art" style="--art:' + esc(o ? n.color : "#22364a") + '">' + noteArt(n, c, !!o) + '<span class="nc-val ' + lenCls + '">' + esc(n.label) + "</span>" + (o ? '<span class="nc-stamp">' + px("check") + "</span>" : "") + "</div>" +
+        '<div class="nd-art' + (photo ? " has-photo zoomable" : "") + '" id="ndArt" style="--art:' + esc(o ? (n.color || "#6f8fa8") : "#dfe6fa") + '">' + artHtml(c, n, o) + (o ? '<span class="nc-stamp">✓</span>' : "") + "</div>" +
         '<div class="nd-meta">' +
           '<div class="nd-name">' + esc(c.name) + " " + esc(n.label) + " " + esc(c.symbol || "") + "</div>" +
           '<div class="nd-tags">' +
@@ -431,34 +681,43 @@
           '<div class="nd-state' + (o ? "" : " todo") + '" id="ndState">' + (o ? "已收录 · " + esc(o.cond || "UNC") : "尚未收录") + "</div>" +
         "</div>" +
       "</div>" +
-      '<button class="btn wide ' + (o ? "btn-ghost" : "btn-gold") + '" id="ndToggle">' + (o ? px("check") + " 已收录 · 点击取出" : px("plus") + " 收进图鉴") + "</button>" +
+      photoTools +
+      '<button class="btn wide ' + (o ? "btn-ghost" : "btn-sun") + '" id="ndToggle">' + (o ? "✓ 已收录 · 点击取出" : "＋ 收进图鉴") + "</button>" +
+      (!o ? '<button class="btn btn-wish wide' + (wanted ? " on" : "") + '" id="ndWant">' + (wanted ? "♥ 已在心愿单 · 点击取消" : "♡ 加入心愿单") + "</button>" : "") +
       '<div class="nd-fields"' + (o ? "" : " hidden") + ">" +
         '<div class="field"><span class="flabel">品相</span><div class="chips" id="condChips">' + condChips + "</div></div>" +
         '<div class="field-row">' +
-          '<label class="field"><span class="flabel">到手价（¥）</span><input id="fPrice" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0" value="' + esc(o ? (o.price === undefined ? "" : o.price) : "") + '"></label>' +
+          '<label class="field"><span class="flabel">到手价（¥）</span><input id="fPrice" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0" value="' + esc(o && o.price !== undefined ? o.price : "") + '"></label>' +
           '<label class="field"><span class="flabel">到手日期</span><input id="fDate" type="date" value="' + esc(o && o.date ? o.date : today()) + '"></label>' +
         "</div>" +
         '<label class="field"><span class="flabel">入手渠道</span><input id="fSource" list="sourceList" maxlength="30" placeholder="纵原 / 闲鱼 / 淘宝 / 旅行…" value="' + esc(o ? o.source || "" : "") + '"><datalist id="sourceList">' + sourceOpts + "</datalist></label>" +
         '<label class="field"><span class="flabel">备注</span><input id="fMemo" maxlength="80" placeholder="冠字号、价格心得…" value="' + esc(o ? o.memo || "" : "") + '"></label>' +
       "</div>" +
-      '<div class="sheet-foot"><button class="btn-text danger" id="ndRemove">' +
-        (isPresetNote ? "移除该面额（从图鉴中隐藏）" : "删除自定义面额") +
-      "</button></div>";
+      '<div class="sheet-foot"><button class="btn-text danger" id="ndRemove">' + (isPresetNote ? "移除该面额（从图鉴中隐藏）" : "删除自定义面额") + "</button></div>";
 
     openSheet(html, function () {
       var toggle = $("#ndToggle");
       toggle.addEventListener("click", function () {
-        if (state.owned[key]) {
-          var cur = state.owned[key];
+        var cur = state.owned[key];
+        if (cur) {
           if ((num(cur.price) || cur.memo || cur.source) && !confirm("取出后会丢掉这张的到手价 / 日期 / 备注，确定？")) return;
           delete state.owned[key];
           save();
         } else {
           state.owned[key] = { date: today(), price: "", cond: "UNC", source: "", memo: "" };
+          if (state.want[key]) delete state.want[key];
           save();
         }
         openNoteSheet(countryId, noteId);
-        route();
+        refreshUnderlying();
+      });
+
+      var wantBtn = $("#ndWant");
+      if (wantBtn) wantBtn.addEventListener("click", function () {
+        if (state.want[key]) delete state.want[key]; else state.want[key] = true;
+        save();
+        openNoteSheet(countryId, noteId);
+        refreshUnderlying();
       });
 
       var chips = $("#condChips");
@@ -467,7 +726,7 @@
         if (!b || !state.owned[key]) return;
         state.owned[key].cond = b.getAttribute("data-cond");
         save();
-        chips.querySelectorAll(".chip").forEach(function (x) { x.classList.toggle("on", x === b); });
+        $all(".chip", chips).forEach(function (x) { x.classList.toggle("on", x === b); });
         $("#ndState").textContent = "已收录 · " + state.owned[key].cond;
       });
 
@@ -487,18 +746,77 @@
       bindField("#fSource", "source", false);
       bindField("#fMemo", "memo", false);
 
+      // 照片
+      var fPhoto = $("#fPhoto");
+      if (fPhoto) fPhoto.addEventListener("change", function () {
+        var file = fPhoto.files && fPhoto.files[0];
+        if (!file) return;
+        normalizePhoto(file).then(function (blob) {
+          return photoPut(key, blob).then(function () {
+            localPhotos.add(key);
+            if (photoURLs.has(key)) { URL.revokeObjectURL(photoURLs.get(key)); photoURLs.delete(key); }
+            if (state.owned[key]) delete state.owned[key].photoUrl;
+            save();
+            openNoteSheet(countryId, noteId);
+            refreshUnderlying();
+            hydratePhotos($("#sheet"));
+            toast("照片已添加 📷");
+          });
+        }).catch(function () { toast("这张图片没处理成功，换一张试试"); });
+        fPhoto.value = "";
+      });
+      var btnUrl = $("#btnUrl");
+      if (btnUrl) btnUrl.addEventListener("click", function () { $("#urlRow").hidden = !$("#urlRow").hidden; var inp = $("#fPhotoUrl"); if (!inp.hidden) inp.focus(); });
+      var btnUrlSave = $("#btnUrlSave");
+      if (btnUrlSave) btnUrlSave.addEventListener("click", function () {
+        var v = $("#fPhotoUrl").value.trim();
+        if (v && !/^(https?:\/\/|data:image\/)/i.test(v)) { toast("请填写 http(s) 开头的图片地址"); return; }
+        if (!state.owned[key]) return;
+        if (v) state.owned[key].photoUrl = v; else delete state.owned[key].photoUrl;
+        save();
+        openNoteSheet(countryId, noteId);
+        refreshUnderlying();
+        hydratePhotos($("#sheet"));
+        toast(v ? "图片链接已保存 🔗" : "已清除图片链接");
+      });
+      var btnPhotoDel = $("#btnPhotoDel");
+      if (btnPhotoDel) btnPhotoDel.addEventListener("click", function () {
+        photoDel(key).then(function () {
+          localPhotos.delete(key);
+          if (photoURLs.has(key)) { URL.revokeObjectURL(photoURLs.get(key)); photoURLs.delete(key); }
+          if (state.owned[key]) delete state.owned[key].photoUrl;
+          save();
+          openNoteSheet(countryId, noteId);
+          refreshUnderlying();
+          hydratePhotos($("#sheet"));
+          toast("已删除照片");
+        });
+      });
+      var art = $("#ndArt");
+      if (art) art.addEventListener("click", function () {
+        var img = art.querySelector("img.note-photo");
+        if (img && img.src) openLightbox(img.src, cap);
+      });
+
       var rm = $("#ndRemove");
       rm.addEventListener("click", function () {
         if (state.owned[key] && !confirm("移除这张面额的同时会删掉收录记录，确定？")) return;
         delete state.owned[key];
+        delete state.want[key];
         if (isPresetNote) {
           if (state.hidden.indexOf(key) < 0) state.hidden.push(key);
         } else {
           state.extraNotes[c.id] = (state.extraNotes[c.id] || []).filter(function (x) { return x.id !== noteId; });
         }
-        save(); closeSheet(); route(); toast("已移除");
+        save(); closeSheet(); refreshUnderlying(); toast("已移除");
       });
     });
+  }
+
+  function refreshUnderlying() {
+    if (currentView === "country" && currentCountryId) { renderCountry(currentCountryId); hydratePhotos($("#view-country")); }
+    else if (currentView === "home") { renderHomeList(); hydratePhotos($("#view-home")); }
+    else if (currentView === "stats") renderStats();
   }
 
   /* ── 添加自定义面额 ── */
@@ -508,21 +826,21 @@
     }).join("");
   }
   function bindSwatches(scope) {
-    scope.querySelectorAll(".swatch").forEach(function (b) {
+    $all(".swatch", scope).forEach(function (b) {
       b.addEventListener("click", function () {
-        scope.querySelectorAll(".swatch").forEach(function (x) { x.classList.toggle("on", x === b); });
+        $all(".swatch", scope).forEach(function (x) { x.classList.toggle("on", x === b); });
       });
     });
   }
 
   function openAddNoteSheet(countryId) {
-    var c = findCountry(countryId);
+    var c = catalog().filter(function (x) { return x.id === countryId; })[0];
     if (!c) return;
     var html =
       '<div class="sheet-head"><div class="sh-title">添加面额 <span class="sh-sub">' + esc(c.name) + "</span></div>" +
-      '<button class="icon-btn js-close" aria-label="关闭">' + px("close") + "</button></div>" +
+      '<button class="icon-btn js-close" aria-label="关闭">✕</button></div>' +
       '<div class="form">' +
-        '<label class="field"><span class="flabel">面额（如 500,000 或 50 元）</span><input id="aLabel" maxlength="20" placeholder="500,000" autocomplete="off"></label>' +
+        '<label class="field"><span class="flabel">面额（如 500,000 或 50）</span><input id="aLabel" maxlength="20" placeholder="500,000" autocomplete="off"></label>' +
         '<div class="field-row">' +
           '<label class="field"><span class="flabel">排序数值（可空）</span><input id="aValue" type="number" inputmode="decimal" placeholder="自动从面额读取"></label>' +
           '<label class="field"><span class="flabel">材质</span><select id="aMat"><option value="">不标</option><option>纸</option><option>聚合物</option></select></label>' +
@@ -532,7 +850,7 @@
           '<label class="field check-field"><span class="flabel">标记</span><span class="check-line"><input id="aRare" type="checkbox"> 少见面额</span></label>' +
         "</div>" +
         '<div class="field"><span class="flabel">卡片配色</span><div class="swatches" id="aSwatches">' + swatchRow() + "</div></div>" +
-        '<button class="btn btn-gold wide" id="aSave">' + px("plus") + " 添加</button>" +
+        '<button class="btn btn-sun wide" id="aSave">＋ 添加</button>' +
       "</div>";
     openSheet(html, function () {
       bindSwatches($("#sheet"));
@@ -553,18 +871,18 @@
         };
         if (!state.extraNotes[countryId]) state.extraNotes[countryId] = [];
         state.extraNotes[countryId].push(note);
-        // 按面额数值排序插入不必要：catalog 里预设在前、自定义在后；这里保证自定义按数值排
         state.extraNotes[countryId].sort(function (a, b) { return num(a.value) - num(b.value); });
-        save(); closeSheet(); route(); toast("已添加面额");
+        save(); closeSheet(); refreshUnderlying(); toast("已添加面额");
       });
     });
   }
 
   /* ── 添加自定义地区 ── */
   function openAddCountrySheet() {
+    var contOpts = dataContinents().map(function (ct) { return '<option value="' + ct.id + '">' + esc(ct.name) + "</option>"; }).join("");
     var html =
       '<div class="sheet-head"><div class="sh-title">添加自定义地区</div>' +
-      '<button class="icon-btn js-close" aria-label="关闭">' + px("close") + "</button></div>" +
+      '<button class="icon-btn js-close" aria-label="关闭">✕</button></div>' +
       '<div class="form">' +
         '<div class="field-row">' +
           '<label class="field"><span class="flabel">国家 / 地区名</span><input id="cName" maxlength="16" placeholder="如 日本" autocomplete="off"></label>' +
@@ -576,9 +894,10 @@
         "</div>" +
         '<div class="field-row">' +
           '<label class="field"><span class="flabel">符号</span><input id="cSym" maxlength="5" placeholder="¥"></label>' +
-          '<label class="field"><span class="flabel">主题色</span><div class="swatches" id="cSwatches">' + swatchRow() + "</div></label>" +
+          '<label class="field"><span class="flabel">大洲</span><select id="cCont">' + contOpts + "</select></label>" +
         "</div>" +
-        '<button class="btn btn-gold wide" id="cSave">' + px("plus") + " 创建并去添加面额</button>" +
+        '<div class="field"><span class="flabel">主题色</span><div class="swatches" id="cSwatches">' + swatchRow() + "</div></div>" +
+        '<button class="btn btn-sun wide" id="cSave">＋ 创建并去添加面额</button>' +
       "</div>";
     openSheet(html, function () {
       bindSwatches($("#sheet"));
@@ -591,6 +910,8 @@
           id: id,
           name: name,
           en: $("#cEn").value.trim().toUpperCase(),
+          continent: $("#cCont").value || "AS",
+          flag: "🏳️",
           cur: $("#cCur").value.trim() || "货币",
           code: $("#cCode").value.trim().toUpperCase() || "XXX",
           symbol: $("#cSym").value.trim() || "¤",
@@ -610,42 +931,44 @@
     var pct = st.total ? Math.round(st.owned / st.total * 100) : 0;
     var avg = st.owned ? st.spent / st.owned : 0;
 
-    var recent = [];
-    Object.keys(state.owned).forEach(function (key) {
-      var parts = key.split(":");
-      var c = st.cat.filter(function (x) { return x.id === parts[0]; })[0];
-      if (!c) return;
-      var n = c.notes.filter(function (x) { return x.id === parts.slice(1).join(":"); })[0];
-      if (!n) return;
-      var o = state.owned[key];
-      recent.push({ c: c, n: n, o: o });
-    });
-    recent.sort(function (a, b) { return String(b.o.date || "").localeCompare(String(a.o.date || "")) || (b.o.date ? 0 : 1); });
-
-    var progressRows = st.cat.slice().sort(function (a, b) {
-      var pa = a.notes.length ? a._owned / a.notes.length : 0;
-      var pb = b.notes.length ? b._owned / b.notes.length : 0;
-      return pb - pa;
-    }).map(function (c) {
-      var t = c.notes.length, o = c._owned || 0, p = t ? Math.round(o / t * 100) : 0;
-      return '<a class="pr-row" href="#/c/' + encodeURIComponent(c.id) + '" style="--tint:' + esc(c.tint) + '">' +
-        '<span class="pr-name">' + esc(c.name) + "</span>" +
+    var contRows = dataContinents().map(function (ct) {
+      var b = st.byCont[ct.id] || { countries: 0, total: 0, owned: 0, completed: 0 };
+      var p = b.total ? Math.round(b.owned / b.total * 100) : 0;
+      return '<button class="pr-row" data-cont="' + ct.id + '">' +
+        '<span class="pr-name">' + (CONT_EMOJI[ct.id] || "") + " " + esc(ct.name) + "</span>" +
         '<span class="pbar grow"><i style="width:' + p + '%"></i></span>' +
-        '<span class="pr-count">' + o + "/" + t + "</span>" +
-        '<span class="pr-spent">' + (c._spent ? money(c._spent) : "") + "</span></a>";
+        '<span class="pr-count">' + b.owned + "/" + b.total + "</span>" +
+        "</button>";
     }).join("");
 
+    var recent = [];
+    Object.keys(state.owned).forEach(function (key) {
+      var f = findNote(key);
+      if (!f) return;
+      recent.push({ c: f.c, n: f.n, o: state.owned[key] });
+    });
+    recent.sort(function (a, b) { return String(b.o.date || "").localeCompare(String(a.o.date || "")); });
     var recentRows = recent.slice(0, 12).map(function (x) {
-      return '<button class="rc-row" data-key="' + esc(x.n.key) + '" style="--tint:' + esc(x.c.tint) + '">' +
-        '<i class="rc-dot"></i>' +
+      return '<button class="rc-row" data-key="' + esc(x.n.key) + '" style="--tint:' + esc(x.c.tint || "#5ab8ff") + '">' +
+        '<i class="rc-dot">' + flagHtml(x.c, "rc-flag") + "</i>" +
         '<span class="rc-name">' + esc(x.c.name) + " " + esc(x.n.label) + " " + esc(x.c.symbol) + (x.n.issuer ? " · " + esc(x.n.issuer) : "") + "</span>" +
         '<span class="rc-meta">' + esc(x.o.date || "—") + (num(x.o.price) ? " · " + money(x.o.price) : "") + "</span>" +
         "</button>";
     }).join("");
 
+    var wants = Object.keys(state.want || {}).filter(function (k) { return state.want[k] && !state.owned[k]; });
+    var wantRows = wants.slice(0, 12).map(function (key) {
+      var f = findNote(key);
+      if (!f) return "";
+      return '<button class="rc-row" data-key="' + esc(key) + '" style="--tint:' + esc(f.c.tint || "#5ab8ff") + '">' +
+        '<i class="rc-dot">' + flagHtml(f.c, "rc-flag") + "</i>" +
+        '<span class="rc-name">' + esc(f.c.name) + " " + esc(f.n.label) + " " + esc(f.c.symbol) + "</span>" +
+        '<span class="rc-meta">♡ 想要</span></button>';
+    }).join("");
+
     var html =
       '<div class="hero">' +
-        '<div class="hero-title"><span class="cursor">▶</span> 收藏统计</div>' +
+        '<div class="hero-title">📊 收藏统计</div>' +
         '<div class="big-progress">' +
           '<div class="bp-num">' + pct + "<small>%</small></div>" +
           '<div class="pbar big"><i style="width:' + pct + '%"></i></div>' +
@@ -658,18 +981,26 @@
           '<div class="stat"><b>' + Math.max(0, st.total - st.owned) + "</b><span>还缺面额</span></div>" +
         "</div>" +
       "</div>" +
-      '<div class="panel"><h2>最近入手</h2>' + (recentRows || '<div class="empty small">还没有收录记录。去图鉴里点一张钞收进来吧。</div>') + "</div>" +
-      '<div class="panel"><h2>地区进度 <small>按完成度排序</small></h2>' + progressRows + "</div>";
+      '<div class="panel"><h2>🗺️ 大洲进度</h2>' + contRows + "</div>" +
+      (recentRows ? '<div class="panel"><h2>🕒 最近入手</h2>' + recentRows + "</div>" : '<div class="panel"><h2>🕒 最近入手</h2><div class="empty small"><span class="empty-emoji">✨</span>还没有收录记录，去图鉴里点亮第一张吧</div></div>') +
+      (wantRows ? '<div class="panel"><h2>♡ 心愿单 <small>' + wants.length + " 张</small></h2>" + wantRows + "</div>" : "");
 
     var el = $("#view-stats");
     el.innerHTML = html;
-    el.querySelectorAll(".rc-row").forEach(function (btn) {
+    $all(".pr-row", el).forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        homeCont = btn.getAttribute("data-cont");
+        homeStatus = "all"; homeQuery = "";
+        location.hash = "#/";
+      });
+    });
+    $all(".rc-row", el).forEach(function (btn) {
       btn.addEventListener("click", function () {
         var key = btn.getAttribute("data-key");
         var i = key.indexOf(":");
         var cid = key.slice(0, i);
         location.hash = "#/c/" + encodeURIComponent(cid);
-        setTimeout(function () { openNoteSheet(cid, key.slice(i + 1)); }, 60);
+        setTimeout(function () { openNoteSheet(cid, key.slice(i + 1)); }, 80);
       });
     });
   }
@@ -677,11 +1008,6 @@
   /* ───────── 设置 & 云同步 ───────── */
   function uidFromPassword(pw) { return crypto.subtle.digest("SHA-256", new TextEncoder().encode(APP_SALT + pw)); }
   function hex(buf) { return Array.from(new Uint8Array(buf)).map(function (b) { return b.toString(16).padStart(2, "0"); }).join(""); }
-  function fmtTime(ts) {
-    if (!ts) return "—";
-    var d = new Date(ts);
-    return d.getMonth() + 1 + "/" + d.getDate() + " " + pad2(d.getHours()) + ":" + pad2(d.getMinutes());
-  }
 
   function renderSettings() {
     var logged = !!sync.uid;
@@ -690,52 +1016,51 @@
       syncHtml = '<p class="hint">尚未配置同步服务地址。部署 <code>worker/</code> 后，把地址填到 <code>assets/app.js</code> 顶部的 <code>SYNC_API</code>。</p>';
     } else if (!logged) {
       syncHtml =
-        '<p class="hint">输入一个空间密码即可在任意设备上同步同一份收藏。密码只在本机用来算出空间 ID，不会上传；<b>忘了找不回</b>。</p>' +
+        '<p class="hint">输入一个空间密码即可在手机、平板、电脑之间同步同一份收藏。密码只在本机用来算出空间 ID，不会上传；<b>忘了找不回</b>。</p>' +
         '<div class="sync-form"><input id="syncPw" type="password" autocomplete="new-password" placeholder="空间密码（至少 4 位）" maxlength="64">' +
-        '<button class="btn btn-gold" id="syncGo">连接云端</button></div>' +
+        '<button class="btn btn-sun" id="syncGo">连接云端</button></div>' +
         '<p class="hint tiny">不需要云同步也完全可以离线用，数据只存在这台设备上。</p>';
     } else {
       syncHtml =
         '<div class="sync-status"><i class="led ' + (dirty ? "warn" : "ok") + '"></i>' +
         "<div><b>" + (dirty ? "有待同步的改动" : "已连接云同步") + "</b><small>空间 " + esc(sync.uid.slice(0, 8)) + "… · 上次同步 " + fmtTime(sync.last) + "</small></div></div>" +
         '<div class="btn-row"><button class="btn btn-ghost" id="syncNow">立即同步</button><button class="btn btn-ghost danger" id="syncOff">断开连接</button></div>' +
-        '<p class="hint tiny">换设备时输入同一个密码即可恢复。断开后本机数据保留。</p>';
+        '<p class="hint tiny">换设备时输入同一个密码即可恢复。断开后本机数据保留。图片链接随收藏同步；本机上传的照片不同步。</p>';
     }
 
+    var hiddenCount = (state.hidden || []).length;
     var html =
-      '<div class="hero compact"><div class="hero-title"><span class="cursor">▶</span> 设置</div></div>' +
+      '<div class="hero compact"><div class="hero-title">⚙️ 设置</div></div>' +
 
-      '<div class="panel"><h2>云同步</h2>' + syncHtml + "</div>" +
+      '<div class="panel"><h2>☁️ 云同步</h2>' + syncHtml + "</div>" +
 
-      '<div class="panel"><h2>数据备份</h2>' +
+      '<div class="panel"><h2>💾 数据备份</h2>' +
         '<div class="btn-row">' +
           '<button class="btn btn-ghost" id="expBtn">导出 JSON</button>' +
           '<button class="btn btn-ghost" id="impBtn">导入 JSON</button>' +
         "</div>" +
         '<input type="file" id="impFile" accept="application/json,.json" hidden>' +
-        '<p class="hint tiny">数据只保存在这台设备的浏览器里，换设备 / 清缓存前记得导出备份。</p>' +
+        (hiddenCount ? '<div class="btn-row"><button class="btn btn-ghost" id="restoreHidden">恢复已隐藏的 ' + hiddenCount + " 个预设面额</button></div>" : "") +
+        '<p class="hint tiny">数据保存在这台设备的浏览器里，换设备 / 清缓存前记得导出备份。本机上传的照片存在浏览器 IndexedDB 中，不包含在 JSON 备份里。</p>' +
         '<div class="btn-row"><button class="btn-text danger" id="clearBtn">清空本机数据</button></div>' +
       "</div>" +
 
-      '<div class="panel about"><h2>关于图鉴</h2>' +
+      '<div class="panel about"><h2>📖 关于图鉴</h2>' +
         '<ul class="about-list">' +
-          "<li><b>收录范围</b>：各国家和地区当前流通的纸币面额，按国家集齐，只按面额算（不区分年份、签名版别）。</li>" +
-          "<li><b>不计入</b>：纪念钞、已停止流通的旧版、硬币与辅币。</li>" +
-          "<li><b>少见面额</b>：标有「少见」的面额仍计入全套，但会单独提示（如老挝 500 基普、台湾 200 / 2,000 元）。</li>" +
-          "<li><b>卡片插画</b>：为像素风格示意图，不是真实纸币照片；配色仅近似该面额主色。</li>" +
-          "<li><b>数据说明</b>：内置面额表为离线整理，仅供参考；发行机构调整面额时，可在地区页自行添加 / 移除面额。</li>" +
+          "<li><b>收录范围</b>：全世界 152 个国家和地区、933 个当前流通纸币面额（按 ISO 货币归并，欧元区、西非/中非法郎区等共用货币合并为一张地区卡）。</li>" +
+          "<li><b>只按面额算</b>：不区分年份、签名与发行版别；纪念钞、已停止流通的旧版、硬币与辅币不计入。</li>" +
+          "<li><b>少见面额</b>：标有「少见」的面额仍计入全套，但会单独提示（如老挝 500 基普、美国 2 美元、台湾 200 / 2,000 元）。</li>" +
+          "<li><b>纸币照片</b>：点「收进图鉴」后可显示照片——内置照片来自 Wikimedia Commons 公共领域文件（目前为美元 7 张，见 <code>assets/img/notes/CREDITS.json</code>）；其他币种的现行钞票多为发行机构版权作品，没有公开可打包的高清图，可在详情页用相机拍自己的钞或粘贴图片链接，应用会自动统一成 2:1（640×320）横版。</li>" +
+          "<li><b>数据说明</b>：面额表整理自开源数据（mledoze/countries、iso4217-currencies-data）并人工校对部分地区，仅供参考；发现出入可在地区页自行增删面额。</li>" +
         "</ul>" +
-        '<p class="hint tiny">NoteDex · 开源像素风纸币收藏图鉴 · MIT License</p>' +
+        '<p class="hint tiny center">NoteDex · 开源动漫卡册风纸币图鉴 · MIT License</p>' +
       "</div>";
 
     var el = $("#view-settings");
     el.innerHTML = html;
 
     var go = el.querySelector("#syncGo");
-    if (go) go.addEventListener("click", function () {
-      var pw = el.querySelector("#syncPw").value;
-      connectSync(pw);
-    });
+    if (go) go.addEventListener("click", function () { connectSync(el.querySelector("#syncPw").value); });
     var pwInput = el.querySelector("#syncPw");
     if (pwInput) pwInput.addEventListener("keydown", function (e) { if (e.key === "Enter") connectSync(pwInput.value); });
     var now = el.querySelector("#syncNow");
@@ -745,27 +1070,32 @@
       if (!confirm("断开云同步？本机数据会保留，重新连接需再输入同一个密码。")) return;
       sync.uid = ""; saveSync(); updateLed(); renderSettings(); toast("已断开云同步");
     });
-
     el.querySelector("#expBtn").addEventListener("click", exportJSON);
     el.querySelector("#impBtn").addEventListener("click", function () { el.querySelector("#impFile").click(); });
     el.querySelector("#impFile").addEventListener("change", importJSON);
+    var rh = el.querySelector("#restoreHidden");
+    if (rh) rh.addEventListener("click", function () {
+      state.hidden = [];
+      save(); renderSettings(); toast("已恢复全部预设面额");
+    });
     el.querySelector("#clearBtn").addEventListener("click", function () {
       if (!confirm("清空这台设备上的全部收藏记录（云端不受影响）？")) return;
       state = newState();
       try { localStorage.removeItem(LS_STATE); } catch (e) {}
-      dirty = false; updateLed(); route(); toast("已清空本机数据");
+      dirty = false; updateLed(); renderSettings(); toast("已清空本机数据");
     });
   }
 
-  async function connectSync(pw) {
+  function connectSync(pw) {
     pw = String(pw || "");
     if (pw.length < 4) { toast("密码至少 4 位"); return; }
     if (!window.crypto || !crypto.subtle) { toast("需要通过 https 或 localhost 打开才能连接云端"); return; }
-    var uid = hex(await uidFromPassword(pw)).slice(0, 40);
-    sync.uid = uid; saveSync();
-    updateLed();
-    await syncNow({ silent: false, onLogin: true });
-    route();
+    uidFromPassword(pw).then(function (buf) {
+      sync.uid = hex(buf).slice(0, 40);
+      saveSync();
+      updateLed();
+      return syncNow({ silent: false, onLogin: true });
+    }).then(function () { if (currentView === "settings") renderSettings(); });
   }
 
   function setLed(kind, text) {
@@ -791,46 +1121,47 @@
     }, 1200);
   }
 
-  async function syncNow(opts) {
+  function syncNow(opts) {
     opts = opts || {};
-    if (!sync.uid || !SYNC_API) { if (!opts.silent) toast("未连接云同步"); return false; }
-    if (pushing) return false;
-    if (navigator.onLine === false) { dirty = true; updateLed(); if (!opts.silent) toast("当前离线，联网后会自动同步"); return false; }
+    if (!sync.uid || !SYNC_API) { if (!opts.silent) toast("未连接云同步"); return Promise.resolve(false); }
+    if (pushing) return Promise.resolve(false);
+    if (navigator.onLine === false) { dirty = true; updateLed(); if (!opts.silent) toast("当前离线，联网后会自动同步"); return Promise.resolve(false); }
     var base = SYNC_API.replace(/\/+$/, "");
     pushing = true; updateLed();
-    try {
-      var res = await fetch(base + "/api/state", { headers: { "X-User": sync.uid }, cache: "no-store" });
-      if (!res.ok) throw new Error("HTTP " + res.status);
-      var remote = {};
-      try { remote = await res.json(); } catch (e) { remote = {}; }
-      if (remote && remote.v && num(remote.updatedAt) > num(state.updatedAt)) {
-        state = normalizeState(remote);
-        try { localStorage.setItem(LS_STATE, JSON.stringify(state)); } catch (e) {}
-        dirty = false;
-        sync.last = Date.now(); saveSync();
-        route();
-        if (!opts.silent) toast("已从云端同步 ✓");
-      } else {
-        var put = await fetch(base + "/api/state", {
+    return fetch(base + "/api/state", { headers: { "X-User": sync.uid }, cache: "no-store" })
+      .then(function (res) {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.json().catch(function () { return {}; });
+      })
+      .then(function (remote) {
+        if (remote && remote.v && num(remote.updatedAt) > num(state.updatedAt)) {
+          state = normalizeState(remote);
+          try { localStorage.setItem(LS_STATE, JSON.stringify(state)); } catch (e) {}
+          dirty = false;
+          sync.last = Date.now(); saveSync();
+          route();
+          if (!opts.silent) toast("已从云端同步 ✓");
+          return true;
+        }
+        return fetch(base + "/api/state", {
           method: "POST",
           headers: { "X-User": sync.uid, "Content-Type": "application/json" },
           body: JSON.stringify(state)
+        }).then(function (put) {
+          if (!put.ok) throw new Error("HTTP " + put.status);
+          dirty = false;
+          sync.last = Date.now(); saveSync();
+          if (!opts.silent) toast("已同步到云端 ✓");
+          else if (opts.onLogin) toast("已连接并同步 ✓");
+          return true;
         });
-        if (!put.ok) throw new Error("HTTP " + put.status);
-        dirty = false;
-        sync.last = Date.now(); saveSync();
-        if (!opts.silent) toast("已同步到云端 ✓");
-        else if (opts.onLogin) toast("已连接并同步 ✓");
-      }
-      return true;
-    } catch (e) {
-      dirty = true;
-      if (!opts.silent) toast("同步失败：" + (e && e.message ? e.message : "网络错误"));
-      if (opts.onLogin && !sync.last) { /* 保留连接，等待下次重试 */ }
-      return false;
-    } finally {
-      pushing = false; updateLed();
-    }
+      })
+      .catch(function (e) {
+        dirty = true;
+        if (!opts.silent) toast("同步失败：" + (e && e.message ? e.message : "网络错误"));
+        return false;
+      })
+      .then(function (r) { pushing = false; updateLed(); return r; });
   }
 
   /* ───────── 导入导出 ───────── */
@@ -871,21 +1202,26 @@
 
   /* ───────── 启动 ───────── */
   function boot() {
-    var mark = $("#brandMark");
-    if (mark) mark.innerHTML = px("logo");
-    document.querySelectorAll(".tb-ico").forEach(function (el) {
-      el.innerHTML = px(el.getAttribute("data-ico"));
-    });
-
-    window.addEventListener("hashchange", function () { closeSheet(); route(); });
+    window.addEventListener("hashchange", function () { closeSheet(); closeLightbox(); route(); });
     $("#sheetBackdrop").addEventListener("click", closeSheet);
-    document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeSheet(); });
+    $("#lbClose").addEventListener("click", closeLightbox);
+    $("#lightbox").addEventListener("click", function (ev) { if (ev.target.id === "lightbox") closeLightbox(); });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") { if (!$("#lightbox").hidden) closeLightbox(); else closeSheet(); }
+    });
     window.addEventListener("online", function () { updateLed(); if (sync.uid) syncNow({ silent: true }); });
     window.addEventListener("offline", function () { updateLed(); });
 
-    route();
-    updateLed();
-    if (sync.uid && SYNC_API) syncNow({ silent: true });
+    // 即使 IndexedDB 被其他标签页占用/不可用，也不能卡住首屏渲染
+    var idbReady = Promise.race([
+      loadLocalPhotoKeys(),
+      new Promise(function (res) { setTimeout(res, 800); })
+    ]);
+    idbReady.then(function () {
+      route();
+      updateLed();
+      if (sync.uid && SYNC_API) syncNow({ silent: true });
+    });
 
     if ("serviceWorker" in navigator && location.protocol.indexOf("http") === 0) {
       window.addEventListener("load", function () {
