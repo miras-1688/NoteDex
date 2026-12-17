@@ -570,3 +570,20 @@ img.flag-img { object-fit: cover; background: #fff; display: block; }
   text-align: center; box-shadow: 0 3px 0 rgba(217, 154, 0, .35); cursor: pointer;
 }
 .restore-banner:active { transform: translateY(2px); box-shadow: 0 1px 0 rgba(217, 154, 0, .35); }
+
+/* ── 上一版 / 旧版纸币的特殊标记 ── */
+.nc-legacy {
+  position: absolute; z-index: 3; left: 6px; top: 6px;
+  display: inline-flex; align-items: center; gap: 2px;
+  background: linear-gradient(135deg, #8d5a3c 0%, #b8743f 100%);
+  color: #fff7e6; border: 2px solid var(--ink); border-radius: 999px;
+  padding: 1px 7px; font-size: 10px; font-weight: 900; letter-spacing: .5px;
+  line-height: 1.5; box-shadow: 0 2px 0 var(--ink); white-space: nowrap;
+  pointer-events: none;
+}
+.nc-tags i.legacy, .nd-tags i.legacy {
+  background: linear-gradient(135deg, #8d5a3c 0%, #b8743f 100%);
+  border-color: #6b4028; color: #fff7e6;
+}
+.note-card.legacy .nc-art { border-style: dashed; }
+.note-card.legacy.has-photo .nc-art { border-style: solid; }

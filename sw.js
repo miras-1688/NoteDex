@@ -1,5 +1,5 @@
 /* NoteDex 离线壳：静态资源走缓存优先 + 后台刷新；个人数据在 localStorage / 同步 API，不进缓存 */
-const CACHE_NAME = "notedex-shell-v10";
+const CACHE_NAME = "notedex-shell-v11";
 const SHELL = [
   "./",
   "./index.html",

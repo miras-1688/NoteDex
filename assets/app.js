@@ -476,6 +476,7 @@
     var tags = "";
     if (n.mat) tags += "<i>" + esc(n.mat) + "</i>";
     if (n.rare) tags += '<i class="rare">少见</i>';
+    if (n.legacy) tags += '<i class="legacy">⟲ ' + esc(n.legacy) + "</i>";
     var foot;
     if (o) {
       foot = '<span class="nc-rank">' + esc(o.cond || "UNC") + "</span>" +
@@ -485,10 +486,11 @@
       foot = '<span class="nc-hint">' + (wanted ? "♥ 在心愿单" : "点击查看") + "</span>";
     }
     var lenCls = String(n.label).length >= 6 ? " sm" : "";
-    return '<div class="note-card ' + cls + (photo ? " has-photo" : "") + '" role="button" tabindex="0" data-key="' + esc(n.key) + '" data-note="' + esc(n.id) + '" style="--art:' + esc(n.color || "#6f8fa8") + '">' +
+    return '<div class="note-card ' + cls + (photo ? " has-photo" : "") + (n.legacy ? " legacy" : "") + '" role="button" tabindex="0" data-key="' + esc(n.key) + '" data-note="' + esc(n.id) + '" style="--art:' + esc(n.color || "#6f8fa8") + '">' +
       '<div class="nc-top"><span class="nc-no">No.' + pad2(j + 1) + "</span><span class=\"nc-tags\">" + tags + "</span></div>" +
       '<div class="nc-art' + (photo ? " has-photo" : "") + '">' + artHtml(c, n, o) +
         (o ? '<span class="nc-stamp">✓</span>' : (wanted ? '<span class="nc-want">♥</span>' : "")) +
+        (n.legacy ? '<span class="nc-legacy">⟲ ' + esc(n.legacy) + "</span>" : "") +
       "</div>" +
       '<div class="nc-foot">' +
         '<span class="nc-name">' + esc(n.label) + " " + esc(c.symbol || "") + (n.issuer ? ' <em>· ' + esc(n.issuer) + "</em>" : "") + "</span>" +
@@ -693,13 +695,14 @@
         '<button class="icon-btn js-close" aria-label="关闭">✕</button>' +
       "</div>" +
       '<div class="nd-detail">' +
-        '<div class="nd-art' + (photo ? " has-photo zoomable" : "") + '" id="ndArt" style="--art:' + esc(o ? (n.color || "#6f8fa8") : "#dfe6fa") + '">' + artHtml(c, n, o) + (o ? '<span class="nc-stamp">✓</span>' : "") + "</div>" +
+        '<div class="nd-art' + (photo ? " has-photo zoomable" : "") + '" id="ndArt" style="--art:' + esc(o ? (n.color || "#6f8fa8") : "#dfe6fa") + '">' + artHtml(c, n, o) + (o ? '<span class="nc-stamp">✓</span>' : "") + (n.legacy ? '<span class="nc-legacy">⟲ ' + esc(n.legacy) + "</span>" : "") + "</div>" +
         '<div class="nd-meta">' +
           '<div class="nd-name">' + esc(c.name) + " " + esc(n.label) + " " + esc(c.symbol || "") + "</div>" +
           '<div class="nd-tags">' +
             (n.mat ? "<i>" + esc(n.mat) + "</i>" : "") +
             (n.issuer ? "<i>" + esc(n.issuer) + "</i>" : "") +
             (n.rare ? '<i class="rare">少见</i>' : "") +
+            (n.legacy ? '<i class="legacy">⟲ ' + esc(n.legacy) + "流通</i>" : "") +
             '<i class="live">现行流通</i>' +
           "</div>" +
           '<div class="nd-state' + (o ? "" : " todo") + '" id="ndState">' + (o ? "已收录 · " + esc(o.cond || "UNC") : "尚未收录") + "</div>" +
