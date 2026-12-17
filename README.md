@@ -4,6 +4,8 @@
 
 纯静态网页（PWA），手机／平板优先；本地优先，不需要账号；想要多设备同步可以接一个 Cloudflare Worker。
 
+**在线体验**：<https://miras-1688.github.io/NoteDex/>（地址大小写敏感）
+
 <p align="center">
   <img src="docs/home.png" width="260" alt="图鉴首页">
   <img src="docs/country.png" width="260" alt="地区详情">
@@ -76,7 +78,7 @@ npx wrangler kv namespace create NOTES
 npx wrangler deploy
 ```
 
-然后把部署得到的地址（如 `https://notedex-api.xxx.workers.dev`）填到 `assets/app.js` 顶部的：
+本仓库 `assets/app.js` 里已填好作者部署的 Worker 地址（`https://notedex-api.saobi203086.workers.dev`，可直接使用）；自己部署时，把新地址填到 `assets/app.js` 顶部的：
 
 ```js
 var SYNC_API = "https://notedex-api.xxx.workers.dev";
