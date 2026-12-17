@@ -237,17 +237,21 @@
     var byCont = {};
     dataContinents().forEach(function (ct) { byCont[ct.id] = { countries: 0, total: 0, owned: 0, completed: 0 }; });
     cat.forEach(function (c) {
-      var o = 0, s = 0;
+      var o = 0, s = 0, req = 0;
       c.notes.forEach(function (n) {
+        var ow = state.owned[n.key];
+        if (ow) s += num(ow.price);
+        if (n.legacy) return; // 往期版别：不计入总张数与完成度
+        req++;
         total++;
-        if (state.owned[n.key]) { owned++; o++; s += num(state.owned[n.key].price); }
+        if (ow) { owned++; o++; }
       });
       spent += s;
-      c._owned = o; c._spent = s;
-      var done = c.notes.length > 0 && o === c.notes.length;
+      c._owned = o; c._spent = s; c._req = req;
+      var done = req > 0 && o === req;
       if (done) completed++;
       var bc = byCont[c.continent] || (byCont[c.continent] = { countries: 0, total: 0, owned: 0, completed: 0 });
-      bc.countries++; bc.total += c.notes.length; bc.owned += o;
+      bc.countries++; bc.total += req; bc.owned += o;
       if (done) bc.completed++;
     });
     var wantCount = 0;
@@ -339,7 +343,7 @@
 
   /* ───────── 首页 ───────── */
   function countryCard(c, idx) {
-    var total = c.notes.length, o = c._owned || 0;
+    var total = (c._req != null ? c._req : c.notes.length), o = c._owned || 0;
     var pct = total ? Math.round(o / total * 100) : 0;
     var badge;
     if (total && o === total) badge = '<span class="cc-badge done">⭐ 集齐</span>';
@@ -510,16 +514,29 @@
       return;
     }
     var c = st.cat[idx];
-    var total = c.notes.length, o = c._owned || 0;
+    var total = (c._req != null ? c._req : c.notes.length), o = c._owned || 0;
     var pct = total ? Math.round(o / total * 100) : 0;
     var isDone = total > 0 && o === total;
-    var rows = [];
-    c.notes.forEach(function (n, j) {
+    var rows = [], legacyRows = [];
+    var curIdx = 0, legIdx = 0;
+    c.notes.forEach(function (n) {
       var owned = !!state.owned[n.key];
+      if (n.legacy) {
+        var lj = legIdx;
+        legIdx++;
+        if (countryFilter === "missing") return;
+        if (countryFilter === "owned" && !owned) return;
+        legacyRows.push(noteCard(c, n, lj));
+        return;
+      }
+      var j = curIdx;
+      curIdx++;
       if (countryFilter === "owned" && !owned) return;
       if (countryFilter === "missing" && owned) return;
       rows.push(noteCard(c, n, j));
     });
+    var legacyCount = c.notes.filter(function (x) { return x.legacy; }).length;
+    var legacyOwned = c.notes.filter(function (x) { return x.legacy && state.owned[x.key]; }).length;
     var tint = esc(c.tint || "#5ab8ff");
     var html =
       '<div class="page-head">' +
@@ -546,7 +563,12 @@
         (c._spent ? '<span class="cd-spent">花费 ' + money(c._spent) + "</span>" : "") +
       "</div>" +
       (rows.length ? '<div class="notes-grid" id="notesGrid">' + rows.join("") + "</div>"
-        : '<div class="empty"><span class="empty-emoji">🗂️</span>' + (countryFilter === "owned" ? "这个地区还没有收录的纸币" : countryFilter === "missing" ? "太棒了，这个地区已经集齐！" : "这个地区还没有面额，点下面添加吧") + "</div>") +
+        : (legacyRows.length && countryFilter === "owned" ? ""
+          : '<div class="empty"><span class="empty-emoji">🗂️</span>' + (countryFilter === "owned" ? "这个地区还没有收录的纸币" : countryFilter === "missing" ? "太棒了，这个地区已经集齐！" : "这个地区还没有面额，点下面添加吧") + "</div>")) +
+      (legacyRows.length ? '<div class="legacy-sec">' +
+          '<div class="legacy-head"><span class="legacy-title">⟲ 上一版 / 往期版别</span><span class="legacy-sub">不计入总张数' + (legacyCount ? " · 已收 " + legacyOwned + "/" + legacyCount : "") + "</span></div>" +
+          '<div class="notes-grid" id="legacyGrid">' + legacyRows.join("") + "</div>" +
+        "</div>" : "") +
       '<div class="cd-actions">' +
         '<button class="btn btn-sky" id="batchPhoto">📷 批量加照片</button>' +
         '<button class="btn btn-sun" id="addNote">＋ 添加面额</button>' +
@@ -563,8 +585,7 @@
       renderCountry(id);
       hydratePhotos(el);
     });
-    var grid = $("#notesGrid");
-    if (grid) {
+    $all(".notes-grid", el).forEach(function (grid) {
       grid.addEventListener("click", function (ev) {
         var qb = ev.target.closest(".quick-add");
         if (qb) {
@@ -582,7 +603,7 @@
         var card = ev.target.closest(".note-card");
         if (card) { ev.preventDefault(); openNoteSheet(c.id, card.getAttribute("data-note")); }
       });
-    }
+    });
     var addBtn = $("#addNote");
     if (addBtn) addBtn.addEventListener("click", function () { openAddNoteSheet(c.id); });
     var bpInput = $("#batchPhotoInput");
@@ -664,7 +685,8 @@
     if (!n) return;
     var key = n.key;
     var o = state.owned[key];
-    var j = c.notes.indexOf(n);
+    var groupNotes = c.notes.filter(function (x) { return !!x.legacy === !!n.legacy; });
+    var j = groupNotes.indexOf(n);
     var wanted = !!state.want[key] && !o;
     var lenCls = String(n.label).length >= 6 ? " sm" : "";
     var preset = (window.NOTEDEX_DATA.countries || []).filter(function (x) { return x.id === c.id; })[0];
@@ -691,7 +713,7 @@
 
     var html =
       '<div class="sheet-head">' +
-        '<div class="sh-title">No.' + pad2(j + 1) + ' <span class="sh-sub">' + esc(c.name) + " · " + esc(n.label) + " " + esc(c.symbol || "") + (n.issuer ? " · " + esc(n.issuer) : "") + "</span></div>" +
+        '<div class="sh-title">' + (n.legacy ? "⟲ 往期 No." : "No.") + pad2(j + 1) + ' <span class="sh-sub">' + esc(c.name) + " · " + esc(n.label) + " " + esc(c.symbol || "") + (n.issuer ? " · " + esc(n.issuer) : "") + "</span></div>" +
         '<button class="icon-btn js-close" aria-label="关闭">✕</button>' +
       "</div>" +
       '<div class="nd-detail">' +
