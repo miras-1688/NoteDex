@@ -57,10 +57,11 @@ def normalize(img):
 def main(force=False):
     src = json.load(open(os.path.join(HERE, "photo_sources.json"), encoding="utf-8"))["photos"]
     keys = sorted(src.keys())
-    # 批量查 Commons 原图地址
+    # 批量查 Commons 原图地址（仅 file 类型）
+    commons = [k for k in keys if src[k].get("file") and not src[k].get("url")]
     urls = {}
-    for i in range(0, len(keys), 30):
-        chunk = keys[i:i + 30]
+    for i in range(0, len(commons), 30):
+        chunk = commons[i:i + 30]
         titles = "|".join("File:" + src[k]["file"] for k in chunk)
         r = api(action="query", titles=titles, prop="imageinfo", iiprop="url|extmetadata", iiurlwidth="1200")
         norm = {}
@@ -80,23 +81,31 @@ def main(force=False):
         cc, nid = k.split(":", 1)
         out_name = f"{cc}-{nid}.webp"
         out_path = os.path.join(OUT, out_name)
+        direct = src[k].get("url")
         info = urls.get(k)
-        if not info:
-            print("MISS", k, src[k]["file"])
+        if not direct and not info:
+            print("MISS", k, src[k].get("file"))
             continue
         if not os.path.exists(out_path) or force:
-            raw = fetch_bytes(info.get("thumburl") or info["url"])  # 1200 宽缩略图足够 640 画布
+            raw = fetch_bytes(direct or info.get("thumburl") or info["url"])
             img = Image.open(io.BytesIO(raw))
+            if src[k].get("crop"):
+                img = img.crop(tuple(src[k]["crop"]))
             normalize(img).save(out_path, "WEBP", quality=86, method=6)
             print("OK  ", k, "->", out_name, os.path.getsize(out_path) // 1024, "KB")
-            time.sleep(2.0)
-        credits[k] = {
+            time.sleep(0.8)
+        lic = src[k].get("license", "")
+        if not lic and info:
+            lic = (info.get("extmetadata", {}).get("LicenseShortName", {}) or {}).get("value", "")
+        entry = {
             "img": "assets/img/notes/" + out_name,
-            "file": src[k]["file"],
             "credit": src[k]["credit"],
             "source": src[k]["source"],
-            "license": (info.get("extmetadata", {}).get("LicenseShortName", {}) or {}).get("value", "")
+            "license": lic
         }
+        if src[k].get("file"):
+            entry["file"] = src[k]["file"]
+        credits[k] = entry
     json.dump(credits, open(os.path.join(OUT, "CREDITS.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("done:", len(credits), "photos")
 
