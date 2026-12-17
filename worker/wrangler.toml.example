@@ -1,0 +1,12 @@
+name = "notedex-api"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+# 先跑 `npx wrangler kv namespace create NOTES`，把返回的 id 填进来
+[[kv_namespaces]]
+binding = "NOTES"
+id = "在这里填 KV 命名空间 id"
+
+# 部署：npx wrangler deploy
+# 可选：保护接口（普通自用不需要）
+# npx wrangler secret put SHARED_KEY

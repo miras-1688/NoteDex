@@ -1,0 +1,12 @@
+# 本地部署配置（含账号 id，不进仓库）
+worker/wrangler.toml
+worker/.wrangler/
+worker/node_modules/
+
+# 本机 / 编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+node_modules/
+_*.html
