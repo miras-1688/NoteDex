@@ -1064,5 +1064,204 @@
     "legacy": "上一版"
    }
   ]
+ },
+ {
+  "id": "BO",
+  "name": "玻利维亚",
+  "en": "BOLIVIA",
+  "cur": "玻利维亚诺",
+  "code": "BOB",
+  "symbol": "Bs.",
+  "tint": "#66df3e",
+  "note": "5 个面额 · 2018–2019 年新系列「玻利维亚多民族国第一套纸币」· 往期：1986 年上一版 7 张、比索·玻利维亚诺（1963–1986）12 张 · 内置真实照片（正面）",
+  "notes": [
+   {
+    "id": "10",
+    "value": 10,
+    "label": "10",
+    "mat": "纸",
+    "color": "#4a7ab0"
+   },
+   {
+    "id": "20",
+    "value": 20,
+    "label": "20",
+    "mat": "纸",
+    "color": "#c98a4a"
+   },
+   {
+    "id": "50",
+    "value": 50,
+    "label": "50",
+    "mat": "纸",
+    "color": "#8a6aa8"
+   },
+   {
+    "id": "100",
+    "value": 100,
+    "label": "100",
+    "mat": "纸",
+    "color": "#c05a6a"
+   },
+   {
+    "id": "200",
+    "value": 200,
+    "label": "200",
+    "mat": "纸",
+    "color": "#b08a3e"
+   },
+   {
+    "id": "2-old",
+    "value": 2.1,
+    "label": "2",
+    "mat": "纸",
+    "color": "#8b8f98",
+    "legacy": "上一版"
+   },
+   {
+    "id": "5-old",
+    "value": 5.1,
+    "label": "5",
+    "mat": "纸",
+    "color": "#5fa07a",
+    "legacy": "上一版"
+   },
+   {
+    "id": "10-old",
+    "value": 10.1,
+    "label": "10",
+    "mat": "纸",
+    "color": "#4a7ab0",
+    "legacy": "上一版"
+   },
+   {
+    "id": "20-old",
+    "value": 20.1,
+    "label": "20",
+    "mat": "纸",
+    "color": "#c98a4a",
+    "legacy": "上一版"
+   },
+   {
+    "id": "50-old",
+    "value": 50.1,
+    "label": "50",
+    "mat": "纸",
+    "color": "#8a6aa8",
+    "legacy": "上一版"
+   },
+   {
+    "id": "100-old",
+    "value": 100.1,
+    "label": "100",
+    "mat": "纸",
+    "color": "#c05a6a",
+    "legacy": "上一版"
+   },
+   {
+    "id": "200-old",
+    "value": 200.1,
+    "label": "200",
+    "mat": "纸",
+    "color": "#b08a3e",
+    "legacy": "上一版"
+   },
+   {
+    "id": "pb-1",
+    "value": 0.01001,
+    "label": "1",
+    "mat": "纸",
+    "color": "#6f7f8f",
+    "legacy": "Peso boliviano（1963–1986）"
+   },
+   {
+    "id": "pb-5",
+    "value": 0.01005,
+    "label": "5",
+    "mat": "纸",
+    "color": "#5f8a9a",
+    "legacy": "Peso boliviano（1963–1986）"
+   },
+   {
+    "id": "pb-10",
+    "value": 0.0101,
+    "label": "10",
+    "mat": "纸",
+    "color": "#6a8a4a",
+    "legacy": "Peso boliviano（1963–1986）"
+   },
+   {
+    "id": "pb-20",
+    "value": 0.0102,
+    "label": "20",
+    "mat": "纸",
+    "color": "#9a6a8a",
+    "legacy": "Peso boliviano（1963–1986）"
+   },
+   {
+    "id": "pb-50",
+    "value": 0.0105,
+    "label": "50",
+    "mat": "纸",
+    "color": "#c0705a",
+    "legacy": "Peso boliviano（1963–1986）"
+   },
+   {
+    "id": "pb-100",
+    "value": 0.011,
+    "label": "100",
+    "mat": "纸",
+    "color": "#b05a5a",
+    "legacy": "Peso boliviano（1963–1986）"
+   },
+   {
+    "id": "pb-500",
+    "value": 0.015,
+    "label": "500",
+    "mat": "纸",
+    "color": "#4a6a9a",
+    "legacy": "Peso boliviano（1963–1986）"
+   },
+   {
+    "id": "pb-1000",
+    "value": 0.02,
+    "label": "1000",
+    "mat": "纸",
+    "color": "#8a7a7a",
+    "legacy": "Peso boliviano（1963–1986）"
+   },
+   {
+    "id": "pb-5000",
+    "value": 0.060000000000000005,
+    "label": "5000",
+    "mat": "纸",
+    "color": "#b07a6a",
+    "legacy": "Peso boliviano（1963–1986）"
+   },
+   {
+    "id": "pb-10000",
+    "value": 0.11,
+    "label": "10000",
+    "mat": "纸",
+    "color": "#8a6a9a",
+    "legacy": "Peso boliviano（1963–1986）"
+   },
+   {
+    "id": "pb-50000",
+    "value": 0.51,
+    "label": "50000",
+    "mat": "纸",
+    "color": "#7a9a7a",
+    "legacy": "Peso boliviano（1963–1986）"
+   },
+   {
+    "id": "pb-100000",
+    "value": 1.01,
+    "label": "100000",
+    "mat": "纸",
+    "color": "#a05a5a",
+    "legacy": "Peso boliviano（1963–1986）"
+   }
+  ]
  }
 ]
