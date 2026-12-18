@@ -271,10 +271,11 @@
 
   /* ───────── 卡片插画 / 照片 ───────── */
   function hasPhoto(n, o) {
-    if (!o) return false;
-    if (localPhotos.has(n.key)) return true;
-    if (o.photoUrl) return true;
-    return !!n.img;
+    if (o) {
+      if (localPhotos.has(n.key)) return true;
+      if (o.photoUrl) return true;
+    }
+    return !!n.img; // 内置照片：未收录也显示
   }
   function photoSrc(n, o) {
     if (!o) return "";
@@ -305,14 +306,14 @@
       '<span class="art-val' + (String(n.label).length >= 6 ? " sm" : "") + '">' + esc(n.label) + "</span>";
   }
   function artHtml(c, n, o) {
+    if (o && localPhotos.has(n.key)) {
+      return '<img class="note-photo" data-lpk="' + esc(n.key) + '" alt="' + esc(c.name + " " + n.label) + '">';
+    }
+    if (o && o.photoUrl) return '<img class="note-photo" src="' + esc(o.photoUrl) + '" alt="' + esc(c.name + " " + n.label) + '" loading="lazy">';
+    if (n.img) return '<img class="note-photo" src="' + esc(n.img) + '" alt="' + esc(c.name + " " + n.label) + '" loading="lazy">';
     if (!o) {
       return '<div class="art-ghost"><span class="ghost-q">?</span><span class="ghost-val">' + esc(n.label) + " " + esc(c.symbol || "") + "</span></div>";
     }
-    if (localPhotos.has(n.key)) {
-      return '<img class="note-photo" data-lpk="' + esc(n.key) + '" alt="' + esc(c.name + " " + n.label) + '">';
-    }
-    if (o.photoUrl) return '<img class="note-photo" src="' + esc(o.photoUrl) + '" alt="' + esc(c.name + " " + n.label) + '" loading="lazy">';
-    if (n.img) return '<img class="note-photo" src="' + esc(n.img) + '" alt="' + esc(c.name + " " + n.label) + '" loading="lazy">';
     return illustrationHtml(c, n);
   }
 
@@ -539,8 +540,8 @@
         var lj = lg.total;
         lg.total++;
         if (owned) lg.owned++;
-        if (countryFilter === "missing") return;
         if (countryFilter === "owned" && !owned) return;
+        if (countryFilter === "missing" && owned) return;
         lg.items.push(noteCard(c, n, lj));
         return;
       }
@@ -580,7 +581,7 @@
         (c._spent ? '<span class="cd-spent">花费 ' + money(c._spent) + "</span>" : "") +
       "</div>" +
       (rows.length ? '<div class="notes-grid" id="notesGrid">' + rows.join("") + "</div>"
-        : (legacyShown.length && countryFilter === "owned" ? ""
+        : (legacyShown.length && countryFilter !== "all" ? ""
           : '<div class="empty"><span class="empty-emoji">🗂️</span>' + (countryFilter === "owned" ? "这个地区还没有收录的纸币" : countryFilter === "missing" ? "太棒了，这个地区已经集齐！" : "这个地区还没有面额，点下面添加吧") + "</div>")) +
       (legacyShown.length ? legacyShown.map(function (g) {
           return '<div class="legacy-sec">' +
