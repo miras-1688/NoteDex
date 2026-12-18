@@ -531,16 +531,19 @@
     var total = (c._req != null ? c._req : c.notes.length), o = c._owned || 0;
     var pct = total ? Math.round(o / total * 100) : 0;
     var isDone = total > 0 && o === total;
-    var rows = [], legacyRows = [];
-    var curIdx = 0, legIdx = 0;
+    var rows = [], legacyGroups = [], legacyByLabel = {};
+    var curIdx = 0;
     c.notes.forEach(function (n) {
       var owned = !!state.owned[n.key];
       if (n.legacy) {
-        var lj = legIdx;
-        legIdx++;
+        var lg = legacyByLabel[n.legacy];
+        if (!lg) { lg = legacyByLabel[n.legacy] = { label: n.legacy, items: [], total: 0, owned: 0 }; legacyGroups.push(lg); }
+        var lj = lg.total;
+        lg.total++;
+        if (owned) lg.owned++;
         if (countryFilter === "missing") return;
         if (countryFilter === "owned" && !owned) return;
-        legacyRows.push(noteCard(c, n, lj));
+        lg.items.push(noteCard(c, n, lj));
         return;
       }
       var j = curIdx;
@@ -549,8 +552,7 @@
       if (countryFilter === "missing" && owned) return;
       rows.push(noteCard(c, n, j));
     });
-    var legacyCount = c.notes.filter(function (x) { return x.legacy; }).length;
-    var legacyOwned = c.notes.filter(function (x) { return x.legacy && state.owned[x.key]; }).length;
+    var legacyShown = legacyGroups.filter(function (g) { return g.items.length; });
     var tint = esc(c.tint || "#5ab8ff");
     var html =
       '<div class="page-head">' +
@@ -577,12 +579,15 @@
         (c._spent ? '<span class="cd-spent">花费 ' + money(c._spent) + "</span>" : "") +
       "</div>" +
       (rows.length ? '<div class="notes-grid" id="notesGrid">' + rows.join("") + "</div>"
-        : (legacyRows.length && countryFilter === "owned" ? ""
+        : (legacyShown.length && countryFilter === "owned" ? ""
           : '<div class="empty"><span class="empty-emoji">🗂️</span>' + (countryFilter === "owned" ? "这个地区还没有收录的纸币" : countryFilter === "missing" ? "太棒了，这个地区已经集齐！" : "这个地区还没有面额，点下面添加吧") + "</div>")) +
-      (legacyRows.length ? '<div class="legacy-sec">' +
-          '<div class="legacy-head"><span class="legacy-title">⟲ 上一版 / 往期版别</span><span class="legacy-sub">不计入总张数' + (legacyCount ? " · 已收 " + legacyOwned + "/" + legacyCount : "") + "</span></div>" +
-          '<div class="notes-grid" id="legacyGrid">' + legacyRows.join("") + "</div>" +
-        "</div>" : "") +
+      (legacyShown.length ? legacyShown.map(function (g) {
+          return '<div class="legacy-sec">' +
+            '<div class="legacy-head"><span class="legacy-title">⟲ ' + esc(g.label) + "</span>" +
+            '<span class="legacy-sub">往期版别 · 不计入总张数 · 已收 ' + g.owned + "/" + g.total + "</span></div>" +
+            '<div class="notes-grid">' + g.items.join("") + "</div>" +
+          "</div>";
+        }).join("") : "") +
       '<div class="cd-actions">' +
         '<button class="btn btn-sky" id="batchPhoto">📷 批量加照片</button>' +
         '<button class="btn btn-sun" id="addNote">＋ 添加面额</button>' +
@@ -699,7 +704,7 @@
     if (!n) return;
     var key = n.key;
     var o = state.owned[key];
-    var groupNotes = c.notes.filter(function (x) { return !!x.legacy === !!n.legacy; });
+    var groupNotes = c.notes.filter(function (x) { return !!x.legacy === !!n.legacy && (x.legacy || "") === (n.legacy || ""); });
     var j = groupNotes.indexOf(n);
     var wanted = !!state.want[key] && !o;
     var lenCls = String(n.label).length >= 6 ? " sm" : "";
