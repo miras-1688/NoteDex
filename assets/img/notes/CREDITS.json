@@ -220,15 +220,17 @@
  },
  "TH:20": {
   "img": "assets/img/notes/TH-20.webp",
-  "credit": "泰国 20 纸币正面 · 来源网页 numiscollection.com",
-  "source": "https://www.numiscollection.com/thailand-20-baht-rama-x-polymer-2022-pnew-a36008-en.html",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "泰国 20 纸币正面 · 来源网页 shopofmoney.com",
+  "source": "https://shopofmoney.com/catalog/aziya/tayland/tayland-20-bat-07/",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "拉玛十世系列（2018）"
  },
  "TH:50": {
   "img": "assets/img/notes/TH-50.webp",
-  "credit": "泰国 50 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/tailand-50-bat-b-d-2018-god-thailand-50-bat-nd-2018-year-p-136b-unc",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "泰国 50 纸币正面 · 来源网页 ma-shops.com",
+  "source": "https://www.ma-shops.com/numiscollection/item.php?id=213385&lang=it",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "拉玛十世系列（2018）"
  },
  "TH:100": {
   "img": "assets/img/notes/TH-100.webp",
@@ -244,9 +246,10 @@
  },
  "TH:1000": {
   "img": "assets/img/notes/TH-1000.webp",
-  "credit": "泰国 1,000 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-azii/tailand-1000-bat-b-d-2017-god-thailand-1000-bat-nd-2017-year-p-134-unc",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "泰国 1,000 纸币正面 · 来源网页 ay.by",
+  "source": "https://ay.by/lot/tailand-1000-bat-2018-5038842014.html",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "拉玛十世系列（2018）"
  },
  "MY:1": {
   "img": "assets/img/notes/MY-1.webp",
@@ -1007,9 +1010,10 @@
  },
  "NP:5": {
   "img": "assets/img/notes/NP-5.webp",
-  "credit": "尼泊尔 5 纸币正面 · 来源网页 ebay.com",
-  "source": "https://www.ebay.com/itm/145695514436",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "尼泊尔 5 纸币正面 · 来源网页 bonist-shop.ru",
+  "source": "https://bonist-shop.ru/banknoty-azii/nepal/nepal-5-rupij-2017-god-nepal-5-rupee-2017-year-p-76-unc",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2017 新版"
  },
  "NP:10": {
   "img": "assets/img/notes/NP-10.webp",
@@ -1103,9 +1107,10 @@
  },
  "MV:10": {
   "img": "assets/img/notes/MV-10.webp",
-  "credit": "马尔代夫 10 纸币正面 · 来源网页 numizmat.ru",
-  "source": "https://numizmat.ru/catalog/banknoty-azii/bw_2101_10_rufiy_2018_goda_maldivy/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "马尔代夫 10 纸币正面 · 来源网页 auction.conros.ru",
+  "source": "https://auction.conros.ru/lot/3087575/914/1/",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2015 系列"
  },
  "MV:20": {
   "img": "assets/img/notes/MV-20.webp",
@@ -1667,9 +1672,10 @@
  },
  "AE:10": {
   "img": "assets/img/notes/AE-10.webp",
-  "credit": "阿联酋 10 纸币正面 · 来源网页 leftovercurrency.com",
-  "source": "https://www.leftovercurrency.com/exchange/united-arab-emirates-dirhams/withdrawn-united-arab-emirates-dirham-banknotes/10-dirhams-banknote-uae-currency-board-1973/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "阿联酋 10 纸币正面 · 来源网页 allnumis.com",
+  "source": "https://www.allnumis.com/banknotes-catalog/united-arab-emirates/2013-issue/10-dirhams-2015-ah-1436--9212",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2015 新版（AH 1436）"
  },
  "AE:20": {
   "img": "assets/img/notes/AE-20.webp",
@@ -2045,7 +2051,8 @@
   "img": "assets/img/notes/GI-100.webp",
   "credit": "直布罗陀 100 纸币正面 · 来源网页 numiscollection.com",
   "source": "https://www.numiscollection.com/gibraltar-100-pounds-elizabeth-ii-sir-josua-hassan-2015-2017-polyme-unc-p40-a11229-en.html",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2011 系列"
  },
  "HU:500": {
   "img": "assets/img/notes/HU-500.webp",
@@ -2325,33 +2332,38 @@
  },
  "CH:10": {
   "img": "assets/img/notes/CH-10.webp",
-  "credit": "瑞士 10 纸币正面 · 来源网页 ma-shops.com",
-  "source": "https://www.ma-shops.com/grazi/item.php?id=12558&lang=ru",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "瑞士 10 纸币正面 · 来源网页 wikimedia",
+  "source": "",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "第九版（2017）"
  },
  "CH:20": {
   "img": "assets/img/notes/CH-20.webp",
-  "credit": "瑞士 20 纸币正面 · 来源网页 numiscollection.com",
-  "source": "https://www.numiscollection.com/switzerland-20-francs-arthur-honegger-1995-p68b-a36165-en.html",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "瑞士 20 纸币正面 · 来源网页 wikimedia",
+  "source": "",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "第九版（2016）"
  },
  "CH:50": {
   "img": "assets/img/notes/CH-50.webp",
-  "credit": "瑞士 50 纸币正面 · 来源网页 leftovercurrency.com",
-  "source": "https://www.leftovercurrency.com/exchange/swiss-francs/current-swiss-franc-banknotes/50-swiss-francs-banknote-9th-series/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "瑞士 50 纸币正面 · 来源网页 ma-shops.com",
+  "source": "https://www.ma-shops.com/cdma/item.php?id=230238&lang=ru",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "第九版（2016）"
  },
  "CH:100": {
   "img": "assets/img/notes/CH-100.webp",
-  "credit": "瑞士 100 纸币正面 · 来源网页 leftovercurrency.com",
-  "source": "https://www.leftovercurrency.com/exchange/swiss-francs/current-swiss-franc-banknotes/100-swiss-francs-banknote-9th-series/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "瑞士 100 纸币正面 · 来源网页 adalex.ru",
+  "source": "https://adalex.ru/auction-130/lot-1179",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "第九版（2017）"
  },
  "CH:200": {
   "img": "assets/img/notes/CH-200.webp",
-  "credit": "瑞士 200 纸币正面 · 来源网页 numizm.at",
-  "source": "https://numizm.at/catalog/products/k12_42989_200_frankov_1997_goda_frantsiya/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "瑞士 200 纸币正面 · 来源网页 realbanknotes.com",
+  "source": "https://www.realbanknotes.com/banknote/53644-Switzerland-p78-200-Franken-from-2018",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "第九版（2018）"
  },
  "UA:20": {
   "img": "assets/img/notes/UA-20.webp",
@@ -2756,9 +2768,10 @@
  },
  "CH:1000": {
   "img": "assets/img/notes/CH-1000.webp",
-  "credit": "瑞士 1,000 纸币正面 · 来源网页 realbanknotes.com",
-  "source": "https://www.realbanknotes.com/banknote/54761-Switzerland-p79-1000-Franken-from-2018",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "瑞士 1,000 纸币正面 · 来源网页 obmenvalut.spb.ru",
+  "source": "https://obmenvalut.spb.ru/chf.html",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "第九版（2019）"
  },
  "JP:1000-old": {
   "img": "assets/img/notes/JP-1000-old.webp",
@@ -2850,5 +2863,40 @@
   "source": "https://www.ma-shops.com/abram/item.php?id=5407&lang=en",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "第七版 Brighter Money（2016）"
+ },
+ "CA:5": {
+  "img": "assets/img/notes/CA-5.webp",
+  "credit": "加拿大 5 纸币正面 · 来源网页 wikimedia",
+  "source": "",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "聚合物钞 Frontier 系列（2013）"
+ },
+ "CA:10": {
+  "img": "assets/img/notes/CA-10.webp",
+  "credit": "加拿大 10 纸币正面 · 来源网页 wikimedia",
+  "source": "",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "竖版 10 元（2018）"
+ },
+ "CA:20": {
+  "img": "assets/img/notes/CA-20.webp",
+  "credit": "加拿大 20 纸币正面 · 来源网页 wikimedia",
+  "source": "",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "聚合物钞 Frontier 系列（2012）"
+ },
+ "CA:50": {
+  "img": "assets/img/notes/CA-50.webp",
+  "credit": "加拿大 50 纸币正面 · 来源网页 wikimedia",
+  "source": "",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "聚合物钞 Frontier 系列（2012）"
+ },
+ "CA:100": {
+  "img": "assets/img/notes/CA-100.webp",
+  "credit": "加拿大 100 纸币正面 · 来源网页 wikimedia",
+  "source": "",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "聚合物钞 Frontier 系列（2011）"
  }
 }
