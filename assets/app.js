@@ -241,8 +241,7 @@
       c.notes.forEach(function (n) {
         var ow = state.owned[n.key];
         if (ow) s += num(ow.price);
-        if (n.legacy) return; // 往期版别：不计入总张数与完成度
-        req++;
+        req++; // 往期版别按「特殊面额」计入总张数与完成度
         total++;
         if (ow) { owned++; o++; }
       });
@@ -505,7 +504,7 @@
     }
     var lenCls = String(n.label).length >= 6 ? " sm" : "";
     return '<div class="note-card ' + cls + (photo ? " has-photo" : "") + (n.legacy ? " legacy" : "") + '" role="button" tabindex="0" data-key="' + esc(n.key) + '" data-note="' + esc(n.id) + '" style="--art:' + esc(n.color || "#6f8fa8") + '">' +
-      '<div class="nc-top"><span class="nc-no">No.' + pad2(j + 1) + (n.legacy ? '<em class="nc-era">' + esc(eraText(n)) + "</em>" : "") + "</span><span class=\"nc-tags\">" + tags + "</span></div>" +
+      '<div class="nc-top"><span class="nc-no">No.' + pad2(j + 1) + (n.legacy ? '<em class="nc-era">✦ ' + esc(eraText(n)) + "</em>" : "") + "</span><span class=\"nc-tags\">" + tags + "</span></div>" +
       '<div class="nc-art' + (photo ? " has-photo" : "") + '">' + artHtml(c, n, o) +
         (o ? '<span class="nc-stamp">✓</span>' : (wanted ? '<span class="nc-want">♥</span>' : "")) +
       "</div>" +
@@ -552,6 +551,9 @@
       rows.push(noteCard(c, n, j));
     });
     var legacyShown = legacyGroups.filter(function (g) { return g.items.length; });
+    var curN = c.notes.filter(function (x) { return !x.legacy; }).length;
+    var legN = c.notes.length - curN;
+    var denomTxt = total + " 个面额" + (legN ? "（现行 " + curN + " + 往期 " + legN + "）" : "");
     var tint = esc(c.tint || "#5ab8ff");
     var html =
       '<div class="page-head">' +
@@ -563,7 +565,7 @@
         '<div class="cd-emb">' + flagHtml(c, "cd-flag") + '<span class="cd-sym">' + esc(c.symbol || "¤") + "</span></div>" +
         '<div class="cd-info">' +
           '<div class="cd-name">' + esc(c.name) + "</div>" +
-          '<div class="cd-cur">' + esc(c.cur || "货币") + " · " + esc(c.code || "") + " · " + total + " 个面额</div>" +
+          '<div class="cd-cur">' + esc(c.cur || "货币") + " · " + esc(c.code || "") + " · " + denomTxt + "</div>" +
           (c.note ? '<div class="cd-note">' + esc(c.note) + "</div>" : "") +
           '<div class="cd-prog"><div class="pbar"><i style="width:' + pct + '%"></i></div><span class="cd-prog-txt">' + o + "/" + total + "</span></div>" +
         "</div>" +
@@ -583,7 +585,7 @@
       (legacyShown.length ? legacyShown.map(function (g) {
           return '<div class="legacy-sec">' +
             '<div class="legacy-head"><span class="legacy-title">⟲ ' + esc(g.label) + "</span>" +
-            '<span class="legacy-sub">往期版别 · 不计入总张数 · 已收 ' + g.owned + "/" + g.total + "</span></div>" +
+            '<span class="legacy-sub">特殊面额 · 计入总张数 · 已收 ' + g.owned + "/" + g.total + "</span></div>" +
             '<div class="notes-grid">' + g.items.join("") + "</div>" +
           "</div>";
         }).join("") : "") +
@@ -742,7 +744,7 @@
             (n.mat ? "<i>" + esc(n.mat) + "</i>" : "") +
             (n.issuer ? "<i>" + esc(n.issuer) + "</i>" : "") +
             (n.rare ? '<i class="rare">少见</i>' : "") +
-            (n.legacy ? '<i class="legacy">往期版别 · 不计入总张数</i>' : '<i class="live">现行流通</i>') +
+            (n.legacy ? '<i class="legacy">✦ 往期版别 · 特殊面额 · 计入总张数</i>' : '<i class="live">现行流通</i>') +
           "</div>" +
           '<div class="nd-state' + (o ? "" : " todo") + '" id="ndState">' + (o ? "已收录 · " + esc(o.cond || "UNC") : "尚未收录") + "</div>" +
         "</div>" +

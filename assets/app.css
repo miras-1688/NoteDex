@@ -284,7 +284,9 @@ button.stat:focus-visible { outline: 3px solid var(--sky-d, #4f8fd9); outline-of
 .note-card.locked:hover { box-shadow: 0 8px 0 rgba(43, 45, 91, .22); }
 .nc-top { display: flex; justify-content: space-between; align-items: center; gap: 4px; min-height: 19px; margin-bottom: 4px; }
 .nc-no { font-family: var(--font-num); font-weight: 800; font-size: 10.5px; color: var(--ink-soft); white-space: nowrap; }
-.nc-no em.nc-era { font-style: normal; margin-left: 5px; color: #8d5a3c; font-weight: 800; letter-spacing: .2px; }
+.nc-no em.nc-era { font-style: normal; margin-left: 5px; color: #8a4a1c; font-weight: 800; letter-spacing: .2px; background: linear-gradient(135deg, #ffe9c9 0%, #ffd59e 100%); border: 1.5px solid #d99654; border-radius: 999px; padding: 0 6px; line-height: 1.55; display: inline-block; }
+.note-card.legacy { background-image: linear-gradient(180deg, #fff8ec 0%, #ffffff 60%); }
+.note-card.legacy .nc-art { border-color: #d99654; }
 .nc-tags { display: flex; gap: 3px; overflow: hidden; }
 .nc-tags i { font-style: normal; font-size: 9.5px; font-weight: 800; padding: 0 6px; border-radius: 999px; background: #eef1ff; border: 1.5px solid #c8cef5; color: var(--ink-soft); white-space: nowrap; line-height: 1.55; }
 .nc-tags i.rare { background: #ffe1d6; border-color: #ffb09a; color: #c2472a; }
