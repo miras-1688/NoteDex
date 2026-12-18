@@ -1,140 +1,142 @@
+<div align="center">
+
+<img src="assets/icon-192.png" width="92" alt="NoteDex 图标：一张像素风味金框纸币">
+
 # NoteDex · 世界纸币图鉴
 
-> 动漫卡册风的世界纸币收藏图鉴：按大洲分类，像宝可梦图鉴和《潜水员戴夫》的 Marinca 卡册一样，把全世界 150+ 国家和地区的现行流通纸币一张一张点亮、拍进卡册。
+### 把全世界的流通纸币，一张一张收进卡册。
 
-纯静态网页（PWA），手机／平板优先；本地优先，不需要账号；想要多设备同步可以接一个 Cloudflare Worker。
+**152 个国家和地区 · 936 个现行流通面额 · 450 张统一规格真钞照片**
 
-**在线体验**：<https://miras-1688.github.io/NoteDex/>（地址大小写敏感）
+[💴 **立即打开在线图鉴**](https://miras-1688.github.io/NoteDex/)　·　[🖥️ 桌面启动器](#windows-桌面启动器)　·　[🖼️ 照片规范](#照片规范)
+
+[![Regions](https://img.shields.io/badge/regions-152-ff7a6b?style=for-the-badge)](#)
+[![Denominations](https://img.shields.io/badge/denominations-936-ffb03b?style=for-the-badge)](#)
+[![Photos](https://img.shields.io/badge/real_photos-450-3ddc97?style=for-the-badge)](#)
+[![PWA](https://img.shields.io/badge/PWA-offline_ready-5ab8ff?style=for-the-badge)](#)
+[![License](https://img.shields.io/badge/license-MIT-9b7bff?style=for-the-badge)](LICENSE)
+
+<sub>纯静态 HTML / CSS / JavaScript · 零依赖 · 不用注册 · 本地优先 · 可选云同步 · MIT</sub>
+
+<a href="https://miras-1688.github.io/NoteDex/">
+  <img src="docs/hero.png" width="920" alt="NoteDex 首页：我的纸币图鉴，大洲分类、国旗卡片与进度条">
+</a>
+
+<sub>打开网页就能用；手机 / 平板浏览器里「添加到主屏幕」，离线也能翻卡册。</sub>
+
+简体中文 · [English](#english)
+
+</div>
+
+| 🌍 按大洲逛全世界 | 🗂️ 收进图鉴 | 📸 拍下你自己的钞 |
+|---|---|---|
+| 152 个国家和地区按六大洲分组，带国旗、地区编号和进度条；可按洲筛选、按状态筛选、搜索国家或货币代码 | 点开一张卡：勾选已有，记录品相（默认 UNC）、到手价、到手日期、入手渠道、备注；没收录的可以先加心愿单 | 点「收进图鉴」后卡片显示真钞照片——纯白底、摆正平视、统一 640×320，外圈是取纸币自身主色的卡框，和照片之间留一圈白边 |
+
+## 卡面展示｜真钞照片
+
+<table>
+  <tr>
+    <td align="center"><strong>美国 · 100 美元</strong><br><img src="assets/img/notes/US-100.webp" width="210" alt="美国 100 美元纸币正面"></td>
+    <td align="center"><strong>越南 · 500,000 盾</strong><br><img src="assets/img/notes/VN-500000.webp" width="210" alt="越南 500,000 盾聚合物钞"></td>
+    <td align="center"><strong>老挝 · 100,000 基普</strong><br><img src="assets/img/notes/LA-100000.webp" width="210" alt="老挝 100,000 基普纸币正面"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>欧元区 · 100 欧元</strong><br><img src="assets/img/notes/EU-100.webp" width="210" alt="欧元区 100 欧元纸币正面"></td>
+    <td align="center"><strong>日本 · 1,000 日元</strong><br><img src="assets/img/notes/JP-1000.webp" width="210" alt="日本 1,000 日元纸币正面"></td>
+    <td align="center"><strong>中国 · 100 元</strong><br><img src="assets/img/notes/CN-100.webp" width="210" alt="中国 100 元人民币纸币正面"></td>
+  </tr>
+</table>
+
+> 内置 **450 张**正面实拍照片，覆盖 **69 个国家 / 地区**；全部走同一套处理管线（见[照片规范](#照片规范)），所以每一张都是白底、摆正、大小一致。
+
+## 页面一览
+
+| 越南：12 个现行面额 + 上一版单独一栏 | 欧元区：每个地区按主色套卡框 |
+|---|---|
+| ![越南页预览：100–500,000 盾卡片网格，下方「⟲ 上一版 / 往期版别」单独一行](docs/m-vn.png) | ![欧元区页面预览：5–200 欧元卡片，每张卡框按纸币主色](docs/m-eu.png) |
+| **面额详情：换照片 / 图片链接 / 批量加照片** | **统计：完成度、大洲进度、最近入手、心愿单** |
+| ![面额详情弹层预览：纸币照片、品相、到手价、到手日期、入手渠道、备注](docs/m-note.png) | ![统计页预览：完成度进度条、累计花费、大洲进度与最近入手](docs/m-stats.png) |
 
 <p align="center">
-  <img src="docs/home.png" width="260" alt="图鉴首页：大洲分类">
-  <img src="docs/country.png" width="260" alt="地区详情">
-  <img src="docs/photos.png" width="260" alt="收录后显示照片">
+  <img src="docs/grid.png" width="920" alt="桌面端图鉴列表：大洲分组、国旗和收藏进度卡片">
 </p>
 
-<p align="center">
-  <img src="docs/note-sheet.png" width="260" alt="面额详情与照片">
-  <img src="docs/stats.png" width="260" alt="统计">
-</p>
+## 核心体验
 
-## 特性
+- **全世界 152 个国家和地区、936 个现行流通面额**，按亚洲 / 欧洲 / 非洲 / 北美洲 / 南美洲 / 大洋洲六大洲分组；共用货币（欧元区、西非法郎区等）合并为一张地区卡
+- **内置 450 张真实纸币照片**（正面），每张自动识别四角 → 透视矫正摆正 → 去掉原背景只留纯白底 → 等比放进 640×320 统一内容框；卡框颜色取这张钞自己的主色，框与照片之间留白边
+- **只按面额算**：不区分年份、签名、发行版别；纪念钞、已非现行流通的旧版、硬币与辅币不计
+- **往期版别**：像越南上一版 10,000 盾纸钞这样标 `legacy` 的卡，会单独一行显示在「⟲ 上一版 / 往期版别」，**不计入总张数、完成度和「还缺」**
+- **记录每张钞**：品相（默认 UNC，可选 AUNC / XF / VF / F）、到手价（¥）、到手日期、入手渠道、备注、心愿单 ♡
+- **自由增删改**：任意地区「＋ 添加面额」、新建自定义地区、移除不想要的面额（首页 / 设置可一键恢复被隐藏的预设面额）
+- **照片三件套**：面额详情里 **📷 换照片**（调用相机/相册，自动统一成 2:1 640×320）、**🔗 图片链接**（随状态云同步）、地区页 **📷 批量加照片**（一次多选，按文件名里的面额数字自动匹配）；本机上传的照片只存在设备 IndexedDB 里
+- **统计**：总完成度、累计花费、平均每张、分大洲进度、最近入手、心愿单
+- **PWA**：可安装到主屏、离线缓存（Service Worker 网络优先，更新即时生效）
+- **本地优先 + 可选云同步**：数据存在浏览器 `localStorage`；输入一个空间密码即可通过 Cloudflare Worker 多设备同步；支持导出 / 导入 JSON 备份
 
-- **全世界 152 个国家和地区、937 个现行流通面额**，按 **亚洲 / 欧洲 / 非洲 / 北美洲 / 南美洲 / 大洋洲** 六大洲分组；共用货币（欧元区、西非/中非法郎区、东加勒比元区、太平洋法郎区、加勒比盾区）合并为一张地区卡。
-- **图鉴式收藏**：每个地区是一张带国旗的卡片，每个面额是一张卡。未收录是虚线空槽，收录后点亮，盖上 ✓ 章，集齐后盖上「⭐ 集齐」章。每个国家还有国旗 SVG（[lipis/flag-icons](https://github.com/lipis/flag-icons)，MIT），离线可用。
-- **收录后显示统一照片**：点「收进图鉴」后，卡片会显示这张钞的真实照片——**纯白底、摆正平直（和扫描件同一个角度）**，外面套 **按这张钞主色（纸币色块色）配色的动漫卡框**（色块描边 + 墨线内框 + 小星星 + 一道反光），照片与卡框之间留一圈白边区分；统一为 **2:1 横版（640×320）**，纸币大小比例一致。
-  - 内置真实照片（共 **196 张、27 个国家/地区**，均为正面；**统一规格**：OpenCV 自动找出纸币四角 → 透视矫正摆正 → 去掉原照片里的一切背景 → 纯白底 → 纸币等比放进统一的 640×320 内容框，四周留一圈白边与卡框区分；出处见 [assets/img/notes/CREDITS.json](assets/img/notes/CREDITS.json)）：
-    - **美国 7 张**：美元 1/2/5/10/20/50/100，美国印钞局作品，公共领域（Wikimedia Commons）；
-    - **老挝 8 张**：500–100,000 基普，CC BY-SA 4.0（Wikimedia Commons）；
-    - **越南 12 + 1 张**：100–500,000 盾 12 个现行面额，外加一张「⟲ 上一版」旧版 10,000 盾纸钞（单独一栏展示、不计入总张数），均为作者自拍实拍（白底摆正处理）；
-    - **东南亚 55 张**：柬埔寨 11、缅甸 8、泰国 5、马来西亚 6、印度尼西亚 7、菲律宾 5、新加坡 6、文莱 7；
-    - **东亚 60 张**：中国 6、香港 15（中银 100 元暂缺）、澳门 12、台湾 5、日本 3、韩国 4、朝鲜 6、蒙古 9；
-    - **南亚 57 张**：印度 6、巴基斯坦 7、孟加拉国 9、斯里兰卡 7、尼泊尔 7、不丹 8、马尔代夫 7、阿富汗 6。
-    - **中东 / 中亚 / 高加索 / 欧洲 250 张（42 个地区）**：巴林、亚美尼亚、阿塞拜疆、格鲁吉亚、伊朗、伊拉克、以色列、约旦、科威特、黎巴嫩、阿曼、卡塔尔、沙特、叙利亚、土耳其、阿联酋、也门、哈萨克斯坦、吉尔吉斯斯坦、塔吉克斯坦、土库曼斯坦、乌兹别克斯坦、阿尔巴尼亚、白俄罗斯、波黑、捷克、丹麦、欧元区、直布罗陀、匈牙利、冰岛、摩尔多瓦、北马其顿、挪威、波兰、罗马尼亚、俄罗斯、塞尔维亚、瑞典、瑞士、乌克兰、英国（暂缺 10 个面额：BH 10、IR 5,000,000、UZ 2,000、BA 200、CZ 200 / 5,000、IS 10,000、MK 50、RO 50、RS 5,000，先显示卡通插画）；
-    - 以上除美/老挝外均取自公开网页上的清晰正面图（来源站点与原始链接记录在 CREDITS.json）；部分小国用的是较早仍在流通的版别，如发现不对可在面额详情里换图。
-  - 其他币种：可在面额详情页里点 **📷 加照片**（调用手机相机／相册，自动裁进统一 2:1 画框并居中留暖白边）或 **🔗 图片链接**（贴一个图片地址）；地区页还有 **📷 批量加照片**（一次多选，文件名带面额数字会自动匹配，可手动改）；点照片可放大看大图。
-- **记录每张钞**：品相（默认 UNC，可选 AUNC / XF / VF / F）、到手价（¥）、到手日期、入手渠道、备注。
-- **心愿单**：没收录的钞可以先点 ♡ 加入心愿单，统计页会单独列出。
-- **好用的筛选**：首页按大洲分类 + 状态筛选（全部 / 收集中 / 已集齐 / 未开始）+ 搜索（国家、地区、货币代码，如「日本」「JP」「EUR」）；地区页内可筛选 全部 / 已有 / 还缺；卡片右下角的绿色 ＋ 可以一键快速收录。
-- **统计**：总完成度、累计花费、平均每张、六大洲进度（点击跳回该洲）、最近入手、心愿单。
-- **可自由增删改**：任何地区都能「添加面额」，也能新建自定义地区；预设面额可以隐藏，设置页可一键恢复。
-- **本地优先 + 可选云同步**：数据存在浏览器 `localStorage`（照片存在 IndexedDB）；输入一个空间密码即可通过 Cloudflare Worker 在手机／平板／电脑之间同步；支持导出／导入 JSON 备份。
-- **可安装到主屏**：带 `manifest` 与 Service Worker，离线也能打开。
+## 怎么用
+
+打开 [在线版](https://miras-1688.github.io/NoteDex/)，无需注册或安装。
+
+1. 首页按大洲浏览，或用搜索（国家名 / 英文名 / 货币代码，如 `日本`、`JP`、`EUR`）和「收集中 / 已集齐 / 未开始」筛选
+2. 点进一个地区，点任意面额卡：**收进图鉴**，填品相、到手价、日期、渠道
+3. 卡片右下角绿色 **＋** 可一键快速收录；没收录的先加 ♡ 心愿单
+4. 统计页看完成度、花费与大洲进度
+5. 手机 / 平板浏览器菜单里「添加到主屏幕」，像 App 一样离线使用
 
 ## 内置地区分布
 
-| 大洲 | 地区数 | 面额数 |
-| --- | --- | --- |
-| 亚洲 | 49 | 333 |
-| 欧洲 | 20 | 123 |
-| 非洲 | 42 | 231 |
-| 北美洲 | 20 | 130 |
-| 南美洲 | 12 | 72 |
-| 大洋洲 | 9 | 47 |
-| **合计** | **152** | **936** |
+| 大洲 | 地区数 | 现行面额数 | 已内置真实照片 |
+| --- | --- | --- | --- |
+| 亚洲 | 49 | 333 | 越南 12+1、老挝 8、柬埔寨 11、缅甸 8、泰国 5、马来西亚 6、印尼 7、菲律宾 5、新加坡 6、文莱 7、中国 6、香港 15/16、澳门 12、台湾 5、日本 3、韩国 4、朝鲜 6、蒙古 9、巴林 4/5、亚美尼亚 8、阿塞拜疆 7、格鲁吉亚 6、伊朗 5/6、伊拉克 6/7、以色列 4、约旦 5、科威特 6、黎巴嫩 5、阿曼 7、卡塔尔 7、沙特 5、叙利亚 6、土耳其 6、阿联酋 8、也门 6、哈萨克斯坦 7/8、吉尔吉斯斯坦 8、塔吉克斯坦 6、土库曼斯坦 7、乌兹别克斯坦 7/8 |
+| 欧洲 | 20 | 123 | 欧元区 6、英国 5、瑞士 6、瑞典 6、挪威 5、丹麦 4、波兰 6、捷克 4/6、匈牙利 7、罗马尼亚 7/8、塞尔维亚 8/9、阿尔巴尼亚 7、波黑 4/5、白俄罗斯 6/7、摩尔多瓦 6、北马其顿 5/7、冰岛 4/5、直布罗陀 5、俄罗斯 9、乌克兰 7 |
+| 非洲 | 42 | 231 | — |
+| 北美洲 | 20 | 130 | 美国 7 |
+| 南美洲 | 12 | 72 | — |
+| 大洋洲 | 9 | 47 | — |
+| **合计** | **152** | **936** | **450 张 / 69 个地区** |
 
-收录规则：
-- 只按面额算（不区分年份、签名、发行版别）；纪念钞、已停止流通旧版、硬币与辅币不计。
-- 「少见」面额（如老挝 500 基普、美国 2 美元、台湾 200 / 2,000 元、200 欧元、5000 捷克克朗等）仍计入全套，只是卡片上标 `少见`。
-- 面额表整理自开源数据并人工校对 15 个常见地区；仅供参考，以发行机构公布为准，发现出入可在应用内自行增删改。
+> 暂缺 10 个面额（先显示卡通插画）：巴林 10、伊朗 5,000,000、乌兹别克斯坦 2,000、波黑 200、捷克 200 / 5,000、冰岛 10,000、北马其顿 50、罗马尼亚 50、塞尔维亚 5,000；尼泊尔、叙利亚、黎巴嫩等少数用的是仍在流通的较早版别。非洲、美洲（除美国）、大洋洲的照片待补，可以在对应地区页用「批量加照片」自己补。
 
-### 数据来源
+## 照片规范
 
-- 国家/地区、中文名、大洲、货币符号：[mledoze/countries](https://github.com/mledoze/countries)（ODbL）
-- 各货币现行面额：[iso4217-currencies-data](https://www.npmjs.com/package/iso4217-currencies-data)（ODbL，整理自维基百科货币信息框）
-- 国旗：[lipis/flag-icons](https://github.com/lipis/flag-icons)（MIT）
-- 内置真实照片：USD 公共领域 / LAK CC BY-SA 4.0（Wikimedia Commons）；VND、KHR、MMK、THB、MYR、IDR、PHP、SGD、BND 为公开网页参考图 —— 均见 `assets/img/notes/CREDITS.json`
-- 重新生成面额表：`python tools/build_world.py`（缓存下载到 `tools/.cache/`，手工校对项在 `tools/curated.json`）
+每张内置照片都由 `tools/fetch_photos.py` 的 `normalize()` 统一处理：
 
-## 关于纸币照片
+1. OpenCV 找纸币四角（背景色差 → 最大轮廓 → 四点近似；找不到时退回高饱和 / 暗部前景 + 最小外接矩形，适配活页册实拍）
+2. 透视矫正，把纸币拉平摆正，镜头角度统一为扫描件一样的平视
+3. 去掉照片里的桌面、纸页、背景，只留**纯白底**
+4. 纸币等比放进 640×320 画布的 596×276 内容框，四周留 **22px 白边** 与卡框区分
+5. 前端按每张钞的主色生成动漫风卡框（色块渐变描边 + 墨线内框 + 小星星 + 反光）
 
-现行流通纸币的图案在绝大多数国家和地区受发行机构版权保护；可自由使用的公开图源（Wikimedia Commons 的公共领域 / CC 文件）只覆盖少数币种。因此本项目的做法是：
-
-1. 内置能够合法打包的真实照片，统一处理成 640×320 WebP，卡片上套动漫镭射卡框显示：
-   - **美元 7 张**：美国印钞局作品，公共领域；
-   - **老挝 8 张**：Wikimedia Commons 用户 Panxang rachavong 3000 及老挝央行（100,000 基普 2020 版）上传，**CC BY-SA 4.0**，署名与原始链接见 [assets/img/notes/CREDITS.json](assets/img/notes/CREDITS.json)，归一化后的图片同样按 CC BY-SA 4.0 提供。
-   - **越南 9 张 + 东南亚 55 张**：Wikimedia Commons 上没有这些国家现行钞票的可自由使用图片，它们取自公开网页（钱币商店、电商、eBay 等）上的清晰正面图，逐张人工核对（面额、现行版别、正面无遮挡、避开评级壳 / SPECIMEN / 背面 / 水印图）；**图片版权归原站点与各国发行方**，在本项目里仅作收藏识别参考，如果你要商用或介意版权，可以在面额详情里用 **📷 换照片 / 🗑 删照片** 逐张替换，或直接替换 `assets/img/notes/<国家>-*.webp`。
-   - **其他 100 多个国家/地区**：同样可以用面额详情页的 **📷 加照片 / 🔗 图片链接**，或地区页的 **📷 批量加照片**（一次多选，文件名里写 500000.jpg 之类会自动匹配面额，对不上可以下拉手动选），统一裁成 2:1 并显示同样的卡框；照片只存本机，不进仓库。想内置照片的话，把来源登记到 [tools/photo_sources.json](tools/photo_sources.json)（支持 Wikimedia 文件名或直链 URL + 可选 crop 裁切框），再运行 `python tools/fetch_photos.py` + `python tools/build_world.py` 即可（`normalize()` 会自动裁出纸币本体并放进统一内容框）。
-2. 每个面额收录后都可以 **自己拍照 / 选图 / 贴图片链接**，应用自动把任意图片统一成相同的 2:1 比例和尺寸；
-   - 本机上传的照片存在浏览器 IndexedDB 里，不上传服务器、不随 JSON 备份导出；
-   - 图片链接会随收藏记录一起云同步。
-3. 没有照片时显示卡通纸币插画（程序绘制的示意图，不是真实纸币图案）。
-
-如果你想给内置照片补充某个币种，把 Wikimedia Commons 上公共领域 / CC 授权的文件登记到 [tools/photo_sources.json](tools/photo_sources.json)，再运行 `python tools/fetch_photos.py` 即可。
-
-## 快速开始
-
-不需要构建工具，纯静态文件。
-
-```bash
-# 方式一：直接双击 index.html
-# 方式二：起一个本地静态服务器（推荐，云同步与 Service Worker 需要 http/https）
-python -m http.server 8899
-# 打开 http://127.0.0.1:8899/
-```
-
-部署到 GitHub Pages：把仓库推到 GitHub → Settings → Pages → Source 选 `main` 分支根目录即可。
-**注意**：Pages 地址大小写敏感，请按仓库实际命名访问。
+**图片来源与版权**（详见 [CREDITS.json](assets/img/notes/CREDITS.json)）：
+- 美国 7 张：美国印钞局作品，公共领域（Wikimedia Commons）
+- 老挝 8 张：Wikimedia Commons，CC BY-SA 4.0（署名：Panxang rachavong 3000 / 老挝央行）
+- 越南 13 张：作者自摄（含上一版 10,000 盾）
+- 其余：公开网页上的清晰正面参考图 / 商品图，版权归原站点与发行方，仅作收藏识别参考；如需商用或介意版权，可在面额详情里「换照片」或直接替换 `assets/img/notes/<地区>-<面额>.webp`
 
 ## 云同步（可选）
 
-不接也能离线用。想多设备同步同一份收藏，部署自带的 Cloudflare Worker：
+不接也能离线用。本仓库前端已指向作者部署的 Worker（`https://notedex-api.saobi203086.workers.dev`）；自建：
 
 ```bash
 cd worker
 cp wrangler.toml.example wrangler.toml
-
-# 1. 创建 KV 命名空间，把返回的 id 填进 wrangler.toml
-npx wrangler kv namespace create NOTES
-
-# 2. 部署
+npx wrangler kv namespace create NOTES   # 把返回的 id 填进 wrangler.toml
 npx wrangler deploy
 ```
 
-本仓库 `assets/app.js` 里已填好作者部署的 Worker 地址（`https://notedex-api.saobi203086.workers.dev`，可直接使用）；自己部署时，把新地址填到 `assets/app.js` 顶部的：
+再把地址填到 `assets/app.js` 顶部的 `SYNC_API`。使用：设置页 → 云同步 → 输入至少 4 位的空间密码 → 连接云端。
 
-```js
-var SYNC_API = "https://notedex-api.xxx.workers.dev";
-```
+- 密码只在本机用于 `SHA-256("notedex|" + 密码)` 派生空间 ID（`X-User`），不上传；**忘了找不回**
+- 整份状态「最后修改者胜出」，单人自用足够；本机上传的照片不同步，图片链接随状态同步
 
-使用方式：设置页 → 云同步 → 输入一个至少 4 位的空间密码 → 连接云端。
-换设备时输入**同一个密码**即可恢复同一份收藏。
+## Windows 桌面启动器
 
-- 密码只在本机通过 `SHA-256("notedex|" + 密码)` 派生成空间 ID（`X-User`），密码本身不上传；**忘了找不回**。
-- 同步策略是整份状态「最后修改者胜出」，适合单人自用。
-- 本机上传的照片不同步；图片链接随收藏同步。
-- 可选的 `SHARED_KEY` 机密与 `X-Key` 请求头用于保护接口，普通自用不需要。
+仓库里带了 [`desktop/`](desktop/)：双击 `launcher.vbs`（或桌面上的 **NoteDex** 快捷方式），会以 Edge / Chrome 的**应用窗口模式**打开 NoteDex——没有地址栏和标签页，像独立桌面 App，可固定到任务栏；和浏览器共享收藏数据与云同步状态。
 
-## 数据与备份
-
-- 本机数据存在 `localStorage` 的 `notedex-state-v1`；设置了云同步时空间 ID 存在 `notedex-sync-v1`；本机照片存在 IndexedDB `notedex-photos`。
-- 设置页可导出 `notedex-backup-YYYY-MM-DD.json`，换设备／清缓存前记得备份（照片不含在 JSON 里）。
-- 状态结构（`v: 1`）：
-  - `owned`：`"地区ID:面额ID": { date, price, cond, source, memo, photoUrl? }`
-  - `want`：`"地区ID:面额ID": true`（心愿单）
-  - `hidden`：被移除的预设面额 key 列表
-  - `extraNotes`：`地区ID: [自定义面额]`
-  - `extraCountries`：`[自定义地区]`
-  - `updatedAt`：最后修改时间戳（用于同步比较新旧）
+- 图标：`desktop/NoteDex.ico`（由 `assets/icon-512.png` 生成）
+- 手动创建快捷方式：右键 `launcher.vbs` → 发送到 → 桌面快捷方式，再把图标换成 `NoteDex.ico`
+- 改打开地址：编辑 `launcher.vbs` 里的 `url`
 
 ## 目录结构
 
@@ -142,45 +144,40 @@ var SYNC_API = "https://notedex-api.xxx.workers.dev";
 NoteDex/
 ├── index.html              入口
 ├── manifest.webmanifest    PWA 清单
-├── sw.js                   离线缓存
+├── sw.js                   离线缓存（网络优先 + 更新自动刷新）
 ├── assets/
-│   ├── app.css             动漫卡册风样式
-│   ├── app.js              全部交互逻辑（零依赖）
-│   ├── data.js             内置地区与面额数据（生成文件）
-│   ├── flags/              国旗 SVG（147 个）
-│   ├── img/notes/          内置真实照片（640×320 WebP）+ CREDITS.json
-│   └── icon-*.png / app.ico
+│   ├── app.css / app.js    动漫卡册风样式与全部交互（零依赖）
+│   ├── data.js             152 地区 / 936 现行面额（生成文件）
+│   ├── flags/              147 面国旗 SVG（lipis/flag-icons, MIT）
+│   └── img/notes/          450 张 640×320 WebP + CREDITS.json
+├── desktop/                Windows 桌面启动器 + 图标
 ├── worker/                 云同步 Worker（Cloudflare KV）
 ├── tools/
 │   ├── build_world.py      生成 assets/data.js
-│   ├── curated.json        人工校对的地区与面额
-│   ├── fetch_flags.py      下载国旗 SVG
-│   ├── fetch_photos.py     下载并归一化内置照片
-│   ├── photo_sources.json  内置照片来源登记
+│   ├── curated.json        人工校对的 15 个地区（含往期版别）
+│   ├── fetch_photos.py     照片下载 + 摆正/白底/统一尺寸管线
+│   ├── photo_sources.json  全部照片来源登记
+│   ├── fetch_flags.py      国旗 SVG 下载
 │   ├── make_icons.py       生成应用图标
-│   ├── smoke.mjs           冒烟测试（CDP 驱动 headless Edge）
-│   └── shot.mjs            截图脚本
-└── docs/                   预览截图
+│   └── smoke.mjs / shot.mjs  冒烟测试与截图（CDP 驱动 headless Edge）
+└── docs/                   README 截图
 ```
-
-## 设计参考与路线
-
-- **视觉**：动漫／卡通卡册风——明亮天空渐变底、云朵和星星点缀、粗描边圆角贴纸卡、厚底阴影按钮、国旗色块；圆润中文字体（站酷快乐体）+ 数字（Baloo 2）。收集感参考宝可梦集换式卡牌图鉴与《潜水员戴夫》Marinca 卡册（未收录＝虚线空槽，收录＝点亮 + 印章）。
-- **下一步可以做的**（慢慢优化）：
-  - 参考网易 BUFF 库存的深色物品格视图：按到手价 / 日期排序、价格统计与「成本 vs 参考价」；
-  - 批量拍照录入（一次拍多张，自动匹配面额）；
-  - 内置更多币种的合法授权照片；
-  - 「套装完成度」成就徽章、生成图鉴分享长图；
-  - 英文界面。
 
 ## 开发说明
 
-- 运行 `tools/smoke.mjs`、`tools/shot.mjs` 需要先启动 headless Edge（`--remote-debugging-port=9223 --headless=new`）并本地起 `8899` 端口的静态服务。
-- 修改 `assets/data.js`、`assets/app.js`、`assets/app.css` 后，记得同步更新 `sw.js` 里的 `CACHE_NAME` 版本号与 `index.html` 里的 `?v=` 参数，让已安装的 PWA 拿到新资源。
+- 数据：`python tools/build_world.py`（依赖 `tools/.cache/` 缓存的 mledoze/countries 与 iso4217-currencies-data）
+- 照片：`python tools/fetch_photos.py [--force]`（需 `pip install pillow numpy opencv-python-headless`），再跑 `build_world.py` 合并
+- 改了 `assets/*` 或 `data.js` 后，同步更新 `sw.js` 的 `CACHE_NAME` 与 `index.html` 的 `?v=`
+- `tools/smoke.mjs`：37 项交互测试（CDP 驱动 headless Edge，需本地 `python -m http.server 8899`）
 
-## License
+## 数据来源 & License
 
+- 国家/地区、中文名、大洲、货币符号：[mledoze/countries](https://github.com/mledoze/countries)（ODbL）
+- 现行面额表：[iso4217-currencies-data](https://www.npmjs.com/package/iso4217-currencies-data)（ODbL）
+- 国旗：[lipis/flag-icons](https://github.com/lipis/flag-icons)（MIT）
 - 代码与文档：[MIT](LICENSE)
-- 国旗 SVG：[lipis/flag-icons](https://github.com/lipis/flag-icons)（MIT）
-- 内置照片：美元 7 张为公共领域；老挝 8 张为 CC BY-SA 4.0（署名见 [CREDITS.json](assets/img/notes/CREDITS.json)），相应处理后的图片同样按 CC BY-SA 4.0 提供；其余 184 张（东南亚、东亚、南亚等）；越南 13 张为作者自摄取自公开网页（版权归原站点与发行方，仅作收藏图鉴参考；如需再分发请自行替换）
-- 面额数据：mledoze/countries 与 iso4217-currencies-data（ODbL）
+- 内置照片：美元 7 张公共领域；老挝 8 张 CC BY-SA 4.0（处理后图片同许可）；越南 13 张作者自摄；其余来自公开网页参考图（版权归原站点与发行方，仅作收藏图鉴参考，如需再分发请自行替换）
+
+## English
+
+**NoteDex** is an anime card-binder style world banknote collection dex (PWA, pure static, zero dependencies). It covers **152 countries/regions and 936 currently circulating denominations** grouped by six continents, with **450 real banknote photos** processed to a uniform spec (OpenCV corner detection → perspective rectified → background removed to pure white → fitted into 640×320), coloured card frames derived from each note's own colour, quality/price/date/source/memo tracking, wishlist, previous-edition ("legacy") notes kept in a separate non-counted row, custom notes/regions, batch photo import, JSON backup, optional Cloudflare Worker cloud sync, and a Windows desktop launcher (`desktop/`). Photos mostly come from public web pages for reference only; USD photos are public domain and LAK photos are CC BY-SA 4.0 (see `CREDITS.json`). Code is MIT licensed.

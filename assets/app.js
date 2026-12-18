@@ -437,7 +437,7 @@
     var q = homeQuery.trim().toLowerCase();
     var list = st.cat.filter(function (c) {
       if (homeCont !== "all" && c.continent !== homeCont) return false;
-      var o = c._owned || 0, t = c.notes.length;
+      var o = c._owned || 0, t = (c._req != null ? c._req : c.notes.length);
       if (homeStatus === "done" && !(t > 0 && o === t)) return false;
       if (homeStatus === "doing" && !(o > 0 && o < t)) return false;
       if (homeStatus === "todo" && o !== 0) return false;
@@ -462,7 +462,7 @@
     }
     el.innerHTML = groups.map(function (g) {
       var gt = 0, go = 0;
-      g.items.forEach(function (c) { gt += c.notes.length; go += c._owned || 0; });
+      g.items.forEach(function (c) { gt += (c._req != null ? c._req : c.notes.length); go += c._owned || 0; });
       return '<section class="cont-sec">' +
         '<div class="cont-head"><span class="cont-emoji">' + (CONT_EMOJI[g.ct.id] || "🌐") + "</span><h2>" + esc(g.ct.name) + "</h2>" +
         '<span class="cont-meta">' + g.items.length + " 个地区 · 已收 " + go + "/" + gt + " 张</span></div>" +
