@@ -6,13 +6,13 @@
 
 ### 把全世界的流通纸币，一张一张收进卡册。
 
-**152 个国家和地区 · 936 个现行流通面额 · 450 张统一规格真钞照片**
+**152 个国家和地区 · 937 个现行流通面额 · 455 张统一规格真钞照片**
 
 [💴 **立即打开在线图鉴**](https://miras-1688.github.io/NoteDex/)　·　[🖥️ 桌面启动器](#windows-桌面启动器)　·　[🖼️ 照片规范](#照片规范)
 
 [![Regions](https://img.shields.io/badge/regions-152-ff7a6b?style=for-the-badge)](#)
-[![Denominations](https://img.shields.io/badge/denominations-936-ffb03b?style=for-the-badge)](#)
-[![Photos](https://img.shields.io/badge/real_photos-450-3ddc97?style=for-the-badge)](#)
+[![Denominations](https://img.shields.io/badge/denominations-937-ffb03b?style=for-the-badge)](#)
+[![Photos](https://img.shields.io/badge/real_photos-455-3ddc97?style=for-the-badge)](#)
 [![PWA](https://img.shields.io/badge/PWA-offline_ready-5ab8ff?style=for-the-badge)](#)
 [![License](https://img.shields.io/badge/license-MIT-9b7bff?style=for-the-badge)](LICENSE)
 
@@ -47,7 +47,7 @@
   </tr>
 </table>
 
-> 内置 **450 张**正面实拍照片，覆盖 **69 个国家 / 地区**；全部走同一套处理管线（见[照片规范](#照片规范)），所以每一张都是白底、摆正、大小一致。
+> 内置 **455 张**正面实拍照片，覆盖 **69 个国家 / 地区**；全部走同一套处理管线（见[照片规范](#照片规范)），所以每一张都是白底、摆正、大小一致。
 
 ## 页面一览
 
@@ -63,8 +63,8 @@
 
 ## 核心体验
 
-- **全世界 152 个国家和地区、936 个现行流通面额**，按亚洲 / 欧洲 / 非洲 / 北美洲 / 南美洲 / 大洋洲六大洲分组；共用货币（欧元区、西非法郎区等）合并为一张地区卡
-- **内置 450 张真实纸币照片**（正面），每张自动识别四角 → 透视矫正摆正 → 去掉原背景只留纯白底 → 等比放进 640×320 统一内容框；卡框颜色取这张钞自己的主色，框与照片之间留白边
+- **全世界 152 个国家和地区、937 个现行流通面额**，按亚洲 / 欧洲 / 非洲 / 北美洲 / 南美洲 / 大洋洲六大洲分组；共用货币（欧元区、西非法郎区等）合并为一张地区卡
+- **内置 455 张真实纸币照片**（正面），每张自动识别四角 → 透视矫正摆正 → 去掉原背景只留纯白底 → 等比放进 640×320 统一内容框；卡框颜色取这张钞自己的主色，框与照片之间留白边
 - **只按面额算**：不区分年份、签名、发行版别；纪念钞、已非现行流通的旧版、硬币与辅币不计
 - **往期版别**：像越南上一版 10,000 盾纸钞这样标 `legacy` 的卡，会单独一行显示在「⟲ 上一版 / 往期版别」，**不计入总张数、完成度和「还缺」**
 - **记录每张钞**：品相（默认 UNC，可选 AUNC / XF / VF / F）、到手价（¥）、到手日期、入手渠道、备注、心愿单 ♡
@@ -88,13 +88,13 @@
 
 | 大洲 | 地区数 | 现行面额数 | 已内置真实照片 |
 | --- | --- | --- | --- |
-| 亚洲 | 49 | 333 | 越南 12+1、老挝 8、柬埔寨 11、缅甸 8、泰国 5、马来西亚 6、印尼 7、菲律宾 5、新加坡 6、文莱 7、中国 6、香港 15/16、澳门 12、台湾 5、日本 3、韩国 4、朝鲜 6、蒙古 9、巴林 4/5、亚美尼亚 8、阿塞拜疆 7、格鲁吉亚 6、伊朗 5/6、伊拉克 6/7、以色列 4、约旦 5、科威特 6、黎巴嫩 5、阿曼 7、卡塔尔 7、沙特 5、叙利亚 6、土耳其 6、阿联酋 8、也门 6、哈萨克斯坦 7/8、吉尔吉斯斯坦 8、塔吉克斯坦 6、土库曼斯坦 7、乌兹别克斯坦 7/8 |
+| 亚洲 | 49 | 333 | 越南 12+1、老挝 8、柬埔寨 11、缅甸 8、泰国 5、马来西亚 6、印尼 7、菲律宾 5、新加坡 6、文莱 7、中国 6、香港 16、澳门 12、台湾 5、日本 4+3、韩国 4、朝鲜 6、蒙古 9、巴林 4/5、亚美尼亚 8、阿塞拜疆 7、格鲁吉亚 6、伊朗 5/6、伊拉克 6/7、以色列 4、约旦 5、科威特 6、黎巴嫩 5、阿曼 7、卡塔尔 7、沙特 5、叙利亚 6、土耳其 6、阿联酋 8、也门 6、哈萨克斯坦 7/8、吉尔吉斯斯坦 8、塔吉克斯坦 6、土库曼斯坦 7、乌兹别克斯坦 7/8 |
 | 欧洲 | 20 | 123 | 欧元区 6、英国 5、瑞士 6、瑞典 6、挪威 5、丹麦 4、波兰 6、捷克 4/6、匈牙利 7、罗马尼亚 7/8、塞尔维亚 8/9、阿尔巴尼亚 7、波黑 4/5、白俄罗斯 6/7、摩尔多瓦 6、北马其顿 5/7、冰岛 4/5、直布罗陀 5、俄罗斯 9、乌克兰 7 |
 | 非洲 | 42 | 231 | — |
 | 北美洲 | 20 | 130 | 美国 7 |
 | 南美洲 | 12 | 72 | — |
 | 大洋洲 | 9 | 47 | — |
-| **合计** | **152** | **936** | **450 张 / 69 个地区** |
+| **合计** | **152** | **937** | **455 张 / 69 个地区** |
 
 > 暂缺 10 个面额（先显示卡通插画）：巴林 10、伊朗 5,000,000、乌兹别克斯坦 2,000、波黑 200、捷克 200 / 5,000、冰岛 10,000、北马其顿 50、罗马尼亚 50、塞尔维亚 5,000；尼泊尔、叙利亚、黎巴嫩等少数用的是仍在流通的较早版别。非洲、美洲（除美国）、大洋洲的照片待补，可以在对应地区页用「批量加照片」自己补。
 
@@ -147,9 +147,9 @@ NoteDex/
 ├── sw.js                   离线缓存（网络优先 + 更新自动刷新）
 ├── assets/
 │   ├── app.css / app.js    动漫卡册风样式与全部交互（零依赖）
-│   ├── data.js             152 地区 / 936 现行面额（生成文件）
+│   ├── data.js             152 地区 / 937 现行面额（生成文件）
 │   ├── flags/              147 面国旗 SVG（lipis/flag-icons, MIT）
-│   └── img/notes/          450 张 640×320 WebP + CREDITS.json
+│   └── img/notes/          455 张 640×320 WebP + CREDITS.json
 ├── desktop/                Windows 桌面启动器 + 图标
 ├── worker/                 云同步 Worker（Cloudflare KV）
 ├── tools/
@@ -180,4 +180,4 @@ NoteDex/
 
 ## English
 
-**NoteDex** is an anime card-binder style world banknote collection dex (PWA, pure static, zero dependencies). It covers **152 countries/regions and 936 currently circulating denominations** grouped by six continents, with **450 real banknote photos** processed to a uniform spec (OpenCV corner detection → perspective rectified → background removed to pure white → fitted into 640×320), coloured card frames derived from each note's own colour, quality/price/date/source/memo tracking, wishlist, previous-edition ("legacy") notes kept in a separate non-counted row, custom notes/regions, batch photo import, JSON backup, optional Cloudflare Worker cloud sync, and a Windows desktop launcher (`desktop/`). Photos mostly come from public web pages for reference only; USD photos are public domain and LAK photos are CC BY-SA 4.0 (see `CREDITS.json`). Code is MIT licensed.
+**NoteDex** is an anime card-binder style world banknote collection dex (PWA, pure static, zero dependencies). It covers **152 countries/regions and 937 currently circulating denominations** grouped by six continents, with **455 real banknote photos** processed to a uniform spec (OpenCV corner detection → perspective rectified → background removed to pure white → fitted into 640×320), coloured card frames derived from each note's own colour, quality/price/date/source/memo tracking, wishlist, previous-edition ("legacy") notes kept in a separate non-counted row, custom notes/regions, batch photo import, JSON backup, optional Cloudflare Worker cloud sync, and a Windows desktop launcher (`desktop/`). Photos mostly come from public web pages for reference only; USD photos are public domain and LAK photos are CC BY-SA 4.0 (see `CREDITS.json`). Code is MIT licensed.

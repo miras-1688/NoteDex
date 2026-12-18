@@ -46,7 +46,12 @@ CONT_NAMES = {
 }
 CONT_OF_CURATED = {"VN": "AS", "LA": "AS", "KH": "AS", "MM": "AS", "TH": "AS", "MY": "AS", "ID": "AS",
                    "PH": "AS", "SG": "AS", "BN": "AS", "CN": "AS", "HK": "AS", "MO": "AS", "TW": "AS",
-                   "US": "NA"}
+                   "JP": "AS", "US": "NA"}
+
+# 自动生成地区的说明文字覆盖（口径说明）
+NOTE_OVERRIDE = {
+    "EU": "6 个面额 · 含少见面额 · 现行第二版 Europa 系列（€1 / €2 为硬币、无纸币；€500 首版已停发）",
+}
 
 # 多国/地区共用的货币：合并成一张「货币区」卡片
 GROUP = {
@@ -289,6 +294,10 @@ if dups:
     warn.append("重复 id: " + ", ".join(sorted(dups)))
     seen = set()
     countries = [c for c in countries if not (c["id"] in seen or seen.add(c["id"]))]
+
+for c in countries:
+    if c["id"] in NOTE_OVERRIDE:
+        c["note"] = NOTE_OVERRIDE[c["id"]]
 
 # 排序：大洲顺序 → 英文名
 countries.sort(key=lambda c: (CONT_ORDER.index(c["continent"]) if c["continent"] in CONT_ORDER else 99,
