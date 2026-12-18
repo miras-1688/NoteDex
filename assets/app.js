@@ -486,6 +486,7 @@
   }
 
   /* ───────── 地区详情 ───────── */
+  function eraText(n) { return n.era || n.legacy || ""; }
   function noteCard(c, n, j) {
     var o = state.owned[n.key];
     var wanted = !o && state.want && state.want[n.key];
@@ -494,7 +495,6 @@
     var tags = "";
     if (n.mat) tags += "<i>" + esc(n.mat) + "</i>";
     if (n.rare) tags += '<i class="rare">少见</i>';
-    if (n.legacy) tags += '<i class="legacy">⟲ ' + esc(n.legacy) + "</i>";
     var foot;
     if (o) {
       foot = '<span class="nc-rank">' + esc(o.cond || "UNC") + "</span>" +
@@ -505,10 +505,9 @@
     }
     var lenCls = String(n.label).length >= 6 ? " sm" : "";
     return '<div class="note-card ' + cls + (photo ? " has-photo" : "") + (n.legacy ? " legacy" : "") + '" role="button" tabindex="0" data-key="' + esc(n.key) + '" data-note="' + esc(n.id) + '" style="--art:' + esc(n.color || "#6f8fa8") + '">' +
-      '<div class="nc-top"><span class="nc-no">No.' + pad2(j + 1) + "</span><span class=\"nc-tags\">" + tags + "</span></div>" +
+      '<div class="nc-top"><span class="nc-no">No.' + pad2(j + 1) + (n.legacy ? '<em class="nc-era">' + esc(eraText(n)) + "</em>" : "") + "</span><span class=\"nc-tags\">" + tags + "</span></div>" +
       '<div class="nc-art' + (photo ? " has-photo" : "") + '">' + artHtml(c, n, o) +
         (o ? '<span class="nc-stamp">✓</span>' : (wanted ? '<span class="nc-want">♥</span>' : "")) +
-        (n.legacy ? '<span class="nc-legacy">⟲ ' + esc(n.legacy) + "</span>" : "") +
       "</div>" +
       '<div class="nc-foot">' +
         '<span class="nc-name">' + esc(n.label) + " " + esc(c.symbol || "") + (n.issuer ? ' <em>· ' + esc(n.issuer) + "</em>" : "") + "</span>" +
@@ -732,19 +731,18 @@
 
     var html =
       '<div class="sheet-head">' +
-        '<div class="sh-title">' + (n.legacy ? "⟲ 往期 No." : "No.") + pad2(j + 1) + ' <span class="sh-sub">' + esc(c.name) + " · " + esc(n.label) + " " + esc(c.symbol || "") + (n.issuer ? " · " + esc(n.issuer) : "") + "</span></div>" +
+        '<div class="sh-title">' + (n.legacy ? "⟲ 往期 No." : "No.") + pad2(j + 1) + (n.legacy ? ' <span class="sh-sub">' + esc(eraText(n)) + "</span>" : "") + ' <span class="sh-sub">' + esc(c.name) + " · " + esc(n.label) + " " + esc(c.symbol || "") + (n.issuer ? " · " + esc(n.issuer) : "") + "</span></div>" +
         '<button class="icon-btn js-close" aria-label="关闭">✕</button>' +
       "</div>" +
       '<div class="nd-detail">' +
-        '<div class="nd-art' + (photo ? " has-photo zoomable" : "") + '" id="ndArt" style="--art:' + esc(o ? (n.color || "#6f8fa8") : "#dfe6fa") + '">' + artHtml(c, n, o) + (o ? '<span class="nc-stamp">✓</span>' : "") + (n.legacy ? '<span class="nc-legacy">⟲ ' + esc(n.legacy) + "</span>" : "") + "</div>" +
+        '<div class="nd-art' + (photo ? " has-photo zoomable" : "") + '" id="ndArt" style="--art:' + esc(o ? (n.color || "#6f8fa8") : "#dfe6fa") + '">' + artHtml(c, n, o) + (o ? '<span class="nc-stamp">✓</span>' : "") + "</div>" +
         '<div class="nd-meta">' +
           '<div class="nd-name">' + esc(c.name) + " " + esc(n.label) + " " + esc(c.symbol || "") + "</div>" +
           '<div class="nd-tags">' +
             (n.mat ? "<i>" + esc(n.mat) + "</i>" : "") +
             (n.issuer ? "<i>" + esc(n.issuer) + "</i>" : "") +
             (n.rare ? '<i class="rare">少见</i>' : "") +
-            (n.legacy ? '<i class="legacy">⟲ ' + esc(n.legacy) + "流通</i>" : "") +
-            '<i class="live">现行流通</i>' +
+            (n.legacy ? '<i class="legacy">往期版别 · 不计入总张数</i>' : '<i class="live">现行流通</i>') +
           "</div>" +
           '<div class="nd-state' + (o ? "" : " todo") + '" id="ndState">' + (o ? "已收录 · " + esc(o.cond || "UNC") : "尚未收录") + "</div>" +
         "</div>" +
