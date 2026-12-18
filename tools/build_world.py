@@ -46,7 +46,7 @@ CONT_NAMES = {
 }
 CONT_OF_CURATED = {"VN": "AS", "LA": "AS", "KH": "AS", "MM": "AS", "TH": "AS", "MY": "AS", "ID": "AS",
                    "PH": "AS", "SG": "AS", "BN": "AS", "CN": "AS", "HK": "AS", "MO": "AS", "TW": "AS",
-                   "JP": "AS", "US": "NA", "BO": "SA"}
+                   "JP": "AS", "US": "NA", "VE": "SA"}
 
 # 自动生成地区的说明文字覆盖（口径说明）
 NOTE_OVERRIDE = {

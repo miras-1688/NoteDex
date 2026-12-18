@@ -6,13 +6,13 @@
 
 ### 把全世界的流通纸币，一张一张收进卡册。
 
-**152 个国家和地区 · 936 个现行流通面额 · 492 张统一规格真钞照片**
+**152 个国家和地区 · 936 个现行流通面额 · 489 张统一规格真钞照片**
 
 [💴 **立即打开在线图鉴**](https://miras-1688.github.io/NoteDex/)　·　[🖥️ 桌面启动器](#windows-桌面启动器)　·　[🖼️ 照片规范](#照片规范)
 
 [![Regions](https://img.shields.io/badge/regions-152-ff7a6b?style=for-the-badge)](#)
 [![Denominations](https://img.shields.io/badge/denominations-936-ffb03b?style=for-the-badge)](#)
-[![Photos](https://img.shields.io/badge/real_photos-492-3ddc97?style=for-the-badge)](#)
+[![Photos](https://img.shields.io/badge/real_photos-489-3ddc97?style=for-the-badge)](#)
 [![PWA](https://img.shields.io/badge/PWA-offline_ready-5ab8ff?style=for-the-badge)](#)
 [![License](https://img.shields.io/badge/license-MIT-9b7bff?style=for-the-badge)](LICENSE)
 
@@ -47,7 +47,7 @@
   </tr>
 </table>
 
-> 内置 **492 张**正面实拍照片，覆盖 **73 个国家 / 地区**；全部走同一套处理管线（见[照片规范](#照片规范)），所以每一张都是白底、摆正、大小一致。
+> 内置 **489 张**正面实拍照片，覆盖 **73 个国家 / 地区**；全部走同一套处理管线（见[照片规范](#照片规范)），所以每一张都是白底、摆正、大小一致。
 
 ## 页面一览
 
@@ -64,7 +64,7 @@
 ## 核心体验
 
 - **全世界 152 个国家和地区、936 个现行流通面额**，按亚洲 / 欧洲 / 非洲 / 北美洲 / 南美洲 / 大洋洲六大洲分组；共用货币（欧元区、西非法郎区等）合并为一张地区卡
-- **内置 492 张真实纸币照片**（正面），每张自动识别四角 → 透视矫正摆正 → 去掉原背景只留纯白底 → 等比放进 640×320 统一内容框；卡框颜色取这张钞自己的主色，框与照片之间留白边
+- **内置 489 张真实纸币照片**（正面），每张自动识别四角 → 透视矫正摆正 → 去掉原背景只留纯白底 → 等比放进 640×320 统一内容框；卡框颜色取这张钞自己的主色，框与照片之间留白边
 - **只按面额算**：不区分年份、签名、发行版别；纪念钞、已非现行流通的旧版、硬币与辅币不计
 - **往期版别**：像越南上一版 10,000 盾纸钞这样标 `legacy` 的卡，会单独一行显示在「⟲ 上一版 / 往期版别」，**不计入总张数、完成度和「还缺」**
 - **记录每张钞**：品相（默认 UNC，可选 AUNC / XF / VF / F）、到手价（¥）、到手日期、入手渠道、备注、心愿单 ♡
@@ -94,7 +94,7 @@
 | 北美洲 | 20 | 130 | 美国 7 |
 | 南美洲 | 12 | 72 | — |
 | 大洋洲 | 9 | 47 | — |
-| **合计** | **152** | **936** | **492 张 / 73 个地区** |
+| **合计** | **152** | **936** | **489 张 / 73 个地区** |
 
 > 暂缺 10 个面额（先显示卡通插画）：巴林 10、伊朗 5,000,000、乌兹别克斯坦 2,000、波黑 200、捷克 200 / 5,000、冰岛 10,000、北马其顿 50、罗马尼亚 50、塞尔维亚 5,000；尼泊尔、叙利亚、黎巴嫩等少数用的是仍在流通的较早版别。非洲、美洲（除美国）、大洋洲的照片待补，可以在对应地区页用「批量加照片」自己补。
 
@@ -149,7 +149,7 @@ NoteDex/
 │   ├── app.css / app.js    动漫卡册风样式与全部交互（零依赖）
 │   ├── data.js             152 地区 / 936 现行面额（生成文件）
 │   ├── flags/              147 面国旗 SVG（lipis/flag-icons, MIT）
-│   └── img/notes/          492 张 640×320 WebP + CREDITS.json
+│   └── img/notes/          489 张 640×320 WebP + CREDITS.json
 ├── desktop/                Windows 桌面启动器 + 图标
 ├── worker/                 云同步 Worker（Cloudflare KV）
 ├── tools/
@@ -180,4 +180,4 @@ NoteDex/
 
 ## English
 
-**NoteDex** is an anime card-binder style world banknote collection dex (PWA, pure static, zero dependencies). It covers **152 countries/regions and 936 currently circulating denominations** grouped by six continents, with **492 real banknote photos** processed to a uniform spec (OpenCV corner detection → perspective rectified → background removed to pure white → fitted into 640×320), coloured card frames derived from each note's own colour, quality/price/date/source/memo tracking, wishlist, previous-edition ("legacy") notes kept in a separate non-counted row, custom notes/regions, batch photo import, JSON backup, optional Cloudflare Worker cloud sync, and a Windows desktop launcher (`desktop/`). Photos mostly come from public web pages for reference only; USD photos are public domain and LAK photos are CC BY-SA 4.0 (see `CREDITS.json`). Code is MIT licensed.
+**NoteDex** is an anime card-binder style world banknote collection dex (PWA, pure static, zero dependencies). It covers **152 countries/regions and 936 currently circulating denominations** grouped by six continents, with **489 real banknote photos** processed to a uniform spec (OpenCV corner detection → perspective rectified → background removed to pure white → fitted into 640×320), coloured card frames derived from each note's own colour, quality/price/date/source/memo tracking, wishlist, previous-edition ("legacy") notes kept in a separate non-counted row, custom notes/regions, batch photo import, JSON backup, optional Cloudflare Worker cloud sync, and a Windows desktop launcher (`desktop/`). Photos mostly come from public web pages for reference only; USD photos are public domain and LAK photos are CC BY-SA 4.0 (see `CREDITS.json`). Code is MIT licensed.

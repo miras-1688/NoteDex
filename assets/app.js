@@ -385,10 +385,10 @@
           '<div class="hero-pct"><b>' + pct + "<small>%</small></b><span>完成度</span></div>" +
         "</div>" +
         '<div class="stat-row">' +
-          '<div class="stat"><b>' + st.owned + "<small>/" + st.total + "</small></b><span>收录张数</span></div>" +
-          '<div class="stat"><b>' + st.completed + "<small>/" + st.countries + "</small></b><span>集齐地区</span></div>" +
-          '<div class="stat"><b>' + money(st.spent) + "</b><span>累计花费</span></div>" +
-          '<div class="stat"><b>' + st.want + "</b><span>心愿单</span></div>" +
+          '<button type="button" class="stat" data-stat-act="owned" aria-label="查看已收录的纸币"><b>' + st.owned + "<small>/" + st.total + "</small></b><span>收录张数 ›</span></button>" +
+          '<button type="button" class="stat" data-stat-act="done" aria-label="查看已集齐的地区"><b>' + st.completed + "<small>/" + st.countries + "</small></b><span>集齐地区 ›</span></button>" +
+          '<button type="button" class="stat" data-stat-act="spent" aria-label="查看花费明细"><b>' + money(st.spent) + "</b><span>累计花费 ›</span></button>" +
+          '<button type="button" class="stat" data-stat-act="want" aria-label="查看心愿单"><b>' + st.want + "</b><span>心愿单 ›</span></button>" +
         "</div>" +
       "</div>" +
       '<div class="controls">' +
@@ -424,6 +424,20 @@
       renderHomeList();
     });
     $("#addCountry").addEventListener("click", openAddCountrySheet);
+    $all(".hero .stat[data-stat-act]", el).forEach(function (b) {
+      b.addEventListener("click", function () {
+        var a = b.getAttribute("data-stat-act");
+        if (a === "owned") openOwnedSheet();
+        else if (a === "spent") openSpendSheet();
+        else if (a === "want") openWishSheet();
+        else if (a === "done") {
+          if (!st.completed) { toast("还没有集齐的地区 — 去收齐一个国家吧"); return; }
+          homeStatus = "done"; homeCont = "all"; homeQuery = "";
+          renderHome();
+          var t = $("#homeList"); if (t) t.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
+    });
     var rb = $("#restoreBanner");
     if (rb) rb.addEventListener("click", function () {
       state.hidden = [];
@@ -1110,10 +1124,10 @@
           '<div class="bp-sub">已收录 ' + st.owned + " / " + st.total + " 张 · 集齐 " + st.completed + " / " + st.countries + " 个地区</div>" +
         "</div>" +
         '<div class="stat-row">' +
-          '<div class="stat"><b>' + money(st.spent) + "</b><span>累计花费</span></div>" +
-          '<div class="stat"><b>' + money(avg) + "</b><span>平均每张</span></div>" +
-          '<div class="stat"><b>' + st.completed + "</b><span>集齐地区</span></div>" +
-          '<div class="stat"><b>' + Math.max(0, st.total - st.owned) + "</b><span>还缺面额</span></div>" +
+          '<button type="button" class="stat" data-stat-act="spent" aria-label="查看花费明细"><b>' + money(st.spent) + "</b><span>累计花费 ›</span></button>" +
+          '<button type="button" class="stat" data-stat-act="avg" aria-label="查看花费明细"><b>' + money(avg) + "</b><span>平均每张 ›</span></button>" +
+          '<button type="button" class="stat" data-stat-act="done" aria-label="查看已集齐的地区"><b>' + st.completed + "</b><span>集齐地区 ›</span></button>" +
+          '<button type="button" class="stat" data-stat-act="missing" aria-label="查看还缺的面额"><b>' + Math.max(0, st.total - st.owned) + "</b><span>还缺面额 ›</span></button>" +
         "</div>" +
       "</div>" +
       '<div class="panel"><h2>🗺️ 大洲进度</h2>' + contRows + "</div>" +
@@ -1136,6 +1150,125 @@
         var cid = key.slice(0, i);
         location.hash = "#/c/" + encodeURIComponent(cid);
         setTimeout(function () { openNoteSheet(cid, key.slice(i + 1)); }, 80);
+      });
+    });
+    $all(".hero .stat[data-stat-act]", el).forEach(function (b) {
+      b.addEventListener("click", function () {
+        var a = b.getAttribute("data-stat-act");
+        if (a === "spent" || a === "avg") openSpendSheet();
+        else if (a === "done") openDoneSheet();
+        else if (a === "missing") openMissingSheet();
+      });
+    });
+  }
+
+  /* ───────── 统计磁贴：点开查看 ───────── */
+  function statSheet(title, sub, body) {
+    return '<div class="sheet-head"><div class="sh-title">' + title + ' <span class="sh-sub">' + esc(sub || "") + "</span></div>" +
+      '<button class="icon-btn js-close" aria-label="关闭">✕</button></div>' + body + '<div style="height:10px"></div>';
+  }
+  function ownedList() {
+    var rows = [];
+    Object.keys(state.owned).forEach(function (key) {
+      var f = findNote(key); if (!f) return;
+      rows.push({ c: f.c, n: f.n, o: state.owned[key] });
+    });
+    return rows;
+  }
+  function bindNoteRows(root) {
+    $all(".rc-row[data-key]", root).forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var key = btn.getAttribute("data-key");
+        var i = key.indexOf(":");
+        var cid = key.slice(0, i), nid = key.slice(i + 1);
+        closeSheet();
+        location.hash = "#/c/" + encodeURIComponent(cid);
+        setTimeout(function () { openNoteSheet(cid, nid); }, 90);
+      });
+    });
+  }
+  function openOwnedSheet() {
+    var rows = ownedList();
+    if (!rows.length) { toast("还没有收录任何纸币 — 去图鉴点一张吧"); return; }
+    rows.sort(function (a, b) { return String(b.o.date || "").localeCompare(String(a.o.date || "")) || a.c.name.localeCompare(b.c.name, "zh"); });
+    var body = rows.map(function (x) {
+      return '<button class="rc-row" data-key="' + esc(x.n.key) + '" style="--tint:' + esc(x.c.tint || "#5ab8ff") + '">' +
+        '<i class="rc-dot">' + flagHtml(x.c, "rc-flag") + "</i>" +
+        '<span class="rc-name">' + esc(x.c.name) + " " + esc(x.n.label) + " " + esc(x.c.symbol || "") + "</span>" +
+        '<span class="rc-meta">' + esc(x.o.cond || "UNC") + (x.o.date ? " · " + esc(x.o.date) : "") + "</span></button>";
+    }).join("");
+    openSheet(statSheet("🗂️ 已收录的纸币", rows.length + " 张", body), function () { bindNoteRows($("#sheet")); });
+  }
+  function openSpendSheet() {
+    var st = catalogStats();
+    var rows = ownedList();
+    if (!rows.length) { toast("还没有收录记录"); return; }
+    var avg = st.owned ? st.spent / st.owned : 0;
+    rows.sort(function (a, b) { return (num(b.o.price) || 0) - (num(a.o.price) || 0); });
+    var top = '<div class="stat-row" style="margin-bottom:12px">' +
+      '<div class="stat"><b>' + money(st.spent) + "</b><span>累计花费</span></div>" +
+      '<div class="stat"><b>' + money(avg) + "</b><span>平均每张</span></div>" +
+      '<div class="stat"><b>' + rows.length + "</b><span>已收录张数</span></div></div>";
+    var body = top + rows.map(function (x) {
+      var p = num(x.o.price);
+      return '<button class="rc-row" data-key="' + esc(x.n.key) + '" style="--tint:' + esc(x.c.tint || "#5ab8ff") + '">' +
+        '<i class="rc-dot">' + flagHtml(x.c, "rc-flag") + "</i>" +
+        '<span class="rc-name">' + esc(x.c.name) + " " + esc(x.n.label) + " " + esc(x.c.symbol || "") + "</span>" +
+        '<span class="rc-meta">' + (p ? money(p) : "未记价") + "</span></button>";
+    }).join("");
+    openSheet(statSheet("💰 花费明细", rows.length + " 张 · 平均 " + money(avg), body), function () { bindNoteRows($("#sheet")); });
+  }
+  function openWishSheet() {
+    var keys = Object.keys(state.want || {}).filter(function (k) { return state.want[k] && !state.owned[k]; });
+    if (!keys.length) { toast("心愿单是空的 — 在面额详情里可以加心愿单"); return; }
+    var body = keys.map(function (key) {
+      var f = findNote(key); if (!f) return "";
+      return '<button class="rc-row" data-key="' + esc(key) + '" style="--tint:' + esc(f.c.tint || "#5ab8ff") + '">' +
+        '<i class="rc-dot">' + flagHtml(f.c, "rc-flag") + "</i>" +
+        '<span class="rc-name">' + esc(f.c.name) + " " + esc(f.n.label) + " " + esc(f.c.symbol || "") + "</span>" +
+        '<span class="rc-meta">♡ 想要</span></button>';
+    }).join("");
+    openSheet(statSheet("♡ 心愿单", keys.length + " 张", body), function () { bindNoteRows($("#sheet")); });
+  }
+  function openDoneSheet() {
+    var st = catalogStats();
+    var done = st.cat.filter(function (c) { return c._req > 0 && c._owned === c._req; });
+    if (!done.length) { toast("还没有集齐的地区 — 继续加油"); return; }
+    var body = done.map(function (c) {
+      return '<button class="rc-row js-cid" data-cid="' + esc(c.id) + '" style="--tint:' + esc(c.tint || "#5ab8ff") + '">' +
+        '<i class="rc-dot">' + flagHtml(c, "rc-flag") + "</i>" +
+        '<span class="rc-name">' + esc(c.name) + " · " + esc(c.en || "") + "</span>" +
+        '<span class="rc-meta">⭐ ' + c._owned + "/" + c._req + "</span></button>";
+    }).join("");
+    openSheet(statSheet("⭐ 已集齐的地区", done.length + " 个", body), function () {
+      $all(".js-cid", $("#sheet")).forEach(function (b) {
+        b.addEventListener("click", function () { closeSheet(); location.hash = "#/c/" + encodeURIComponent(b.getAttribute("data-cid")); });
+      });
+    });
+  }
+  function openMissingSheet() {
+    var st = catalogStats();
+    var rows = [];
+    st.cat.forEach(function (c) {
+      var miss = (c._req || 0) - (c._owned || 0);
+      if (miss > 0) rows.push({ c: c, miss: miss });
+    });
+    if (!rows.length) { toast("太厉害了，全部集齐！"); return; }
+    rows.sort(function (a, b) { return b.miss - a.miss || a.c.name.localeCompare(b.c.name, "zh"); });
+    var body = rows.map(function (x) {
+      return '<button class="rc-row js-miss" data-cid="' + esc(x.c.id) + '" style="--tint:' + esc(x.c.tint || "#5ab8ff") + '">' +
+        '<i class="rc-dot">' + flagHtml(x.c, "rc-flag") + "</i>" +
+        '<span class="rc-name">' + esc(x.c.name) + " " + esc(x.c.symbol || "") + "</span>" +
+        '<span class="rc-meta">缺 ' + x.miss + " / " + (x.c._req || 0) + "</span></button>";
+    }).join("");
+    openSheet(statSheet("🕳️ 还缺的面额", "按地区 · " + rows.length + " 个", body), function () {
+      $all(".js-miss", $("#sheet")).forEach(function (b) {
+        b.addEventListener("click", function () {
+          var cid = b.getAttribute("data-cid");
+          closeSheet();
+          location.hash = "#/c/" + encodeURIComponent(cid);
+          setTimeout(function () { countryFilter = "missing"; renderCountry(cid); }, 90);
+        });
       });
     });
   }

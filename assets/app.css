@@ -117,6 +117,9 @@ a { color: inherit; }
 .stat b { display: block; font-family: var(--font-num); font-weight: 800; font-size: clamp(14px, 3.7vw, 19px); color: var(--ink); line-height: 1.1; margin-bottom: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .stat b small { font-size: .68em; color: var(--ink-soft); }
 .stat span { font-size: 10px; font-weight: 800; color: var(--ink-soft); white-space: nowrap; letter-spacing: .3px; }
+button.stat { font: inherit; color: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent; appearance: none; -webkit-appearance: none; transition: transform .08s, box-shadow .08s; }
+button.stat:active { transform: translateY(2px); box-shadow: 0 1px 0 rgba(43, 45, 91, .85); }
+button.stat:focus-visible { outline: 3px solid var(--sky-d, #4f8fd9); outline-offset: 2px; }
 
 /* ── 搜索 / 筛选 chips ── */
 .controls { margin-bottom: 12px; display: flex; flex-direction: column; gap: 10px; }
