@@ -132,6 +132,8 @@ npx wrangler deploy
 
 ## Windows 桌面启动器
 
+> 启动器每次启动会读取 `sw.js` 的 `CACHE_NAME`，自动以 `?v=NN` 打开最新版（发版改版本号即可，启动器自动跟进）。
+
 仓库里带了 [`desktop/`](desktop/)：双击 `launcher.vbs`（或桌面上的 **NoteDex** 快捷方式），会以 Edge / Chrome 的**应用窗口模式**打开 NoteDex——没有地址栏和标签页，像独立桌面 App，可固定到任务栏；和浏览器共享收藏数据与云同步状态。
 
 - 图标：`desktop/NoteDex.ico`（由 `assets/icon-512.png` 生成）
