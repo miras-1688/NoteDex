@@ -11,6 +11,8 @@
   var LS_SYNC = "notedex-sync-v1";
   var APP_SALT = "notedex|";
   var CONDS = ["UNC", "AUNC", "XF", "VF", "F"];
+  var COND_DESC = { UNC: "未流通：全新、无折痕", AUNC: "近未流通：仅极轻微痕迹", XF: "极美：轻微流通痕迹，图案清晰", VF: "优美：中等流通痕迹，细节仍清楚", F: "美品：明显流通痕迹" };
+  var COND_LEGEND = "品相等级：UNC 未流通（全新） · AUNC 近未流通 · XF 极美 · VF 优美 · F 美品";
   var SOURCES = ["纵原邮币卡市场", "闲鱼", "淘宝", "微拍堂", "旅行", "朋友赠送", "其他"];
   var SWATCHES = ["#ff7a6b", "#ffb03b", "#3ddc97", "#5ab8ff", "#9b7bff", "#ff6fa5", "#2fb8c4", "#f2c14e"];
   var CONT_EMOJI = { AS: "🌏", EU: "🏰", AF: "🦁", NA: "🗽", SA: "🌎", OC: "🏝️" };
@@ -717,7 +719,7 @@
     var cap = c.name + " " + n.label + " " + (c.symbol || "") + (n.issuer ? " · " + n.issuer : "");
 
     var condChips = CONDS.map(function (x) {
-      return '<button type="button" class="chip' + ((o && (o.cond || "UNC") === x) ? " on" : "") + '" data-cond="' + x + '">' + x + "</button>";
+      return '<button type="button" class="chip' + ((o && (o.cond || "UNC") === x) ? " on" : "") + '" data-cond="' + x + '" title="' + esc(COND_DESC[x] || "") + '">' + x + "</button>";
     }).join("");
     var sourceOpts = SOURCES.map(function (x) { return "<option value=\"" + esc(x) + "\">"; }).join("");
 
@@ -755,7 +757,7 @@
       '<button class="btn wide ' + (o ? "btn-ghost" : "btn-sun") + '" id="ndToggle">' + (o ? "✓ 已收录 · 点击取出" : "＋ 收进图鉴") + "</button>" +
       (!o ? '<button class="btn btn-wish wide' + (wanted ? " on" : "") + '" id="ndWant">' + (wanted ? "♥ 已在心愿单 · 点击取消" : "♡ 加入心愿单") + "</button>" : "") +
       '<div class="nd-fields"' + (o ? "" : " hidden") + ">" +
-        '<div class="field"><span class="flabel">品相</span><div class="chips" id="condChips">' + condChips + "</div></div>" +
+        '<div class="field"><span class="flabel">品相</span><div class="chips" id="condChips">' + condChips + "</div>" + '<div class="cond-legend">' + esc(COND_LEGEND) + "</div></div>" +
         '<div class="field-row">' +
           '<label class="field"><span class="flabel">到手价（¥）</span><input id="fPrice" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0" value="' + esc(o && o.price !== undefined ? o.price : "") + '"></label>' +
           '<label class="field"><span class="flabel">到手日期</span><input id="fDate" type="date" value="' + esc(o && o.date ? o.date : today()) + '"></label>' +
@@ -804,7 +806,7 @@
           box.innerHTML = ex.map(function (x, i) {
             return '<div class="copy-row" data-ci="' + i + '">' +
               '<div class="copy-head"><b>副本 ' + (i + 2) + '</b><button type="button" class="copy-del" data-cdel="' + i + '" aria-label="删除副本">✕ 删除</button></div>' +
-              '<div class="chips">' + CONDS.map(function (cc) { return '<button type="button" class="chip' + ((x.cond || "UNC") === cc ? " on" : "") + '" data-copy-cond="' + cc + '">' + cc + '</button>'; }).join("") + '</div>' +
+              '<div class="chips">' + CONDS.map(function (cc) { return '<button type="button" class="chip' + ((x.cond || "UNC") === cc ? " on" : "") + '" data-copy-cond="' + cc + '" title="' + esc(COND_DESC[cc] || "") + '">' + cc + '</button>'; }).join("") + '</div>' +
               '<div class="field-row">' +
                 '<label class="field"><span class="flabel">到手价（¥）</span><input type="number" inputmode="decimal" min="0" step="0.01" placeholder="0" data-cp="price" value="' + esc(x.price !== undefined ? x.price : "") + '"></label>' +
                 '<label class="field"><span class="flabel">到手日期</span><input type="date" data-cp="date" value="' + esc(x.date || today()) + '"></label>' +
