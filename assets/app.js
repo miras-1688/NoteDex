@@ -532,7 +532,7 @@
     var total = (c._req != null ? c._req : c.notes.length), o = c._owned || 0;
     var pct = total ? Math.round(o / total * 100) : 0;
     var isDone = total > 0 && o === total;
-    var rows = [], legacyGroups = [], legacyByLabel = {};
+    var rows = [], mainItems = [], legacyGroups = [], legacyByLabel = {};
     var curIdx = 0;
     c.notes.forEach(function (n) {
       var owned = !!state.owned[n.key];
@@ -551,7 +551,7 @@
       curIdx++;
       if (countryFilter === "owned" && !owned) return;
       if (countryFilter === "missing" && owned) return;
-      rows.push(noteCard(c, n, j));
+      var cardHtml = noteCard(c, n, j); rows.push(cardHtml); mainItems.push({ issuer: n.issuer || "", html: cardHtml });
     });
     var legacyShown = legacyGroups.filter(function (g) { return g.items.length; });
     var curN = c.notes.filter(function (x) { return !x.legacy; }).length;
@@ -582,7 +582,22 @@
         "</div>" +
         (c._spent ? '<span class="cd-spent">花费 ' + money(c._spent) + "</span>" : "") +
       "</div>" +
-      (rows.length ? '<div class="notes-grid" id="notesGrid">' + rows.join("") + "</div>"
+      (rows.length ? (function () {
+          var names = {}; mainItems.forEach(function (x) { if (x.issuer) names[x.issuer] = 1; });
+          var multi = Object.keys(names).length > 1;
+          if (!multi) return '<div class="notes-grid" id="notesGrid">' + rows.join("") + "</div>";
+          var IT = { "汇丰": "汇丰银行", "中银": "中国银行（香港）", "渣打": "渣打银行", "政府": "香港政府", "汇丰银行": "汇丰银行" };
+          var secs = [], byI = {};
+          mainItems.forEach(function (x) {
+            var k = x.issuer || "其他";
+            if (!byI[k]) { byI[k] = { issuer: k, items: [] }; secs.push(byI[k]); }
+            byI[k].items.push(x.html);
+          });
+          return secs.map(function (sec) {
+            return '<div class="issuer-head"><span class="issuer-title">' + esc(IT[sec.issuer] || sec.issuer) + '</span><span class="issuer-sub">现行流通 · ' + sec.items.length + " 张</span></div>" +
+              '<div class="notes-grid issuer-grid">' + sec.items.join("") + "</div>";
+          }).join("");
+        })()
         : (legacyShown.length && countryFilter !== "all" ? ""
           : '<div class="empty"><span class="empty-emoji">🗂️</span>' + (countryFilter === "owned" ? "这个地区还没有收录的纸币" : countryFilter === "missing" ? "太棒了，这个地区已经集齐！" : "这个地区还没有面额，点下面添加吧") + "</div>")) +
       (legacyShown.length ? legacyShown.map(function (g) {

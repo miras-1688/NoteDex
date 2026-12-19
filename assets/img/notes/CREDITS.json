@@ -522,9 +522,10 @@
  },
  "HK:50-hsbc": {
   "img": "assets/img/notes/HK-50-hsbc.webp",
-  "credit": "香港 50 纸币正面 · 来源网页 en.shopofmoney.com",
-  "source": "https://en.shopofmoney.com/catalog/aziya/gonkong/gonkong-50-dollarov-hsbc-202a-94/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "香港 汇丰银行 50 港元 纸币正面 · 来源网页 en.shopofmoney.com",
+  "source": "https://en.shopofmoney.com/catalog/aziya/gonkong/gonkong-50-dollarov-hsbc-12586/",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2018 系列"
  },
  "HK:50-boc": {
   "img": "assets/img/notes/HK-50-boc.webp",

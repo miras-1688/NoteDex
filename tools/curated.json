@@ -692,7 +692,7 @@
   "code": "HKD",
   "symbol": "HK$",
   "tint": "#b57ae0",
-  "note": "17 张 · 10 元（政府）+ 汇丰 / 中银 / 渣打各 5 面额 · 往期：上一版汇丰 100 元 · 内置真实照片（正面）",
+  "note": "17 张 · 三家发钞银行（汇丰 / 中银 / 渣打）各 5 面额 + 政府 10 元 · 往期：上一版汇丰 100 元 · 内置真实照片（正面）",
   "notes": [
    {
     "id": "10-gov",
@@ -710,39 +710,11 @@
     "color": "#b85a5a"
    },
    {
-    "id": "20-boc",
-    "value": 20,
-    "label": "20",
-    "issuer": "中银",
-    "color": "#b85a5a"
-   },
-   {
-    "id": "20-sc",
-    "value": 20,
-    "label": "20",
-    "issuer": "渣打",
-    "color": "#8a5a9a"
-   },
-   {
     "id": "50-hsbc",
     "value": 50,
     "label": "50",
     "issuer": "汇丰",
     "color": "#5aa06a"
-   },
-   {
-    "id": "50-boc",
-    "value": 50,
-    "label": "50",
-    "issuer": "中银",
-    "color": "#4a9a8a"
-   },
-   {
-    "id": "50-sc",
-    "value": 50,
-    "label": "50",
-    "issuer": "渣打",
-    "color": "#4a8a8a"
    },
    {
     "id": "100-hsbc",
@@ -752,39 +724,11 @@
     "color": "#b85a6a"
    },
    {
-    "id": "100-boc",
-    "value": 100,
-    "label": "100",
-    "issuer": "中银",
-    "color": "#b06a4a"
-   },
-   {
-    "id": "100-sc",
-    "value": 100,
-    "label": "100",
-    "issuer": "渣打",
-    "color": "#8a5a6a"
-   },
-   {
     "id": "500-hsbc",
     "value": 500,
     "label": "500",
     "issuer": "汇丰",
     "color": "#8a6a4a"
-   },
-   {
-    "id": "500-boc",
-    "value": 500,
-    "label": "500",
-    "issuer": "中银",
-    "color": "#8a6a4a"
-   },
-   {
-    "id": "500-sc",
-    "value": 500,
-    "label": "500",
-    "issuer": "渣打",
-    "color": "#a87a4a"
    },
    {
     "id": "1000-hsbc",
@@ -794,11 +738,67 @@
     "color": "#c08a3a"
    },
    {
+    "id": "20-boc",
+    "value": 20,
+    "label": "20",
+    "issuer": "中银",
+    "color": "#b85a5a"
+   },
+   {
+    "id": "50-boc",
+    "value": 50,
+    "label": "50",
+    "issuer": "中银",
+    "color": "#4a9a8a"
+   },
+   {
+    "id": "100-boc",
+    "value": 100,
+    "label": "100",
+    "issuer": "中银",
+    "color": "#b06a4a"
+   },
+   {
+    "id": "500-boc",
+    "value": 500,
+    "label": "500",
+    "issuer": "中银",
+    "color": "#8a6a4a"
+   },
+   {
     "id": "1000-boc",
     "value": 1000,
     "label": "1,000",
     "issuer": "中银",
     "color": "#c08a3a"
+   },
+   {
+    "id": "20-sc",
+    "value": 20,
+    "label": "20",
+    "issuer": "渣打",
+    "color": "#8a5a9a"
+   },
+   {
+    "id": "50-sc",
+    "value": 50,
+    "label": "50",
+    "issuer": "渣打",
+    "color": "#4a8a8a"
+   },
+   {
+    "id": "100-sc",
+    "value": 100,
+    "label": "100",
+    "issuer": "渣打",
+    "color": "#8a5a6a"
+   },
+   {
+    "id": "500-sc",
+    "value": 500,
+    "label": "500",
+    "issuer": "渣打",
+    "color": "#a87a4a"
    },
    {
     "id": "1000-sc",
