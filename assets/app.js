@@ -757,7 +757,7 @@
       '<button class="btn wide ' + (o ? "btn-ghost" : "btn-sun") + '" id="ndToggle">' + (o ? "✓ 已收录 · 点击取出" : "＋ 收进图鉴") + "</button>" +
       (!o ? '<button class="btn btn-wish wide' + (wanted ? " on" : "") + '" id="ndWant">' + (wanted ? "♥ 已在心愿单 · 点击取消" : "♡ 加入心愿单") + "</button>" : "") +
       '<div class="nd-fields"' + (o ? "" : " hidden") + ">" +
-        '<div class="field"><span class="flabel">品相</span><div class="chips" id="condChips">' + condChips + "</div>" + '<div class="cond-legend">' + esc(COND_LEGEND) + "</div></div>" +
+        '<div class="field"><span class="flabel">品相</span><div class="chips" id="condChips">' + condChips + "</div>" + '<button type="button" class="cond-legend" id="condHelp">' + esc(COND_LEGEND) + " › 点这里看详细说明</button></div>" +
         '<div class="field-row">' +
           '<label class="field"><span class="flabel">到手价（¥）</span><input id="fPrice" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0" value="' + esc(o && o.price !== undefined ? o.price : "") + '"></label>' +
           '<label class="field"><span class="flabel">到手日期</span><input id="fDate" type="date" value="' + esc(o && o.date ? o.date : today()) + '"></label>' +
@@ -840,6 +840,7 @@
             var row = cb.closest(".copy-row"); var idx = +row.getAttribute("data-ci");
             o2.extras[idx].cond = cb.getAttribute("data-copy-cond"); save();
             $all(".chip", row).forEach(function (x) { x.classList.toggle("on", x === cb); });
+            toast(cb.getAttribute("data-copy-cond") + " · " + (COND_DESC[cb.getAttribute("data-copy-cond")] || ""));
           }
         });
         if (box) box.addEventListener("input", function (ev) {
@@ -848,6 +849,8 @@
           o2.extras[idx][inp.getAttribute("data-cp")] = inp.value; save();
         });
       })();
+      var chBtn = $("#condHelp");
+      if (chBtn) chBtn.addEventListener("click", openCondHelp);
       var chips = $("#condChips");
       if (chips) chips.addEventListener("click", function (ev) {
         var b = ev.target.closest("[data-cond]");
@@ -856,6 +859,7 @@
         save();
         $all(".chip", chips).forEach(function (x) { x.classList.toggle("on", x === b); });
         $("#ndState").textContent = "已收录 · " + state.owned[key].cond;
+        toast(state.owned[key].cond + " · " + (COND_DESC[state.owned[key].cond] || ""));
       });
 
       function bindField(sel, field, numeric) {
@@ -1227,6 +1231,17 @@
     });
   }
 
+  function openCondHelp() {
+    var rows = CONDS.map(function (c) {
+      return '<div class="cond-help-row"><b>' + c + '</b><span>' + esc(COND_DESC[c] || "") + '</span></div>';
+    }).join("");
+    openSheet(
+      '<div class="sheet-head"><div class="sh-title">品相等级说明</div><button class="icon-btn js-close" aria-label="关闭">✕</button></div>' +
+      '<div class="cond-help">' + rows +
+      '<p class="hint tiny">按国际通行标准从高到低：UNC（未流通，全新）→ AUNC（近未流通）→ XF（极美）→ VF（优美）→ F（美品）。按到手时卖家的描述选择即可；同一面额有多张时，每张可以各记各的品相。</p></div>',
+      function () {}
+    );
+  }
   /* ───────── 统计磁贴：点开查看 ───────── */
   function statSheet(title, sub, body) {
     return '<div class="sheet-head"><div class="sh-title">' + title + ' <span class="sh-sub">' + esc(sub || "") + "</span></div>" +

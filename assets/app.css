@@ -608,4 +608,9 @@ img.flag-img { object-fit: cover; background: #fff; display: block; }
 .copy-head b { font-weight: 800; color: var(--ink); font-size: 13px; }
 .copy-del { border: none; background: transparent; color: #c2472a; font-weight: 800; font-size: 12px; cursor: pointer; }
 
-.cond-legend { font-size: 10.5px; font-weight: 700; color: var(--ink-soft); margin: 4px 2px 2px; line-height: 1.55; }
+.cond-legend { display:block; width:100%; text-align:left; border:none; background:transparent; cursor:pointer; font-size: 10.5px; font-weight: 700; color: var(--ink-soft); margin: 4px 2px 2px; padding:0; line-height: 1.55; }
+.cond-legend:active { opacity:.7; }
+.cond-help-row { display:flex; gap:10px; align-items:baseline; padding:8px 2px; border-bottom:2px dashed #e3e6f7; }
+.cond-help-row b { min-width:52px; font-family: var(--font-num); font-weight: 800; color: var(--ink); }
+.cond-help-row span { font-size: 13px; font-weight: 700; color: var(--ink-soft); }
+.cond-help { padding-bottom: 8px; }
