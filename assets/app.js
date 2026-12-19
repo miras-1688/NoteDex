@@ -499,8 +499,7 @@
     if (n.rare) tags += '<i class="rare">少见</i>';
     var foot;
     if (o) {
-      var cn = 1 + ((o.extras && o.extras.length) || 0);
-      foot = '<span class="nc-rank">' + esc(o.cond || "UNC") + (cn > 1 ? " ×" + cn : "") + "</span>" +
+      foot = '<span class="nc-rank">' + esc(o.cond || "UNC") + "</span>" +
         (num(o.price) ? '<span class="nc-price">' + money(o.price) + "</span>" : "") +
         (o.date ? '<span class="nc-date">' + esc(String(o.date).slice(5)) + "</span>" : "");
     } else {
@@ -508,7 +507,7 @@
     }
     var lenCls = String(n.label).length >= 6 ? " sm" : "";
     return '<div class="note-card ' + cls + (photo ? " has-photo" : "") + (n.legacy ? " legacy" : "") + '" role="button" tabindex="0" data-key="' + esc(n.key) + '" data-note="' + esc(n.id) + '" style="--art:' + esc(n.color || "#6f8fa8") + '">' +
-      '<div class="nc-top"><span class="nc-no">No.' + pad2(j + 1) + (n.legacy ? '<em class="nc-era">✦ ' + esc(eraText(n)) + "</em>" : "") + "</span><span class=\"nc-tags\">" + tags + "</span></div>" +
+      '<div class="nc-top"><span class="nc-no">No.' + pad2(j + 1) + ((o && o.extras && o.extras.length) ? ' <span class="nc-cnt" title="共 ' + (1 + o.extras.length) + ' 张">' + (1 + o.extras.length) + "</span>" : "") + (n.legacy ? '<em class="nc-era">✦ ' + esc(eraText(n)) + "</em>" : "") + "</span><span class=\"nc-tags\">" + tags + "</span></div>" +
       '<div class="nc-art' + (photo ? " has-photo" : "") + '">' + artHtml(c, n, o) +
         (o ? '<span class="nc-stamp">✓</span>' : (wanted ? '<span class="nc-want">♥</span>' : "")) +
       "</div>" +
@@ -767,7 +766,7 @@
         '<div class="field" id="copiesField"' + (o ? "" : " hidden") + '>' +
           '<span class="flabel">同面额副本（可分别记品相 / 价格）</span>' +
           '<div id="copiesList"></div>' +
-          '<button type="button" class="btn btn-sky btn-sm wide" id="addCopyBtn">＋ 再加一张（副本）</button>' +
+          '<button type="button" class="copy-add" id="addCopyBtn">＋ 加一张副本</button>' +
         '</div>' +
       "</div>" +
       '<div class="sheet-foot"><button class="btn-text danger" id="ndRemove">' + (isPresetNote ? "移除该面额（从图鉴中隐藏）" : "删除自定义面额") + "</button></div>";
@@ -804,15 +803,21 @@
           var ex = copiesList();
           if (!ex.length) { box.innerHTML = '<div class="hint tiny">还没有副本 —— 点下面按钮再加一张同面额的（可不同品相）</div>'; return; }
           box.innerHTML = ex.map(function (x, i) {
-            return '<div class="copy-row" data-ci="' + i + '">' +
-              '<div class="copy-head"><b>副本 ' + (i + 2) + '</b><button type="button" class="copy-del" data-cdel="' + i + '" aria-label="删除副本">✕ 删除</button></div>' +
-              '<div class="chips">' + CONDS.map(function (cc) { return '<button type="button" class="chip' + ((x.cond || "UNC") === cc ? " on" : "") + '" data-copy-cond="' + cc + '" title="' + esc(COND_DESC[cc] || "") + '">' + cc + '</button>'; }).join("") + '</div>' +
-              '<div class="field-row">' +
-                '<label class="field"><span class="flabel">到手价（¥）</span><input type="number" inputmode="decimal" min="0" step="0.01" placeholder="0" data-cp="price" value="' + esc(x.price !== undefined ? x.price : "") + '"></label>' +
-                '<label class="field"><span class="flabel">到手日期</span><input type="date" data-cp="date" value="' + esc(x.date || today()) + '"></label>' +
+            var meta = [x.cond || "UNC", num(x.price) ? money(x.price) : "", x.date || "", x.source || ""].filter(Boolean).join(" · ");
+            return '<div class="copy-item" data-ci="' + i + '">' +
+              '<button type="button" class="copy-sum"><span class="copy-no">副本 ' + (i + 2) + '</span><span class="copy-meta">' + esc(meta) + '</span><span class="copy-caret">▾</span></button>' +
+              '<button type="button" class="copy-del" data-cdel="' + i + '" aria-label="删除副本">✕</button>' +
+              '<div class="copy-edit">' +
+                '<div class="chips">' + CONDS.map(function (cc) { return '<button type="button" class="chip' + ((x.cond || "UNC") === cc ? " on" : "") + '" data-copy-cond="' + cc + '" title="' + esc(COND_DESC[cc] || "") + '">' + cc + '</button>'; }).join("") + '</div>' +
+                '<div class="field-row">' +
+                  '<label class="field"><span class="flabel">到手价（¥）</span><input type="number" inputmode="decimal" min="0" step="0.01" placeholder="0" data-cp="price" value="' + esc(x.price !== undefined ? x.price : "") + '"></label>' +
+                  '<label class="field"><span class="flabel">到手日期</span><input type="date" data-cp="date" value="' + esc(x.date || today()) + '"></label>' +
+                '</div>' +
+                '<div class="field-row">' +
+                  '<label class="field"><span class="flabel">渠道（选填）</span><input maxlength="30" data-cp="source" placeholder="纵原 / 闲鱼 / 淘宝…" value="' + esc(x.source || "") + '"></label>' +
+                  '<label class="field"><span class="flabel">备注（选填）</span><input maxlength="80" data-cp="memo" placeholder="冠字号等…" value="' + esc(x.memo || "") + '"></label>' +
+                '</div>' +
               '</div>' +
-              '<label class="field"><span class="flabel">入手渠道（选填）</span><input maxlength="30" data-cp="source" placeholder="纵原 / 闲鱼 / 淘宝…" value="' + esc(x.source || "") + '"></label>' +
-              '<label class="field"><span class="flabel">备注（选填）</span><input maxlength="80" data-cp="memo" placeholder="冠字号等…" value="' + esc(x.memo || "") + '"></label>' +
             '</div>';
           }).join("");
         }
@@ -828,6 +833,13 @@
         var box = $("#copiesList");
         if (box) box.addEventListener("click", function (ev) {
           var o2 = state.owned[key]; if (!o2 || !o2.extras) return;
+          var sum = ev.target.closest(".copy-sum");
+          if (sum) {
+            var it = sum.closest(".copy-item"); var was = it.classList.contains("open");
+            $all(".copy-item", box).forEach(function (x) { x.classList.remove("open"); });
+            if (!was) it.classList.add("open");
+            return;
+          }
           var del = ev.target.closest("[data-cdel]");
           if (del) {
             var i = +del.getAttribute("data-cdel");
@@ -837,16 +849,18 @@
           }
           var cb = ev.target.closest("[data-copy-cond]");
           if (cb) {
-            var row = cb.closest(".copy-row"); var idx = +row.getAttribute("data-ci");
+            var row = cb.closest(".copy-item"); var idx = +row.getAttribute("data-ci");
             o2.extras[idx].cond = cb.getAttribute("data-copy-cond"); save();
             $all(".chip", row).forEach(function (x) { x.classList.toggle("on", x === cb); });
+            row.querySelector(".copy-meta").textContent = [o2.extras[idx].cond || "UNC", num(o2.extras[idx].price) ? money(o2.extras[idx].price) : "", o2.extras[idx].date || "", o2.extras[idx].source || ""].filter(Boolean).join(" · ");
             toast(cb.getAttribute("data-copy-cond") + " · " + (COND_DESC[cb.getAttribute("data-copy-cond")] || ""));
           }
         });
         if (box) box.addEventListener("input", function (ev) {
           var inp = ev.target.closest("[data-cp]"); var o2 = state.owned[key]; if (!inp || !o2 || !o2.extras) return;
-          var idx = +inp.closest(".copy-row").getAttribute("data-ci");
+          var idx = +inp.closest(".copy-item").getAttribute("data-ci");
           o2.extras[idx][inp.getAttribute("data-cp")] = inp.value; save();
+          var rr = inp.closest(".copy-item"); if (rr && rr.querySelector(".copy-meta")) { var xx = o2.extras[idx]; rr.querySelector(".copy-meta").textContent = [xx.cond || "UNC", num(xx.price) ? money(xx.price) : "", xx.date || "", xx.source || ""].filter(Boolean).join(" · "); }
         });
       })();
       var chBtn = $("#condHelp");

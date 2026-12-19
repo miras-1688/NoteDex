@@ -720,13 +720,13 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "TW:100": {
-      "url": "https://bonist-shop.ru/image/cache/catalog/taiwan/bonscan_07-28-2021_00057-1280x720.jpg",
-      "credit": "台湾 100 纸币正面 · 来源网页 bonist-shop.ru",
-      "source": "https://bonist-shop.ru/banknoty-mira/banknoty-azii/tajvan/tajvan-100-yuanej-2000-god-taiwan-100-yuan-2000-year-p-1991-unc",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "url": "",
+      "credit": "台湾 100 元 纸币正面 · 作者自摄",
+      "source": "",
+      "license": "作者自摄",
       "series": "第五套（2000）",
       "side": "obverse",
-      "verified": "2026-12-19"
+      "verified": "2026-12-21"
     },
     "TW:200": {
       "url": "https://www.banknote24.eu/contents/media/l_Taiwan-200-dollars-2002-Unc-pn-1992a-Banknote24-a.jpg",
@@ -3583,6 +3583,24 @@
       "series": "2009 版",
       "side": "obverse",
       "verified": "2026-12-20"
+    },
+    "HK:100-hsbc-old": {
+      "url": "",
+      "credit": "香港 汇丰银行 100 港元（上一版 2010 系列）纸币正面 · 作者自摄",
+      "source": "",
+      "license": "作者自摄",
+      "series": "2010 系列（上一版）",
+      "side": "obverse",
+      "verified": "2026-12-21"
+    },
+    "VN:100-ky-niem": {
+      "url": "",
+      "credit": "越南 100 盾纪念钞（国家银行成立 65 周年）正面 · 作者自摄",
+      "source": "",
+      "license": "作者自摄",
+      "series": "纪念钞 2016",
+      "side": "obverse",
+      "verified": "2026-12-21"
     }
   }
 }

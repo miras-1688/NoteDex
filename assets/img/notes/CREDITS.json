@@ -675,9 +675,9 @@
  },
  "TW:100": {
   "img": "assets/img/notes/TW-100.webp",
-  "credit": "台湾 100 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-azii/tajvan/tajvan-100-yuanej-2000-god-taiwan-100-yuan-2000-year-p-1991-unc",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "credit": "台湾 100 元 纸币正面 · 作者自摄",
+  "source": "",
+  "license": "作者自摄",
   "series": "第五套（2000）"
  },
  "TW:200": {
@@ -3299,5 +3299,19 @@
   "source": "https://bonist-shop.ru/banknoty-mira/banknoty-evropy/chehiya-czechia/chehiya-5000-kron-2009-czechia-5000-korun-2009-p-27-unc",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "2009 版"
+ },
+ "HK:100-hsbc-old": {
+  "img": "assets/img/notes/HK-100-hsbc-old.webp",
+  "credit": "香港 汇丰银行 100 港元（上一版 2010 系列）纸币正面 · 作者自摄",
+  "source": "",
+  "license": "作者自摄",
+  "series": "2010 系列（上一版）"
+ },
+ "VN:100-ky-niem": {
+  "img": "assets/img/notes/VN-100-ky-niem.webp",
+  "credit": "越南 100 盾纪念钞（国家银行成立 65 周年）正面 · 作者自摄",
+  "source": "",
+  "license": "作者自摄",
+  "series": "纪念钞 2016"
  }
 }
