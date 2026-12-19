@@ -522,7 +522,7 @@
  },
  "HK:50-hsbc": {
   "img": "assets/img/notes/HK-50-hsbc.webp",
-  "credit": "香港 汇丰银行 50 港元 纸币正面 · 来源网页 en.shopofmoney.com",
+  "credit": "香港 汇丰银行 50 港元（2018 系列） 纸币正面 · 来源网页 en.shopofmoney.com",
   "source": "https://en.shopofmoney.com/catalog/aziya/gonkong/gonkong-50-dollarov-hsbc-12586/",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "2018 系列"
@@ -536,13 +536,14 @@
  },
  "HK:50-sc": {
   "img": "assets/img/notes/HK-50-sc.webp",
-  "credit": "香港 50 纸币正面 · 来源网页 shopofmoney.com",
-  "source": "https://shopofmoney.com/catalog/aziya/gonkong/gonkong-50-dollarov-scb-303a-unc/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "香港 渣打银行 50 港元（2018 系列） 纸币正面 · 来源网页 en.shopofmoney.com",
+  "source": "https://en.shopofmoney.com/catalog/aziya/gonkong/gonkong-50-dollarov-scb-303a-unc/",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2018 系列"
  },
  "HK:100-hsbc": {
   "img": "assets/img/notes/HK-100-hsbc.webp",
-  "credit": "香港 100 纸币正面 · 来源网页 shopofmoney.com",
+  "credit": "香港 汇丰银行 100 港元（2018 系列） 纸币正面 · 来源网页 shopofmoney.com",
   "source": "https://shopofmoney.com/catalog/aziya/gonkong/gonkong-100-dollarov-hsbc-220a/",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "2018 系列"
@@ -555,14 +556,14 @@
  },
  "HK:500-hsbc": {
   "img": "assets/img/notes/HK-500-hsbc.webp",
-  "credit": "香港 500 纸币正面 · 来源网页 bonist-shop.ru",
+  "credit": "香港 汇丰银行 500 港元（2018 系列） 纸币正面 · 来源网页 bonist-shop.ru",
   "source": "https://bonist-shop.ru/banknoty-azii/gonkong/gonkong-500-dollarov-2018-god-hong-kong-500-dollars-2018-year-p-w221-1-unc",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "2018 系列"
  },
  "HK:500-boc": {
   "img": "assets/img/notes/HK-500-boc.webp",
-  "credit": "香港 500 纸币正面 · 来源网页 shopofmoney.com",
+  "credit": "香港 中国银行（香港）500 港元（2018 系列） 纸币正面 · 来源网页 shopofmoney.com",
   "source": "https://shopofmoney.com/catalog/aziya/gonkong/gonkong-500-dollarov-boc/",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "2018 系列"
@@ -576,14 +577,14 @@
  },
  "HK:1000-hsbc": {
   "img": "assets/img/notes/HK-1000-hsbc.webp",
-  "credit": "香港 1,000 纸币正面 · 来源网页 en.shopofmoney.com",
-  "source": "https://en.shopofmoney.com/catalog/aziya/gonkong/gonkong-1000-dollarov-hsbc-216-2016/",
+  "credit": "香港 汇丰银行 1,000 港元（2018 系列）纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/hong-kongb4x1000-dollars2018hsbc",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "2018 系列"
  },
  "HK:1000-boc": {
   "img": "assets/img/notes/HK-1000-boc.webp",
-  "credit": "香港 1,000 纸币正面 · 来源网页 bonist-shop.ru",
+  "credit": "香港 中国银行（香港）1,000 港元（2018 系列） 纸币正面 · 来源网页 bonist-shop.ru",
   "source": "https://bonist-shop.ru/banknoty-mira/banknoty-azii/gonkong/gonkong-1000-dollarov-2018-god-hong-kong-1000-dollars-2018-year-p-w352-unc",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "2018 系列"
