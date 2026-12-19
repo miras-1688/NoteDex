@@ -469,9 +469,10 @@
  },
  "CN:10": {
   "img": "assets/img/notes/CN-10.webp",
-  "credit": "中国 10 纸币正面 · 来源网页 mir-monet.ru",
+  "credit": "中国 10 纸币正面 · 来源网页 www.mir-monet.ru",
   "source": "https://www.mir-monet.ru/store/imperiya-do-1911g/10-yuaney-2019g-kitay-mao-sostoyanie-unc/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2019 年版（第五套）"
  },
  "CN:20": {
   "img": "assets/img/notes/CN-20.webp",
@@ -642,9 +643,10 @@
  },
  "MO:100-bnu": {
   "img": "assets/img/notes/MO-100-bnu.webp",
-  "credit": "澳门 100 纸币正面 · 来源网页 realbanknotes.com",
-  "source": "https://www.realbanknotes.com/banknote/9170-Macau-p53a-100-Patacas-from-1973",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "澳门 100-bnu 纸币正面 · 来源网页 bonist-shop.ru",
+  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-azii/makao/makao-100-pataka-2013-god-macau-100-patacas-2013-year-p-82c-2-unc",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2013 年版"
  },
  "MO:500-bnu": {
   "img": "assets/img/notes/MO-500-bnu.webp",
@@ -1019,9 +1021,10 @@
  },
  "NP:10": {
   "img": "assets/img/notes/NP-10.webp",
-  "credit": "尼泊尔 10 纸币正面 · 来源网页 mir-monet.ru",
-  "source": "https://www.mir-monet.ru/store/nepal-1/10-rupiy-1985g-nepal-gazeli-sostoyanie-unc/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "尼泊尔 10 纸币正面 · 来源网页 bonist-shop.ru",
+  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-azii/nepal/nepal-10-rupij-2017-god-nepal-10-rupee-2017-year-p-77-unc",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2017 年版"
  },
  "NP:20": {
   "img": "assets/img/notes/NP-20.webp",
@@ -1819,9 +1822,10 @@
  },
  "TJ:50": {
   "img": "assets/img/notes/TJ-50.webp",
-  "credit": "塔吉克斯坦 50 纸币正面 · 来源网页 ma-shops.com",
+  "credit": "塔吉克斯坦 50 纸币正面 · 来源网页 www.ma-shops.com",
   "source": "https://www.ma-shops.com/abram/item.php?shopVoucher=ABRAM102020&id=1087&lang=en",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "1999 系列"
  },
  "TJ:100": {
   "img": "assets/img/notes/TJ-100.webp",
@@ -1952,9 +1956,10 @@
  },
  "BA:100": {
   "img": "assets/img/notes/BA-100.webp",
-  "credit": "波斯尼亚和黑塞哥维那 100 纸币正面 · 来源网页 banknotego.ru",
-  "source": "https://banknotego.ru/bosniya-i-gercegovina/banknota-Bocniya-i-Gertsegovina-dvadcat-marak-2019-god-Pick-86c-UNC.html?page=3",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "波黑 100 纸币正面 · 来源网页 bonist-shop.ru",
+  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-evropy/bosniya-i-gercegovina/bosniya-i-gercegovina-100-marok-2019-g-bosnia-and-herzegovina-100-konvertibilnih-maraka-2019-r-86c-unc",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2019 年版"
  },
  "CZ:100": {
   "img": "assets/img/notes/CZ-100.webp",
@@ -1971,8 +1976,9 @@
  "DK:50": {
   "img": "assets/img/notes/DK-50.webp",
   "credit": "丹麦 50 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-evropy/daniya/daniya-50-kron-2009-seriya-a0-denmark-50-kroner-2009-p-65a-unc",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-evropy/daniya/daniya-50-kron-2012-denmark-50-kroner-2012-p-65e-unc",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2009 系列（2012 印）"
  },
  "DK:100": {
   "img": "assets/img/notes/DK-100.webp",
@@ -2125,9 +2131,10 @@
  },
  "NO:50": {
   "img": "assets/img/notes/NO-50.webp",
-  "credit": "挪威 50 纸币正面 · 来源网页 leftovercurrency.com",
-  "source": "https://www.leftovercurrency.com/exchange/norwegian-kroner/current-norwegian-kroner-banknotes/50-norwegian-kroner-banknote-utvaer-lighthouse/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "挪威 50 纸币正面 · 来源网页 bonist-shop.ru",
+  "source": "https://bonist-shop.ru/norvegiya-50-kron-2017-norway-50-kroner-2017-p-53-unc",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2017 年系列"
  },
  "NO:100": {
   "img": "assets/img/notes/NO-100.webp",
@@ -2330,9 +2337,10 @@
  },
  "SE:1000": {
   "img": "assets/img/notes/SE-1000.webp",
-  "credit": "瑞典 1,000 纸币正面 · 来源网页 ebay.com",
-  "source": "https://www.ebay.com/itm/165386519004",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "瑞典 1000 纸币正面 · 来源网页 ma-shops.co.uk",
+  "source": "https://www.ma-shops.co.uk/petersen/item.php?id=2010",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2015 年系列"
  },
  "CH:10": {
   "img": "assets/img/notes/CH-10.webp",
@@ -2501,9 +2509,10 @@
  },
  "AM:50000": {
   "img": "assets/img/notes/AM-50000.webp",
-  "credit": "亚美尼亚 50,000 纸币正面 · 来源网页 ma-shops.com",
+  "credit": "亚美尼亚 50000 纸币正面 · 来源网页 www.ma-shops.com",
   "source": "https://www.ma-shops.com/abram/item.php?id=8177",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "1998–2001 系列"
  },
  "BH:5": {
   "img": "assets/img/notes/BH-5.webp",
@@ -2513,9 +2522,10 @@
  },
  "CZ:1000": {
   "img": "assets/img/notes/CZ-1000.webp",
-  "credit": "捷克 1,000 纸币正面 · 来源网页 bankomat24.uz",
-  "source": "https://bankomat24.uz/journal/500-i-1000-cheshskih-kron-novye-vidy-poddelok",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "捷克 1000 纸币正面 · 来源网页 auction.conros.ru",
+  "source": "https://auction.conros.ru/lot/3989705/1144/1/",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2008 年版"
  },
  "CZ:2000": {
   "img": "assets/img/notes/CZ-2000.webp",
@@ -2610,9 +2620,10 @@
  },
  "IS:1000": {
   "img": "assets/img/notes/IS-1000.webp",
-  "credit": "冰岛 1,000 纸币正面 · 来源网页 ma-shops.com",
+  "credit": "冰岛 1000 纸币正面 · 来源网页 www.ma-shops.com",
   "source": "https://www.ma-shops.com/abram/item.php?id=1569",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行系列"
  },
  "IS:5000": {
   "img": "assets/img/notes/IS-5000.webp",
@@ -2676,9 +2687,10 @@
  },
  "NO:1000": {
   "img": "assets/img/notes/NO-1000.webp",
-  "credit": "挪威 1,000 纸币正面 · 来源网页 ma-shops.com",
-  "source": "https://www.ma-shops.com/abram/item.php?id=4873&curr=USD",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "挪威 1000 纸币正面 · 来源网页 bonist-shop.ru",
+  "source": "https://bonist-shop.ru/norvegiya-1000-kron-2019-norway-1000-kroner-2019-p-w57-unc",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2019 年系列"
  },
  "RS:1000": {
   "img": "assets/img/notes/RS-1000.webp",

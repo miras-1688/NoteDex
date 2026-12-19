@@ -483,9 +483,12 @@
     },
     "CN:10": {
       "url": "https://www.mir-monet.ru/uploadedFiles/eshopimages/big/img_9557_2.jpg",
-      "credit": "中国 10 纸币正面 · 来源网页 mir-monet.ru",
+      "credit": "中国 10 纸币正面 · 来源网页 www.mir-monet.ru",
       "source": "https://www.mir-monet.ru/store/imperiya-do-1911g/10-yuaney-2019g-kitay-mao-sostoyanie-unc/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2019 年版（第五套）",
+      "side": "obverse",
+      "verified": "2026-12-19"
     },
     "CN:20": {
       "url": "https://numizmat.ru/upload/iblock/6ed/ai9ebjofmnbhyssv2suaolm4es2djswu.jpg",
@@ -677,10 +680,13 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "MO:100-bnu": {
-      "url": "https://www.realbanknotes.com/upload/158/Macau_p53a_100_Patacas_f.jpg",
-      "credit": "澳门 100 纸币正面 · 来源网页 realbanknotes.com",
-      "source": "https://www.realbanknotes.com/banknote/9170-Macau-p53a-100-Patacas-from-1973",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://bonist-shop.ru/image/cache/catalog/macao/bonscan_07-27-2021_00043-1280x720.jpg",
+      "credit": "澳门 100-bnu 纸币正面 · 来源网页 bonist-shop.ru",
+      "source": "https://bonist-shop.ru/banknoty-mira/banknoty-azii/makao/makao-100-pataka-2013-god-macau-100-patacas-2013-year-p-82c-2-unc",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2013 年版",
+      "side": "obverse",
+      "verified": "2026-12-19"
     },
     "MO:500-bnu": {
       "url": "https://www.realbanknotes.com/upload/158/Macau_p90C_500_Pataca_2025_f.jpg",
@@ -1064,10 +1070,13 @@
       "verified": "2026-12-18"
     },
     "NP:10": {
-      "url": "https://www.mir-monet.ru/uploadedFiles/eshopimages/big/img_8887_2.jpg",
-      "credit": "尼泊尔 10 纸币正面 · 来源网页 mir-monet.ru",
-      "source": "https://www.mir-monet.ru/store/nepal-1/10-rupiy-1985g-nepal-gazeli-sostoyanie-unc/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://bonist-shop.ru/image/cache/catalog/nepal/bonscan_07-19-2021_00025-1280x720.jpg",
+      "credit": "尼泊尔 10 纸币正面 · 来源网页 bonist-shop.ru",
+      "source": "https://bonist-shop.ru/banknoty-mira/banknoty-azii/nepal/nepal-10-rupij-2017-god-nepal-10-rupee-2017-year-p-77-unc",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2017 年版",
+      "side": "obverse",
+      "verified": "2026-12-19"
     },
     "NP:20": {
       "url": "https://numizmat.ru/upload/iblock/3ff/o47inrcy6hoabaa6ehbn88rle9qy0wc4.jpg",
@@ -1869,9 +1878,12 @@
     },
     "TJ:50": {
       "url": "https://img.ma-shops.com/abram/pic/1087_tad18a-1128.jpg",
-      "credit": "塔吉克斯坦 50 纸币正面 · 来源网页 ma-shops.com",
+      "credit": "塔吉克斯坦 50 纸币正面 · 来源网页 www.ma-shops.com",
       "source": "https://www.ma-shops.com/abram/item.php?shopVoucher=ABRAM102020&id=1087&lang=en",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "1999 系列",
+      "side": "obverse",
+      "verified": "2026-12-19"
     },
     "TJ:100": {
       "url": "https://bonist-shop.ru/image/cache/catalog/Tajikistan/P-27_FP-1167012_02-1280x720.jpg",
@@ -2003,10 +2015,13 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "BA:100": {
-      "url": "https://banknotego.ru/image/cache/catalog/EVROPA%20B/BOSNIYA/p86c2019/banknota-Bocniya-i-Gertsegovina-dvadcat-marak-2019-god-Pick-86c-UNC-800x600.JPG",
-      "credit": "波斯尼亚和黑塞哥维那 100 纸币正面 · 来源网页 banknotego.ru",
-      "source": "https://banknotego.ru/bosniya-i-gercegovina/banknota-Bocniya-i-Gertsegovina-dvadcat-marak-2019-god-Pick-86c-UNC.html?page=3",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://bonist-shop.ru/image/cache/catalog/bosniyaigaercegovina/reciept_09-13-2022_0017-1280x720.jpg",
+      "credit": "波黑 100 纸币正面 · 来源网页 bonist-shop.ru",
+      "source": "https://bonist-shop.ru/banknoty-mira/banknoty-evropy/bosniya-i-gercegovina/bosniya-i-gercegovina-100-marok-2019-g-bosnia-and-herzegovina-100-konvertibilnih-maraka-2019-r-86c-unc",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2019 年版",
+      "side": "obverse",
+      "verified": "2026-12-19"
     },
     "CZ:100": {
       "url": "https://numizmat.ru/upload/resize_cache/iblock/42d/1000_1000_1/cwzv5b59mdg6tvgia5h043sydhid0t3j.jpg",
@@ -2021,10 +2036,13 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "DK:50": {
-      "url": "https://bonist-shop.ru/image/cache/catalog/daniya/P-65a(1)_000198D_A0091D_01-1280x720.jpg",
+      "url": "https://bonist-shop.ru/image/cache/catalog/daniya/P-65e(1)_699752h_A9122H_01-1280x720.jpg",
       "credit": "丹麦 50 纸币正面 · 来源网页 bonist-shop.ru",
-      "source": "https://bonist-shop.ru/banknoty-mira/banknoty-evropy/daniya/daniya-50-kron-2009-seriya-a0-denmark-50-kroner-2009-p-65a-unc",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "source": "https://bonist-shop.ru/banknoty-mira/banknoty-evropy/daniya/daniya-50-kron-2012-denmark-50-kroner-2012-p-65e-unc",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2009 系列（2012 印）",
+      "side": "obverse",
+      "verified": "2026-12-19"
     },
     "DK:100": {
       "url": "https://bonist-shop.ru/image/cache/catalog/daniya/20231217_120247-1280x720.jpg",
@@ -2186,10 +2204,13 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "NO:50": {
-      "url": "https://www.leftovercurrency.com/app/uploads/2018/12/50-norwegian-kroner-banknote-utvaer-lighthouse-reverse-1.jpg",
-      "credit": "挪威 50 纸币正面 · 来源网页 leftovercurrency.com",
-      "source": "https://www.leftovercurrency.com/exchange/norwegian-kroner/current-norwegian-kroner-banknotes/50-norwegian-kroner-banknote-utvaer-lighthouse/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://bonist-shop.ru/image/cache/catalog/norvegiya/P-53_4201124435_02-1280x720.jpg",
+      "credit": "挪威 50 纸币正面 · 来源网页 bonist-shop.ru",
+      "source": "https://bonist-shop.ru/norvegiya-50-kron-2017-norway-50-kroner-2017-p-53-unc",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2017 年系列",
+      "side": "obverse",
+      "verified": "2026-12-19"
     },
     "NO:100": {
       "url": "https://numizmat.ru/upload/iblock/927/ooby5lgc48k060tlj9e76qcq01zhi9l6.jpg",
@@ -2393,10 +2414,13 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "SE:1000": {
-      "url": "https://i.ebayimg.com/images/g/MZIAAOSwg0dcSXb8/s-l1600.jpg",
-      "credit": "瑞典 1,000 纸币正面 · 来源网页 ebay.com",
-      "source": "https://www.ebay.com/itm/165386519004",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://img.ma-shops.co.uk/petersen/pic/2010_sv.1000.jpg",
+      "credit": "瑞典 1000 纸币正面 · 来源网页 ma-shops.co.uk",
+      "source": "https://www.ma-shops.co.uk/petersen/item.php?id=2010",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2015 年系列",
+      "side": "obverse",
+      "verified": "2026-12-19"
     },
     "CH:10": {
       "url": "",
@@ -2583,9 +2607,12 @@
     },
     "AM:50000": {
       "url": "https://img.ma-shops.com/abram/pic/8177_p66-2512.jpg",
-      "credit": "亚美尼亚 50,000 纸币正面 · 来源网页 ma-shops.com",
+      "credit": "亚美尼亚 50000 纸币正面 · 来源网页 www.ma-shops.com",
       "source": "https://www.ma-shops.com/abram/item.php?id=8177",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "1998–2001 系列",
+      "side": "obverse",
+      "verified": "2026-12-19"
     },
     "BH:5": {
       "url": "https://imperial-mag.ru/img/s/L3Nob3BfMy84LzMvMS9pdGVtXzgzMTA4L3Nob3BfcHJvcGVydHlfZmlsZV84MzEwOF84NTg5NS5qcGc/large/5-dinar-2016-bahrejn-avers.jpg?signed=tiGeOS17egZNh7v5SDoD3g&at=1674745257",
@@ -2594,10 +2621,13 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "CZ:1000": {
-      "url": "https://static.tildacdn.one/tild3237-3039-4164-b666-613362373865/Czech-Crowns-notes.jpg",
-      "credit": "捷克 1,000 纸币正面 · 来源网页 bankomat24.uz",
-      "source": "https://bankomat24.uz/journal/500-i-1000-cheshskih-kron-novye-vidy-poddelok",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://auction.conros.ru/img/1144/5326.jpg",
+      "credit": "捷克 1000 纸币正面 · 来源网页 auction.conros.ru",
+      "source": "https://auction.conros.ru/lot/3989705/1144/1/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2008 年版",
+      "side": "obverse",
+      "verified": "2026-12-19"
     },
     "CZ:2000": {
       "url": "https://shopofmoney.com/upload/iblock/b07/b0792f40c22e8d8a7bf37e809ebc8840.jpg",
@@ -2694,9 +2724,12 @@
     },
     "IS:1000": {
       "url": "https://img.ma-shops.com/abram/pic/1569_island_46-1522.jpg",
-      "credit": "冰岛 1,000 纸币正面 · 来源网页 ma-shops.com",
+      "credit": "冰岛 1000 纸币正面 · 来源网页 www.ma-shops.com",
       "source": "https://www.ma-shops.com/abram/item.php?id=1569",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行系列",
+      "side": "obverse",
+      "verified": "2026-12-19"
     },
     "IS:5000": {
       "url": "https://en.shopofmoney.com/upload/iblock/93e/93e440ca80f017b7888cd86d6720f316.jpg",
@@ -2759,10 +2792,13 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "NO:1000": {
-      "url": "https://img.ma-shops.com/abram/pic/4873_a1_norg45a-1798.jpg",
-      "credit": "挪威 1,000 纸币正面 · 来源网页 ma-shops.com",
-      "source": "https://www.ma-shops.com/abram/item.php?id=4873&curr=USD",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://bonist-shop.ru/image/cache/catalog/norvegiya/P-W57_2201316182_01-1280x720.jpg",
+      "credit": "挪威 1000 纸币正面 · 来源网页 bonist-shop.ru",
+      "source": "https://bonist-shop.ru/norvegiya-1000-kron-2019-norway-1000-kroner-2019-p-w57-unc",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2019 年系列",
+      "side": "obverse",
+      "verified": "2026-12-19"
     },
     "RS:1000": {
       "url": "https://numizmat.ru/upload/iblock/de7/ry1e0xq02sh1u21b4v7w0x0132lrasfo.jpg",
