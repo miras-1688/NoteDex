@@ -478,10 +478,13 @@ select {
 .toast {
   position: fixed; left: 50%; bottom: calc(92px + env(safe-area-inset-bottom)); z-index: 95;
   transform: translate(-50%, 10px); opacity: 0; pointer-events: none;
-  background: var(--ink); color: #fff; font-size: 13px; font-weight: 800;
-  padding: 10px 18px; border-radius: 999px; box-shadow: 0 4px 0 rgba(0, 0, 0, .25);
+  background: #fffaf0; color: var(--ink); font-size: 13px; font-weight: 800;
+  font-family: var(--font-title); letter-spacing: .4px;
+  padding: 10px 18px; border: 2.5px solid var(--ink); border-radius: 16px;
+  box-shadow: 0 4px 0 var(--ink);
   max-width: 86vw; text-align: center; transition: opacity .2s, transform .2s;
 }
+.toast::before { content: "✦ "; color: #ff9b3d; }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
 
 /* ── 宽屏 ── */
@@ -618,3 +621,11 @@ img.flag-img { object-fit: cover; background: #fff; display: block; }
 .copy-edit .field { margin-bottom:6px; }
 .copy-edit input { padding:8px 10px; font-size:13px; min-height:38px; }
 .copy-add { display:block; margin:8px 0 2px; border:2px dashed #9db6ee; background:#f4f8ff; color:#3b66c4; font-weight:800; font-size:12.5px; border-radius:999px; padding:6px 14px; cursor:pointer; }
+
+/* ── 品相说明按钮 & 面板 ── */
+.cond-q { display:inline-flex; align-items:center; justify-content:center; width:18px; height:18px; margin-left:5px; padding:0; border:2px solid var(--ink); border-radius:50%; background:var(--sun, #ffd23f); color:var(--ink); font-family: var(--font-num); font-weight: 900; font-size: 11px; line-height: 1; cursor:pointer; box-shadow: 1.5px 1.5px 0 var(--ink); vertical-align: 1px; }
+.cond-q:active { transform: translate(1px, 1px); box-shadow: none; }
+.cond-help { padding-bottom: 8px; }
+.cond-help-row { display:flex; gap:10px; align-items:baseline; padding:8px 2px; border-bottom:2px dashed #e3e6f7; }
+.cond-help-row b { min-width:52px; font-family: var(--font-num); font-weight: 800; font-size: 14px; color: var(--ink); }
+.cond-help-row span { font-size: 13px; font-weight: 700; color: var(--ink-soft); line-height: 1.5; }

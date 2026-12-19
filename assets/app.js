@@ -756,7 +756,7 @@
       '<button class="btn wide ' + (o ? "btn-ghost" : "btn-sun") + '" id="ndToggle">' + (o ? "✓ 已收录 · 点击取出" : "＋ 收进图鉴") + "</button>" +
       (!o ? '<button class="btn btn-wish wide' + (wanted ? " on" : "") + '" id="ndWant">' + (wanted ? "♥ 已在心愿单 · 点击取消" : "♡ 加入心愿单") + "</button>" : "") +
       '<div class="nd-fields"' + (o ? "" : " hidden") + ">" +
-        '<div class="field"><span class="flabel">品相</span><div class="chips" id="condChips">' + condChips + "</div>" + '<button type="button" class="cond-legend" id="condHelp">' + esc(COND_LEGEND) + " › 点这里看详细说明</button></div>" +
+        '<div class="field"><span class="flabel">品相 <button type="button" class="cond-q" id="condHelp" aria-label="品相等级说明" title="品相等级怎么分？点这里">?</button></span><div class="chips" id="condChips">' + condChips + "</div></div>" +
         '<div class="field-row">' +
           '<label class="field"><span class="flabel">到手价（¥）</span><input id="fPrice" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0" value="' + esc(o && o.price !== undefined ? o.price : "") + '"></label>' +
           '<label class="field"><span class="flabel">到手日期</span><input id="fDate" type="date" value="' + esc(o && o.date ? o.date : today()) + '"></label>' +
