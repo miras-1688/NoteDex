@@ -284,7 +284,6 @@ button.stat:focus-visible { outline: 3px solid var(--sky-d, #4f8fd9); outline-of
 .note-card.locked:hover { box-shadow: 0 8px 0 rgba(43, 45, 91, .22); }
 .nc-top { display: flex; justify-content: space-between; align-items: center; gap: 4px; min-height: 19px; margin-bottom: 4px; }
 .nc-no { font-family: var(--font-num); font-weight: 800; font-size: 10.5px; color: var(--ink-soft); white-space: nowrap; }
-.nc-ok { display:inline-block; width:14px; height:14px; line-height:11px; text-align:center; font-size:9px; font-weight:900; color:#fff; background:#2bb673; border:1.5px solid var(--ink); border-radius:50%; vertical-align:1px; margin-left:2px; }
 .nc-no em.nc-era { font-style: normal; margin-left: 5px; color: #8a4a1c; font-weight: 800; letter-spacing: .2px; background: linear-gradient(135deg, #ffe9c9 0%, #ffd59e 100%); border: 1.5px solid #d99654; border-radius: 999px; padding: 0 6px; line-height: 1.55; display: inline-block; }
 .note-card.legacy { background-image: linear-gradient(180deg, #fff8ec 0%, #ffffff 60%); }
 .note-card.legacy .nc-art { border-color: #d99654; }
@@ -524,18 +523,39 @@ img.flag-img { object-fit: cover; background: #fff; display: block; }
 
 
 /* ── 照片卡：按纸币色块配色的动漫卡框 + 真实纸币照片 ── */
+.note-card.owned.has-photo { background: linear-gradient(160deg, #fffdf6 0%, #ffffff 55%, #f6f4ff 100%); }
 .note-card.owned.has-photo .nc-art,
 .nd-art.has-photo {
-  background: #fff;
-  padding: 0;
+  padding: 6px;
+  background-color: var(--art, #5ab8ff);
+  background-image:
+    radial-gradient(circle at 10% 12%, rgba(255, 255, 255, .55) 0 10%, transparent 11%),
+    linear-gradient(135deg, rgba(255, 255, 255, .55) 0%, rgba(255, 255, 255, 0) 38%, rgba(0, 0, 0, .22) 100%);
+  border: 2.5px solid var(--ink);
+  box-shadow: inset 0 0 0 2px #fff, inset 0 0 0 4px rgba(43, 45, 91, .16);
   align-items: stretch; justify-content: stretch;
 }
 .note-card.owned.has-photo .nc-art .note-photo,
 .nd-art.has-photo .note-photo {
-  position: absolute; inset: 0;
-  width: 100%; height: 100%;
+  position: absolute; inset: 6px;
+  width: calc(100% - 12px); height: calc(100% - 12px);
+  border-radius: 9px; border: 2px solid var(--ink);
   object-fit: contain; background: #fff;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, .55);
 }
+.note-card.owned.has-photo .nc-art::before,
+.nd-art.has-photo::before {
+  content: "✦"; position: absolute; z-index: 3; left: 2px; bottom: -2px;
+  font-size: 10px; line-height: 1; color: #fff;
+  text-shadow: 1px 1px 0 var(--ink), -1px -1px 0 var(--ink), 1px -1px 0 var(--ink), -1px 1px 0 var(--ink);
+  pointer-events: none;
+}
+.note-card.owned.has-photo .nc-art::after,
+.nd-art.has-photo::after {
+  content: ""; position: absolute; z-index: 1; inset: 6px; border-radius: 9px; pointer-events: none;
+  background: linear-gradient(118deg, rgba(255, 255, 255, .38) 0%, rgba(255, 255, 255, .10) 15%, rgba(255, 255, 255, 0) 32%);
+}
+.nd-art.has-photo .nc-stamp { top: 4px; right: 4px; z-index: 2; }
 
 /* ── 地区页底部操作 & 批量加照片 ── */
 .cd-actions { display: flex; gap: 10px; }
