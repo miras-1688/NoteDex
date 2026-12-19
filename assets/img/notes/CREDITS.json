@@ -671,9 +671,10 @@
  },
  "TW:100": {
   "img": "assets/img/notes/TW-100.webp",
-  "credit": "台湾 100 纸币正面 · 来源网页 leftovercurrency.com",
-  "source": "https://www.leftovercurrency.com/exchange/new-taiwan-dollars/withdrawn-new-taiwan-dollar-banknotes/100-new-taiwan-dollars-banknote-1964-issue/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "台湾 100 纸币正面 · 来源网页 bonist-shop.ru",
+  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-azii/tajvan/tajvan-100-yuanej-2000-god-taiwan-100-yuan-2000-year-p-1991-unc",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "第五套（2000）"
  },
  "TW:200": {
   "img": "assets/img/notes/TW-200.webp",
@@ -2859,8 +2860,8 @@
  },
  "NZ:100": {
   "img": "assets/img/notes/NZ-100.webp",
-  "credit": "新西兰 100 纸币正面 · 来源网页 ma-shops.com",
-  "source": "https://www.ma-shops.com/abram/item.php?id=5407&lang=en",
+  "credit": "新西兰 100 纸币正面 · 来源网页 bonist-shop.ru",
+  "source": "https://bonist-shop.ru/novaya-zelandiya/novaya-zelandiya-100-dollarov-2016-god-polimer-plastik-new-zealand-100-dollars-2016-polymer-plastic-p-195-unc",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "第七版 Brighter Money（2016）"
  },
@@ -3094,5 +3095,47 @@
   "source": "https://bonist-shop.ru/banknoty-mira/banknoty-ameriki/venesuela/venesuela-100-bolivarov-2017-goda-venezuela-100-bolivares-2017-p-100a-unc",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "强势玻利瓦尔（2008–2018）"
+ },
+ "NZ:50": {
+  "img": "assets/img/notes/NZ-50.webp",
+  "credit": "新西兰 50 纸币正面 · 来源网页 bonist-shop.ru",
+  "source": "https://bonist-shop.ru/novaya-zelandiya/novaya-zelandiya-50-dollarov-2016-god-polimer-plastik-new-zealand-50-dollars-2016-polymer-plastic-p-194-unc",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "第七版 Brighter Money（2016）"
+ },
+ "ZA:10": {
+  "img": "assets/img/notes/ZA-10.webp",
+  "credit": "南非 10 兰特 纸币正面 · 来源网页 bonist-shop.ru",
+  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/yuar/yuar-10-rend-2018-goda-south-africa-10-rand-2018-p-143-unc",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "Madiba 系列（2018）"
+ },
+ "ZA:20": {
+  "img": "assets/img/notes/ZA-20.webp",
+  "credit": "南非 20 兰特 纸币正面 · 来源网页 bonist-shop.ru",
+  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/yuar/yuar-20-rend-2018-goda-south-africa-20-rand-2018-p-144-unc",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "Madiba 系列（2018）"
+ },
+ "ZA:50": {
+  "img": "assets/img/notes/ZA-50.webp",
+  "credit": "南非 50 兰特 纸币正面 · 来源网页 bonist-shop.ru",
+  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/yuar/yuar-50-rend-2018-goda-south-africa-50-rand-2018-p-145-unc",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "Madiba 系列（2018）"
+ },
+ "ZA:100": {
+  "img": "assets/img/notes/ZA-100.webp",
+  "credit": "南非 100 兰特 纸币正面 · 来源网页 bonist-shop.ru",
+  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/yuar/yuar-100-rend-2018-goda-south-africa-100-rand-2018-p-146-unc",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "Madiba 系列（2018）"
+ },
+ "ZA:200": {
+  "img": "assets/img/notes/ZA-200.webp",
+  "credit": "南非 200 兰特 纸币正面 · 来源网页 bonist-shop.ru",
+  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/yuar/yuar-200-rend-2018-goda-south-africa-200-rand-2018-p-147-unc",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "Madiba 系列（2018）"
  }
 }

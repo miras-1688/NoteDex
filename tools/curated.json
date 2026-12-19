@@ -1318,5 +1318,99 @@
     "era": "2008–2018"
    }
   ]
+ },
+ {
+  "id": "NZ",
+  "name": "新西兰",
+  "en": "NEW ZEALAND",
+  "cur": "新西兰元",
+  "code": "NZD",
+  "symbol": "$",
+  "tint": "#dfb13e",
+  "note": "5 个面额 · 第七版「Brighter Money」聚合物钞（2015–2016）· 内置真实照片（正面）",
+  "notes": [
+   {
+    "id": "5",
+    "value": 5,
+    "label": "5",
+    "mat": "聚合物",
+    "color": "#e08a3c"
+   },
+   {
+    "id": "10",
+    "value": 10,
+    "label": "10",
+    "mat": "聚合物",
+    "color": "#3f7ab8"
+   },
+   {
+    "id": "20",
+    "value": 20,
+    "label": "20",
+    "mat": "聚合物",
+    "color": "#4a9a4a"
+   },
+   {
+    "id": "50",
+    "value": 50,
+    "label": "50",
+    "mat": "聚合物",
+    "color": "#7a4fa8"
+   },
+   {
+    "id": "100",
+    "value": 100,
+    "label": "100",
+    "mat": "聚合物",
+    "color": "#c04a4a"
+   }
+  ]
+ },
+ {
+  "id": "ZA",
+  "name": "南非",
+  "en": "SOUTH AFRICA",
+  "cur": "南非兰特",
+  "code": "ZAR",
+  "symbol": "R",
+  "tint": "#3edfd7",
+  "note": "5 个面额 · 2018 年「Madiba」系列（曼德拉诞辰百年）· 内置真实照片（正面）",
+  "notes": [
+   {
+    "id": "10",
+    "value": 10,
+    "label": "10",
+    "mat": "纸",
+    "color": "#4a9a5a"
+   },
+   {
+    "id": "20",
+    "value": 20,
+    "label": "20",
+    "mat": "纸",
+    "color": "#b08a4a"
+   },
+   {
+    "id": "50",
+    "value": 50,
+    "label": "50",
+    "mat": "纸",
+    "color": "#c05a4a"
+   },
+   {
+    "id": "100",
+    "value": 100,
+    "label": "100",
+    "mat": "纸",
+    "color": "#4a7ab0"
+   },
+   {
+    "id": "200",
+    "value": 200,
+    "label": "200",
+    "mat": "纸",
+    "color": "#d0863c"
+   }
+  ]
  }
 ]
