@@ -505,9 +505,8 @@
     }
     var lenCls = String(n.label).length >= 6 ? " sm" : "";
     return '<div class="note-card ' + cls + (photo ? " has-photo" : "") + (n.legacy ? " legacy" : "") + '" role="button" tabindex="0" data-key="' + esc(n.key) + '" data-note="' + esc(n.id) + '" style="--art:' + esc(n.color || "#6f8fa8") + '">' +
-      '<div class="nc-top"><span class="nc-no">No.' + pad2(j + 1) + (n.legacy ? '<em class="nc-era">✦ ' + esc(eraText(n)) + "</em>" : "") + "</span><span class=\"nc-tags\">" + tags + "</span></div>" +
+      '<div class="nc-top"><span class="nc-no">No.' + pad2(j + 1) + (o ? ' <span class="nc-ok">✓</span>' : '') + (n.legacy ? '<em class="nc-era">✦ ' + esc(eraText(n)) + "</em>" : "") + "</span><span class=\"nc-tags\">" + tags + "</span></div>" +
       '<div class="nc-art' + (photo ? " has-photo" : "") + '">' + artHtml(c, n, o) +
-        (o ? '<span class="nc-stamp">✓</span>' : (wanted ? '<span class="nc-want">♥</span>' : "")) +
       "</div>" +
       '<div class="nc-foot">' +
         '<span class="nc-name">' + esc(n.label) + " " + esc(c.symbol || "") + (n.issuer ? ' <em>· ' + esc(n.issuer) + "</em>" : "") + "</span>" +
@@ -738,7 +737,7 @@
         '<button class="icon-btn js-close" aria-label="关闭">✕</button>' +
       "</div>" +
       '<div class="nd-detail">' +
-        '<div class="nd-art' + (photo ? " has-photo zoomable" : "") + '" id="ndArt" style="--art:' + esc(o ? (n.color || "#6f8fa8") : "#dfe6fa") + '">' + artHtml(c, n, o) + (o ? '<span class="nc-stamp">✓</span>' : "") + "</div>" +
+        '<div class="nd-art' + (photo ? " has-photo zoomable" : "") + '" id="ndArt" style="--art:' + esc(o ? (n.color || "#6f8fa8") : "#dfe6fa") + '">' + artHtml(c, n, o) + "</div>" +
         '<div class="nd-meta">' +
           '<div class="nd-name">' + esc(c.name) + " " + esc(n.label) + " " + esc(c.symbol || "") + "</div>" +
           '<div class="nd-tags">' +
