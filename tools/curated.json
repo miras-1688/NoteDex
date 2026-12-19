@@ -1412,5 +1412,153 @@
     "color": "#d0863c"
    }
   ]
+ },
+ {
+  "id": "EG",
+  "name": "埃及",
+  "en": "EGYPT",
+  "cur": "埃及镑",
+  "code": "EGP",
+  "symbol": "£",
+  "tint": "#3edfa7",
+  "note": "7 个面额 · 2015–2023 新版系列（含 2022 聚合物 10 镑、2023 聚合物 20 镑）· 内置真实照片（正面）",
+  "notes": [
+   {
+    "id": "1",
+    "value": 1,
+    "label": "1",
+    "mat": "纸",
+    "color": "#b8986a"
+   },
+   {
+    "id": "5",
+    "value": 5,
+    "label": "5",
+    "mat": "纸",
+    "color": "#6a9aa8"
+   },
+   {
+    "id": "10",
+    "value": 10,
+    "label": "10",
+    "mat": "聚合物",
+    "color": "#d98a5a"
+   },
+   {
+    "id": "20",
+    "value": 20,
+    "label": "20",
+    "mat": "纸",
+    "color": "#b08a5a"
+   },
+   {
+    "id": "50",
+    "value": 50,
+    "label": "50",
+    "mat": "纸",
+    "color": "#8a8ab0"
+   },
+   {
+    "id": "100",
+    "value": 100,
+    "label": "100",
+    "mat": "纸",
+    "color": "#5ab0a0"
+   },
+   {
+    "id": "200",
+    "value": 200,
+    "label": "200",
+    "mat": "纸",
+    "color": "#8a6ab0"
+   }
+  ]
+ },
+ {
+  "id": "MA",
+  "name": "摩洛哥",
+  "en": "MOROCCO",
+  "cur": "摩洛哥迪拉姆",
+  "code": "MAD",
+  "symbol": "د.م.",
+  "tint": "#dfd23e",
+  "note": "4 个面额 · 2012–2019 系列（穆罕默德六世像）· 内置真实照片（正面）",
+  "notes": [
+   {
+    "id": "20",
+    "value": 20,
+    "label": "20",
+    "mat": "纸",
+    "color": "#8a6aa8"
+   },
+   {
+    "id": "50",
+    "value": 50,
+    "label": "50",
+    "mat": "纸",
+    "color": "#6aa86a"
+   },
+   {
+    "id": "100",
+    "value": 100,
+    "label": "100",
+    "mat": "纸",
+    "color": "#c07a4a"
+   },
+   {
+    "id": "200",
+    "value": 200,
+    "label": "200",
+    "mat": "纸",
+    "color": "#4a7ab8"
+   }
+  ]
+ },
+ {
+  "id": "KE",
+  "name": "肯尼亚",
+  "en": "KENYA",
+  "cur": "肯尼亚先令",
+  "code": "KES",
+  "symbol": "Sh",
+  "tint": "#583edf",
+  "note": "5 个面额 · 2019 年新版系列 · 内置真实照片（正面）",
+  "notes": [
+   {
+    "id": "50",
+    "value": 50,
+    "label": "50",
+    "mat": "纸",
+    "color": "#c05a6a"
+   },
+   {
+    "id": "100",
+    "value": 100,
+    "label": "100",
+    "mat": "纸",
+    "color": "#7a5aa8"
+   },
+   {
+    "id": "200",
+    "value": 200,
+    "label": "200",
+    "mat": "纸",
+    "color": "#4a7ab0"
+   },
+   {
+    "id": "500",
+    "value": 500,
+    "label": "500",
+    "mat": "纸",
+    "color": "#4a9a6a"
+   },
+   {
+    "id": "1000",
+    "value": 1000,
+    "label": "1,000",
+    "mat": "纸",
+    "color": "#b07a4a"
+   }
+  ]
  }
 ]

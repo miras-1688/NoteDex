@@ -419,10 +419,13 @@
       "verified": "2026-12-18"
     },
     "SG:1000": {
-      "url": "https://coinsbolhov.ru/upload/cache_images/registered/89/90/899039/899039_1632_797.jpg",
-      "credit": "新加坡 1,000 纸币正面 · 来源网页 coinsbolhov.ru",
-      "source": "https://coinsbolhov.ru/catalog/kopii/kopii-banknot/kopii-inostrannyh-banknot/0007_85254_suvenirnaya_banknota_1000_dollarov_singapur/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.leftovercurrency.com/app/uploads/2015/11/1000-singapore-dollars-banknote-president-encik-yusof-bin-ishak.jpg",
+      "credit": "新加坡 1000 纸币正面 · 来源网页 leftovercurrency.com",
+      "source": "https://www.leftovercurrency.com/exchange/singapore-dollars/current-singapore-dollar-banknotes/1000-singapore-dollars-banknote-president-encik-yusof-bin-ishak/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "肖像系列（第四版）",
+      "side": "obverse",
+      "verified": "2026-12-19"
     },
     "BN:1": {
       "url": "https://img.ma-shops.com/schmuckstube/pic/3709_img_20180319_0001.jpg",
@@ -1973,10 +1976,13 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "BY:500": {
-      "url": "https://static.auction.ru/offer_images/2015/11/29/11/big/Y/Yqa1WuWYQHa/belorussija_500_rublej_2000_goda_unc.jpg",
-      "credit": "白俄罗斯 500 纸币正面 · 来源网页 auction.ru",
-      "source": "https://auction.ru/offer/belorussija_500_rublej_2000_goda_unc-i20583480312583.html",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://static.anumis.ru/global/images/photos/0294/huge/2767175.jpg",
+      "credit": "白俄罗斯 500 卢布 纸币正面 · 来源网页 anumis.ru",
+      "source": "https://www.anumis.ru/auc294/id1360713/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2016 年新版（第三版卢布）",
+      "side": "obverse",
+      "verified": "2026-12-19"
     },
     "BA:10": {
       "url": "https://bonist-shop.ru/image/cache/catalog/bosniyaigaercegovina/img400-1280x720.jpg",
@@ -2282,10 +2288,13 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "RU:5": {
-      "url": "https://img.ma-shops.com/cdma/pic/b2ffe87ff696525ca4782366bf86bc99.jpg",
-      "credit": "俄罗斯 5 纸币正面 · 来源网页 ma-shops.com",
-      "source": "https://www.ma-shops.com/cdma/item.php?id=81093",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://cdn.insales-shop.ru/images/products/1/6086/807819206/1.jpg",
+      "credit": "俄罗斯 5 纸币正面 · 来源网页 banknotnik.ru",
+      "source": "https://banknotnik.ru/product/5-rubley-1997-banknota-unc-press-krasivyy-nomer-777",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "1997 年系列",
+      "side": "obverse",
+      "verified": "2026-12-19"
     },
     "RU:10": {
       "url": "https://imperial-mag.ru/img/s/L3Nob3BfMy8xLzAvMC9pdGVtXzEwMDIzOC9zaG9wX3Byb3BlcnR5X2ZpbGVfMTAwMjM4XzExNzQ4MS5qcGc/original/banknota-10-rublej-1997-bez-modifikaczii-avers.jpg?signed=DLsHWyzIRSzNIykJO-uyYw&at=1778681738",
@@ -3319,6 +3328,150 @@
       "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/yuar/yuar-200-rend-2018-goda-south-africa-200-rand-2018-p-147-unc",
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "Madiba 系列（2018）",
+      "side": "obverse",
+      "verified": "2026-12-19"
+    },
+    "EG:1": {
+      "url": "https://bonist-shop.ru/image/cache/catalog/Egypet/reciept_02-10-2022_0039-1280x720.jpg",
+      "credit": "埃及 1 纸币正面 · 来源网页 bonist-shop.ru",
+      "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/egipet/egipet-1-funt-2016-egypt-1-pound-2016-p-71-unc",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2015–2022 新版",
+      "side": "obverse",
+      "verified": "2026-12-19"
+    },
+    "EG:5": {
+      "url": "https://bonist-shop.ru/image/cache/catalog/Egypet/reciept_02-10-2022_0043-1280x720.jpg",
+      "credit": "埃及 5 纸币正面 · 来源网页 bonist-shop.ru",
+      "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/egipet/egipet-5-funtov-2015-egypt-5-pounds-2015-p-72a-1-unc",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2015–2022 新版",
+      "side": "obverse",
+      "verified": "2026-12-19"
+    },
+    "EG:10": {
+      "url": "https://bonist-shop.ru/image/cache/catalog/Egypet/reciept_09-13-2022_0023-1280x720.jpg",
+      "credit": "埃及 10 纸币正面 · 来源网页 bonist-shop.ru",
+      "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/egipet/egipet-10-funtov-2022-god-polimer-egypt-10-pounds-2022-polymer-p-w81-unc",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2015–2022 新版",
+      "side": "obverse",
+      "verified": "2026-12-19"
+    },
+    "EG:50": {
+      "url": "https://bonist-shop.ru/image/cache/catalog/Egypet/dop/_08-31-2023_bonscan00001-1280x720.jpg",
+      "credit": "埃及 50 纸币正面 · 来源网页 bonist-shop.ru",
+      "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/egipet/egipet-50-funtov-2016-2-15-egypt-50-pounds-2016-2-15-p-75a-d-unc",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2015–2022 新版",
+      "side": "obverse",
+      "verified": "2026-12-19"
+    },
+    "EG:100": {
+      "url": "https://bonist-shop.ru/image/cache/catalog/Egypet/reciept_02-10-2022_0055-1280x720.jpg",
+      "credit": "埃及 100 纸币正面 · 来源网页 bonist-shop.ru",
+      "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/egipet/egipet-100-funtov-2016-2021-god-egypt-100-pounds-2016-2021-p-76a-1-unc",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2015–2022 新版",
+      "side": "obverse",
+      "verified": "2026-12-19"
+    },
+    "EG:200": {
+      "url": "https://bonist-shop.ru/image/cache/catalog/Egypet/reciept_02-10-2022_0057-1280x720.jpg",
+      "credit": "埃及 200 纸币正面 · 来源网页 bonist-shop.ru",
+      "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/egipet/egipet-200-funtov-2013-2020-god-egypt-200-pounds-2013-2020-p-77a-unc",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2015–2022 新版",
+      "side": "obverse",
+      "verified": "2026-12-19"
+    },
+    "MA:20": {
+      "url": "https://bonist-shop.ru/image/cache/catalog/morokko/P-W78_20_810851_01-1280x720.jpg",
+      "credit": "摩洛哥 20 纸币正面 · 来源网页 bonist-shop.ru",
+      "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/marokko/marokko-20-dirham-2019-morocco-20-dirhams-2019-p-w78-unc",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2012–2019 系列",
+      "side": "obverse",
+      "verified": "2026-12-19"
+    },
+    "MA:50": {
+      "url": "https://bonist-shop.ru/image/cache/catalog/morokko/IMG_20230907_155142-1280x720.jpg",
+      "credit": "摩洛哥 50 纸币正面 · 来源网页 bonist-shop.ru",
+      "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/marokko/marokko-50-dirham-2012-morocco-50-dirhams-2012-p-75-unc",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2012–2019 系列",
+      "side": "obverse",
+      "verified": "2026-12-19"
+    },
+    "MA:100": {
+      "url": "https://bonist-shop.ru/image/cache/catalog/morokko/IMG_20230907_155238-1280x720.jpg",
+      "credit": "摩洛哥 100 纸币正面 · 来源网页 bonist-shop.ru",
+      "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/marokko/marokko-100-dirham-2012-morocco-100-dirhams-2012-p-76-unc",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2012–2019 系列",
+      "side": "obverse",
+      "verified": "2026-12-19"
+    },
+    "MA:200": {
+      "url": "https://bonist-shop.ru/image/cache/catalog/morokko/IMG_20230907_155342-1280x720.jpg",
+      "credit": "摩洛哥 200 纸币正面 · 来源网页 bonist-shop.ru",
+      "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/marokko/marokko-200-dirham-2013-morocco-200-dirhams-2013-p-77-unc",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2012–2019 系列",
+      "side": "obverse",
+      "verified": "2026-12-19"
+    },
+    "KE:50": {
+      "url": "https://bonist-shop.ru/image/cache/catalog/Kenya/bonscan_10-20-2023_0043-1280x720.jpg",
+      "credit": "肯尼亚 50 纸币正面 · 来源网页 bonist-shop.ru",
+      "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/keniya/keniya-50-shillingov-2019-god-kenya-50-shillings-2019-p-w52-unc",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2019 新版",
+      "side": "obverse",
+      "verified": "2026-12-19"
+    },
+    "KE:100": {
+      "url": "https://bonist-shop.ru/image/cache/catalog/Kenya/bonscan_10-20-2023_0003-1280x720.jpg",
+      "credit": "肯尼亚 100 纸币正面 · 来源网页 bonist-shop.ru",
+      "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/keniya/keniya-100-shillingov-2019-god-kenya-100-shillings-2019-p-w53-unc",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2019 新版",
+      "side": "obverse",
+      "verified": "2026-12-19"
+    },
+    "KE:200": {
+      "url": "https://bonist-shop.ru/image/cache/catalog/Kenya/bonscan_10-20-2023_0023-1280x720.jpg",
+      "credit": "肯尼亚 200 纸币正面 · 来源网页 bonist-shop.ru",
+      "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/keniya/keniya-200-shillingov-2019-god-kenya-200-shillings-2019-p-w54a-unc",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2019 新版",
+      "side": "obverse",
+      "verified": "2026-12-19"
+    },
+    "KE:500": {
+      "url": "https://bonist-shop.ru/image/cache/catalog/Kenya/bonscan_10-20-2023_0049-1280x720.jpg",
+      "credit": "肯尼亚 500 纸币正面 · 来源网页 bonist-shop.ru",
+      "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/keniya/keniya-500-shillingov-2019-god-kenya-500-shillings-2019-p-w55a-unc",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2019 新版",
+      "side": "obverse",
+      "verified": "2026-12-19"
+    },
+    "KE:1000": {
+      "url": "https://bonist-shop.ru/image/cache/catalog/Kenya/bonscan_10-20-2023_0005-1280x720.jpg",
+      "credit": "肯尼亚 1000 纸币正面 · 来源网页 bonist-shop.ru",
+      "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/keniya/keniya-1000-shillingov-2019-god-kenya-1000-shillings-2019-g-p-w56-unc",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2019 新版",
+      "side": "obverse",
+      "verified": "2026-12-19"
+    },
+    "EG:20": {
+      "url": "https://static.kladokop.ru/cache/img/a3/1c/a31c097093fd006722dfe9322c5a27e4_rightxbottom.jpg",
+      "credit": "埃及 20 纸币正面 · 来源网页 kladokop.ru",
+      "source": "https://www.kladokop.ru/bonistika/banknoty-stran-afriki/20-funtov-2023-goda-pick-w82-egipet-press-8hx1/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2023 聚合物新版",
       "side": "obverse",
       "verified": "2026-12-19"
     }

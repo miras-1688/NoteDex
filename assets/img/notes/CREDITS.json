@@ -408,9 +408,10 @@
  },
  "SG:1000": {
   "img": "assets/img/notes/SG-1000.webp",
-  "credit": "新加坡 1,000 纸币正面 · 来源网页 coinsbolhov.ru",
-  "source": "https://coinsbolhov.ru/catalog/kopii/kopii-banknot/kopii-inostrannyh-banknot/0007_85254_suvenirnaya_banknota_1000_dollarov_singapur/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "新加坡 1000 纸币正面 · 来源网页 leftovercurrency.com",
+  "source": "https://www.leftovercurrency.com/exchange/singapore-dollars/current-singapore-dollar-banknotes/1000-singapore-dollars-banknote-president-encik-yusof-bin-ishak/",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "肖像系列（第四版）"
  },
  "BN:1": {
   "img": "assets/img/notes/BN-1.webp",
@@ -1926,9 +1927,10 @@
  },
  "BY:500": {
   "img": "assets/img/notes/BY-500.webp",
-  "credit": "白俄罗斯 500 纸币正面 · 来源网页 auction.ru",
-  "source": "https://auction.ru/offer/belorussija_500_rublej_2000_goda_unc-i20583480312583.html",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "白俄罗斯 500 卢布 纸币正面 · 来源网页 anumis.ru",
+  "source": "https://www.anumis.ru/auc294/id1360713/",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2016 年新版（第三版卢布）"
  },
  "BA:10": {
   "img": "assets/img/notes/BA-10.webp",
@@ -2225,9 +2227,10 @@
  },
  "RU:5": {
   "img": "assets/img/notes/RU-5.webp",
-  "credit": "俄罗斯 5 纸币正面 · 来源网页 ma-shops.com",
-  "source": "https://www.ma-shops.com/cdma/item.php?id=81093",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "俄罗斯 5 纸币正面 · 来源网页 banknotnik.ru",
+  "source": "https://banknotnik.ru/product/5-rubley-1997-banknota-unc-press-krasivyy-nomer-777",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "1997 年系列"
  },
  "RU:10": {
   "img": "assets/img/notes/RU-10.webp",
@@ -3137,5 +3140,117 @@
   "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/yuar/yuar-200-rend-2018-goda-south-africa-200-rand-2018-p-147-unc",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "Madiba 系列（2018）"
+ },
+ "EG:1": {
+  "img": "assets/img/notes/EG-1.webp",
+  "credit": "埃及 1 纸币正面 · 来源网页 bonist-shop.ru",
+  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/egipet/egipet-1-funt-2016-egypt-1-pound-2016-p-71-unc",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2015–2022 新版"
+ },
+ "EG:5": {
+  "img": "assets/img/notes/EG-5.webp",
+  "credit": "埃及 5 纸币正面 · 来源网页 bonist-shop.ru",
+  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/egipet/egipet-5-funtov-2015-egypt-5-pounds-2015-p-72a-1-unc",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2015–2022 新版"
+ },
+ "EG:10": {
+  "img": "assets/img/notes/EG-10.webp",
+  "credit": "埃及 10 纸币正面 · 来源网页 bonist-shop.ru",
+  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/egipet/egipet-10-funtov-2022-god-polimer-egypt-10-pounds-2022-polymer-p-w81-unc",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2015–2022 新版"
+ },
+ "EG:50": {
+  "img": "assets/img/notes/EG-50.webp",
+  "credit": "埃及 50 纸币正面 · 来源网页 bonist-shop.ru",
+  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/egipet/egipet-50-funtov-2016-2-15-egypt-50-pounds-2016-2-15-p-75a-d-unc",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2015–2022 新版"
+ },
+ "EG:100": {
+  "img": "assets/img/notes/EG-100.webp",
+  "credit": "埃及 100 纸币正面 · 来源网页 bonist-shop.ru",
+  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/egipet/egipet-100-funtov-2016-2021-god-egypt-100-pounds-2016-2021-p-76a-1-unc",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2015–2022 新版"
+ },
+ "EG:200": {
+  "img": "assets/img/notes/EG-200.webp",
+  "credit": "埃及 200 纸币正面 · 来源网页 bonist-shop.ru",
+  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/egipet/egipet-200-funtov-2013-2020-god-egypt-200-pounds-2013-2020-p-77a-unc",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2015–2022 新版"
+ },
+ "MA:20": {
+  "img": "assets/img/notes/MA-20.webp",
+  "credit": "摩洛哥 20 纸币正面 · 来源网页 bonist-shop.ru",
+  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/marokko/marokko-20-dirham-2019-morocco-20-dirhams-2019-p-w78-unc",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2012–2019 系列"
+ },
+ "MA:50": {
+  "img": "assets/img/notes/MA-50.webp",
+  "credit": "摩洛哥 50 纸币正面 · 来源网页 bonist-shop.ru",
+  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/marokko/marokko-50-dirham-2012-morocco-50-dirhams-2012-p-75-unc",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2012–2019 系列"
+ },
+ "MA:100": {
+  "img": "assets/img/notes/MA-100.webp",
+  "credit": "摩洛哥 100 纸币正面 · 来源网页 bonist-shop.ru",
+  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/marokko/marokko-100-dirham-2012-morocco-100-dirhams-2012-p-76-unc",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2012–2019 系列"
+ },
+ "MA:200": {
+  "img": "assets/img/notes/MA-200.webp",
+  "credit": "摩洛哥 200 纸币正面 · 来源网页 bonist-shop.ru",
+  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/marokko/marokko-200-dirham-2013-morocco-200-dirhams-2013-p-77-unc",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2012–2019 系列"
+ },
+ "KE:50": {
+  "img": "assets/img/notes/KE-50.webp",
+  "credit": "肯尼亚 50 纸币正面 · 来源网页 bonist-shop.ru",
+  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/keniya/keniya-50-shillingov-2019-god-kenya-50-shillings-2019-p-w52-unc",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2019 新版"
+ },
+ "KE:100": {
+  "img": "assets/img/notes/KE-100.webp",
+  "credit": "肯尼亚 100 纸币正面 · 来源网页 bonist-shop.ru",
+  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/keniya/keniya-100-shillingov-2019-god-kenya-100-shillings-2019-p-w53-unc",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2019 新版"
+ },
+ "KE:200": {
+  "img": "assets/img/notes/KE-200.webp",
+  "credit": "肯尼亚 200 纸币正面 · 来源网页 bonist-shop.ru",
+  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/keniya/keniya-200-shillingov-2019-god-kenya-200-shillings-2019-p-w54a-unc",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2019 新版"
+ },
+ "KE:500": {
+  "img": "assets/img/notes/KE-500.webp",
+  "credit": "肯尼亚 500 纸币正面 · 来源网页 bonist-shop.ru",
+  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/keniya/keniya-500-shillingov-2019-god-kenya-500-shillings-2019-p-w55a-unc",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2019 新版"
+ },
+ "KE:1000": {
+  "img": "assets/img/notes/KE-1000.webp",
+  "credit": "肯尼亚 1000 纸币正面 · 来源网页 bonist-shop.ru",
+  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/keniya/keniya-1000-shillingov-2019-god-kenya-1000-shillings-2019-g-p-w56-unc",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2019 新版"
+ },
+ "EG:20": {
+  "img": "assets/img/notes/EG-20.webp",
+  "credit": "埃及 20 纸币正面 · 来源网页 kladokop.ru",
+  "source": "https://www.kladokop.ru/bonistika/banknoty-stran-afriki/20-funtov-2023-goda-pick-w82-egipet-press-8hx1/",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2023 聚合物新版"
  }
 }
