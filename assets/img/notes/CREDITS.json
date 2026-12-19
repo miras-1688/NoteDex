@@ -550,9 +550,10 @@
  },
  "HK:100-sc": {
   "img": "assets/img/notes/HK-100-sc.webp",
-  "credit": "香港 100 纸币正面 · 来源网页 numiscollection.com",
-  "source": "https://www.numiscollection.com/hong-kong-100-dollars-standard-chartered-bank-opera-2018-2019-unc-a57455-en.html",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "香港 渣打银行 100 港元（2018 系列）纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/hong-kongb425apnl100-dollars2020scb",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2018 系列"
  },
  "HK:500-hsbc": {
   "img": "assets/img/notes/HK-500-hsbc.webp",
@@ -591,8 +592,8 @@
  },
  "HK:1000-sc": {
   "img": "assets/img/notes/HK-1000-sc.webp",
-  "credit": "香港 1,000 纸币正面 · 来源网页 ma-shops.com",
-  "source": "https://www.ma-shops.com/numiscollection/item.php?id=200028107",
+  "credit": "香港 渣打银行 1,000 港元（2018 系列）纸币正面 · 来源网页 ma-shops.co.uk",
+  "source": "https://www.ma-shops.co.uk/numiscollection/item.php?id=200028107",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "2018 系列"
  },
@@ -3315,5 +3316,12 @@
   "source": "",
   "license": "作者自摄",
   "series": "纪念钞 2016"
+ },
+ "US:2-gold": {
+  "img": "assets/img/notes/US-2-gold.webp",
+  "credit": "美国 2 美元金箔纪念版（非流通工艺品）正面 · 作者自摄",
+  "source": "",
+  "license": "作者自摄",
+  "series": "金箔纪念版（工艺纪念品）"
  }
 }

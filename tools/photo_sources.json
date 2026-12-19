@@ -585,10 +585,13 @@
       "verified": "2026-12-21"
     },
     "HK:100-sc": {
-      "url": "https://www.numiscollection.com/upload/image/hong-kong-100-dollars--standard-chartered-bank---opera---2018---2019----unc-p-image-181453-grande.jpg",
-      "credit": "香港 100 纸币正面 · 来源网页 numiscollection.com",
-      "source": "https://www.numiscollection.com/hong-kong-100-dollars-standard-chartered-bank-opera-2018-2019-unc-a57455-en.html",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.ebanknoteshop.com/content/images/thumbs/0010007_hong-kongp304bb425bpnl100-dollars2020scb.jpeg",
+      "credit": "香港 渣打银行 100 港元（2018 系列）纸币正面 · 来源网页 ebanknoteshop.com",
+      "source": "https://www.ebanknoteshop.com/hong-kongb425apnl100-dollars2020scb",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2018 系列",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "HK:500-hsbc": {
       "url": "https://bonist-shop.ru/image/cache/catalog/honkong/bonscan_07-20-2021_00023-1280x720.jpg",
@@ -636,13 +639,13 @@
       "verified": "2026-12-21"
     },
     "HK:1000-sc": {
-      "url": "https://img.ma-shops.com/numiscollection/pic/rxc_1389151493_ncb3442-1000-dollars-standard-charte_3823324028.jpg",
-      "credit": "香港 1,000 纸币正面 · 来源网页 ma-shops.com",
-      "source": "https://www.ma-shops.com/numiscollection/item.php?id=200028107",
+      "url": "https://img.ma-shops.co.uk/numiscollection/pic/rxc_1892644373_ncb3442-1000-dollars-standard-charte_3823324028.jpg",
+      "credit": "香港 渣打银行 1,000 港元（2018 系列）纸币正面 · 来源网页 ma-shops.co.uk",
+      "source": "https://www.ma-shops.co.uk/numiscollection/item.php?id=200028107",
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "2018 系列",
       "side": "obverse",
-      "verified": "2026-12-18"
+      "verified": "2026-12-21"
     },
     "MO:10-bnu": {
       "url": "https://numizmat.ru/upload/iblock/c3b/7lqumoi0z2c0y6ou2d0fw5ekr236mr74.jpg",
@@ -3605,6 +3608,15 @@
       "source": "",
       "license": "作者自摄",
       "series": "纪念钞 2016",
+      "side": "obverse",
+      "verified": "2026-12-21"
+    },
+    "US:2-gold": {
+      "url": "",
+      "credit": "美国 2 美元金箔纪念版（非流通工艺品）正面 · 作者自摄",
+      "source": "",
+      "license": "作者自摄",
+      "series": "金箔纪念版（工艺纪念品）",
       "side": "obverse",
       "verified": "2026-12-21"
     }
