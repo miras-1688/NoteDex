@@ -14,8 +14,11 @@
   <img src="docs/cartoon/regions.svg" height="60" alt="€ 152 个国家 / 地区">
   <img src="docs/cartoon/denominations.svg" height="60" alt="$ 964 个纸币面额">
   <img src="docs/cartoon/photos.svg" height="60" alt="¥ 595 张真钞照片">
+  <img src="docs/cartoon/current.svg" height="60" alt="₩ 936 个现行流通面额"><br>
+  <img src="docs/cartoon/covered.svg" height="60" alt="₹ 89 个地区有真钞照片">
   <img src="docs/cartoon/pwa.svg" height="60" alt="£ PWA 离线可用">
   <img src="docs/cartoon/license.svg" height="60" alt="Fr MIT 开源许可">
+  <img src="docs/cartoon/deps.svg" height="60" alt="₫ 0 第三方依赖">
 </p>
 
 <sub>纯静态 HTML / CSS / JavaScript · 零依赖 · 不用注册 · 本地优先 · 可选云同步 · MIT</sub>

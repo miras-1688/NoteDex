@@ -12,7 +12,7 @@ ROOT = os.path.dirname(HERE)
 OUT = os.path.join(ROOT, "docs", "cartoon")
 INK = "#2b2d5b"
 CREAM = "#fffaf0"
-FONT = "'Baloo 2','Arial Rounded MT Bold','Hiragino Maru Gothic ProN','PingFang SC',Arial,sans-serif"
+FONT = "'Baloo 2','Arial Rounded MT Bold','Hiragino Maru Gothic ProN','PingFang SC',Arial,'Segoe UI Symbol','Noto Sans Symbols 2','Apple Symbols',sans-serif"
 
 
 def stats():
@@ -20,10 +20,15 @@ def stats():
     d = json.loads(s[s.index("{"):s.rindex("}") + 1])
     cs = d["countries"]
     notes = [n for c in cs for n in c.get("notes", [])]
+    imgs = [n for n in notes if n.get("img")]
+    covered = set(n["img"].split("/")[-1].split("-")[0] for n in imgs)
+    legacy = sum(1 for n in notes if n.get("legacy"))
     return {
         "countries": len(cs),
         "denominations": len(notes),
-        "photos": sum(1 for n in notes if n.get("img")),
+        "current": len(notes) - legacy,
+        "photos": len(imgs),
+        "covered": len(covered),
     }
 
 
@@ -64,12 +69,15 @@ def build(name, symbol, base, light, dark, value, label):
 
 st = stats()
 BADGES = [
-    # name, 符号, base, light, dark, 数值, 说明
+    # name, 符号, base, light, dark, 数值, 说明 —— 共 8 张，README 里排成 4 + 4 两行
     ("regions", "€", "#5ab8ff", "#a9dcff", "#2a8fe0", str(st["countries"]), "国家 / 地区 · REGIONS"),
     ("denominations", "$", "#3ddc97", "#8ff0c8", "#1fa873", str(st["denominations"]), "纸币面额 · DENOMINATIONS"),
     ("photos", "¥", "#ff8fc0", "#ffc4e1", "#e05f9a", str(st["photos"]), "真钞照片 · REAL PHOTOS"),
+    ("current", "₩", "#2fb8c4", "#8fe3ea", "#1c8b96", str(st["current"]), "现行流通 · CURRENT"),
+    ("covered", "₹", "#ff7a6b", "#ffb3a8", "#d9574a", str(st["covered"]), "照片覆盖 · COVERED"),
     ("pwa", "£", "#9b7bff", "#c9b8ff", "#6f52d9", "PWA", "离线可用 · OFFLINE READY"),
     ("license", "Fr", "#ffb03b", "#ffd79a", "#d98a00", "MIT", "开源许可 · LICENSE"),
+    ("deps", "₫", "#ffd23f", "#ffe58f", "#d9a300", "0", "第三方依赖 · ZERO DEPS"),
 ]
 
 os.makedirs(OUT, exist_ok=True)
