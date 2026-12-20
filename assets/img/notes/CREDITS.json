@@ -3477,5 +3477,68 @@
   "source": "https://www.ebanknoteshop.com/chilep165b30020000-pesos2020",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "现行版"
+ },
+ "UY:100": {
+  "img": "assets/img/notes/UY-100.webp",
+  "credit": "乌拉圭 100 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/uruguayp095bb554100-pesos-uruguayos2019",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "UY:200": {
+  "img": "assets/img/notes/UY-200.webp",
+  "credit": "乌拉圭 200 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/uruguayp096bb555b200-pesos-uruguayos2019-2",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "UY:500": {
+  "img": "assets/img/notes/UY-500.webp",
+  "credit": "乌拉圭 500 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/uruguayp097b556500-pesos-uruguayos2020",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "UY:1000": {
+  "img": "assets/img/notes/UY-1000.webp",
+  "credit": "乌拉圭 1000 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/uruguayp098b557a1000-pesos-uruguayos2015",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "GY:20": {
+  "img": "assets/img/notes/GY-20.webp",
+  "credit": "圭亚那 20 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/guyanab108i20-dollars2021",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "GY:100": {
+  "img": "assets/img/notes/GY-100.webp",
+  "credit": "圭亚那 100 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/guyanab114f100-dollars2021",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "GY:500": {
+  "img": "assets/img/notes/GY-500.webp",
+  "credit": "圭亚那 500 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/guyanap37b123a500-dollars2024",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "GY:1000": {
+  "img": "assets/img/notes/GY-1000.webp",
+  "credit": "圭亚那 1000 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/guyanap38cb124a1000-dollars2024",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "FK:50": {
+  "img": "assets/img/notes/FK-50.webp",
+  "credit": "福克兰群岛 50 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/falkland-islandsp16b222a50-pounds1990",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  }
 }
