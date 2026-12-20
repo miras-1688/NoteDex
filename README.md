@@ -22,7 +22,7 @@
   <img src="docs/us.png" width="920" alt="NoteDex 美国地区页：1 / 2 / 5 / 10 / 20 / 50 / 100 美元 + 金箔 2 美元纪念版">
 </a>
 
-<sub>打开网页就能用；手机 / 平板浏览器里「添加到主屏幕」，离线也能翻卡册。</sub>
+<sub>打开网页就能用；手机 / 平板浏览器里「添加到主屏幕」，离线也能翻卡册。<br>觉得好用的话，点个 ⭐ Star 支持一下～</sub>
 
 </div>
 
@@ -30,23 +30,23 @@
 
 <table>
   <tr>
-    <td align="center"><strong>美元 · 100</strong><br><img src="assets/img/notes/US-100.webp" width="190" alt="美国 100 美元纸币正面"></td>
-    <td align="center"><strong>欧元 · 100</strong><br><img src="assets/img/notes/EU-100.webp" width="190" alt="欧元区 100 欧元纸币正面"></td>
-    <td align="center"><strong>英镑 · 50</strong><br><img src="assets/img/notes/GB-50.webp" width="190" alt="英国 50 英镑纸币正面"></td>
+    <td align="center"><strong>美元 · 100</strong><br><img src="docs/cartoon/usd.svg" width="190" alt="卡通 100 美元纸币"></td>
+    <td align="center"><strong>欧元 · 100</strong><br><img src="docs/cartoon/eur.svg" width="190" alt="卡通 100 欧元纸币"></td>
+    <td align="center"><strong>英镑 · 50</strong><br><img src="docs/cartoon/gbp.svg" width="190" alt="卡通 50 英镑纸币"></td>
   </tr>
   <tr>
-    <td align="center"><strong>日元 · 10,000</strong><br><img src="assets/img/notes/JP-10000.webp" width="190" alt="日本 10,000 日元纸币正面"></td>
-    <td align="center"><strong>人民币 · 100</strong><br><img src="assets/img/notes/CN-100.webp" width="190" alt="中国 100 元人民币纸币正面"></td>
-    <td align="center"><strong>瑞士法郎 · 100</strong><br><img src="assets/img/notes/CH-100.webp" width="190" alt="瑞士 100 法郎纸币正面"></td>
+    <td align="center"><strong>日元 · 10,000</strong><br><img src="docs/cartoon/jpy.svg" width="190" alt="卡通 10,000 日元纸币"></td>
+    <td align="center"><strong>人民币 · 100</strong><br><img src="docs/cartoon/cny.svg" width="190" alt="卡通 100 元人民币纸币"></td>
+    <td align="center"><strong>瑞士法郎 · 100</strong><br><img src="docs/cartoon/chf.svg" width="190" alt="卡通 100 瑞士法郎纸币"></td>
   </tr>
   <tr>
-    <td align="center"><strong>澳元 · 100</strong><br><img src="assets/img/notes/AU-100.webp" width="190" alt="澳大利亚 100 澳元纸币正面"></td>
-    <td align="center"><strong>加元 · 100</strong><br><img src="assets/img/notes/CA-100.webp" width="190" alt="加拿大 100 加元纸币正面"></td>
-    <td align="center"><strong>港币 · 1,000</strong><br><img src="assets/img/notes/HK-1000-hsbc.webp" width="190" alt="香港 1,000 港元纸币正面"></td>
+    <td align="center"><strong>澳元 · 100</strong><br><img src="docs/cartoon/aud.svg" width="190" alt="卡通 100 澳元纸币"></td>
+    <td align="center"><strong>加元 · 100</strong><br><img src="docs/cartoon/cad.svg" width="190" alt="卡通 100 加元纸币"></td>
+    <td align="center"><strong>港币 · 1,000</strong><br><img src="docs/cartoon/hkd.svg" width="190" alt="卡通 1,000 港元纸币"></td>
   </tr>
 </table>
 
-<p align="center"><sub>美元 · 欧元 · 英镑 · 日元 · 人民币 · 瑞士法郎 · 澳元 · 加元 · 港币 —— 九大货币真钞正面，纯白底、摆正平视、统一 640×320</sub></p>
+<p align="center"><sub>九大货币卡通卡面：美元 · 欧元 · 英镑 · 日元 · 人民币 · 瑞士法郎 · 澳元 · 加元 · 港币（<code>tools/make_cartoon.py</code> 生成）</sub></p>
 
 > 内置 **546 张**真钞正面照片，覆盖 **81 个国家 / 地区**，全部走同一套处理管线（见[照片规范](#照片规范)）。
 
@@ -122,8 +122,8 @@ NoteDex/
 │   └── img/notes/          546 张 640×320 WebP + CREDITS.json
 ├── desktop/                Windows 应用窗口启动器
 ├── worker/                 云同步 Worker（Cloudflare KV）
-├── tools/                  build_world / fetch_photos / smoke / shot 等脚本
-└── docs/                   README 截图
+├── tools/                  build_world / fetch_photos / make_icons / make_cartoon / smoke / shot
+└── docs/                   README 截图 + cartoon/ 九大货币卡通卡面（make_cartoon.py 生成）
 ```
 
 ## 开发说明
@@ -142,3 +142,5 @@ NoteDex/
 ## English
 
 **NoteDex** is a lightweight anime card-binder style world banknote collection dex — a pure static, zero-dependency PWA covering **152 countries/regions, 964 denominations and 546 real banknote photos** (pure white background, rectified, uniform 640×320). Track condition, price, date, source and notes; wishlist; custom notes/regions; batch photo import; JSON backup; optional Cloudflare Worker sync. Code MIT licensed; see `CREDITS.json` for photo credits.
+
+<sub>Keywords: world banknote collection · paper money · banknotes · foreign currency · numismatics · currency collector · world currencies · collection tracker · money collection app · offline PWA · 世界纸币图鉴 · 纸币收藏 · 外币收藏 · 钱币收藏 · 纸币图鉴 · 集钞 · 世界货币 · 收藏管理 · 离线应用</sub>
