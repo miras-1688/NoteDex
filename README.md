@@ -6,15 +6,17 @@
 
 ### 把全世界的流通纸币，一张一张收进卡册。
 
-**152 个国家和地区 · 964 个面额 · 546 张真钞照片**
+**152 个国家和地区 · 964 个面额 · 563 张真钞照片**
 
 [💴 **立即打开在线图鉴**](https://miras-1688.github.io/NoteDex/)　·　[🖼️ 照片规范](#照片规范)　·　[☁️ 云同步](#云同步可选)
 
-[![Regions](https://img.shields.io/badge/regions-152-ff7a6b?style=for-the-badge)](#)
-[![Denominations](https://img.shields.io/badge/denominations-964-ffb03b?style=for-the-badge)](#)
-[![Photos](https://img.shields.io/badge/real_photos-546-3ddc97?style=for-the-badge)](#)
-[![PWA](https://img.shields.io/badge/PWA-offline_ready-5ab8ff?style=for-the-badge)](#)
-[![License](https://img.shields.io/badge/license-MIT-9b7bff?style=for-the-badge)](LICENSE)
+<p align="center">
+  <img src="docs/cartoon/regions.svg" height="60" alt="€ 152 个国家 / 地区">
+  <img src="docs/cartoon/denominations.svg" height="60" alt="$ 964 个纸币面额">
+  <img src="docs/cartoon/photos.svg" height="60" alt="¥ 563 张真钞照片">
+  <img src="docs/cartoon/pwa.svg" height="60" alt="£ PWA 离线可用">
+  <img src="docs/cartoon/license.svg" height="60" alt="Fr MIT 开源许可">
+</p>
 
 <sub>纯静态 HTML / CSS / JavaScript · 零依赖 · 不用注册 · 本地优先 · 可选云同步 · MIT</sub>
 
@@ -30,25 +32,25 @@
 
 <table>
   <tr>
-    <td align="center"><strong>美元 · 100</strong><br><img src="docs/cartoon/usd.svg" width="190" alt="卡通 100 美元纸币"></td>
-    <td align="center"><strong>欧元 · 100</strong><br><img src="docs/cartoon/eur.svg" width="190" alt="卡通 100 欧元纸币"></td>
-    <td align="center"><strong>英镑 · 50</strong><br><img src="docs/cartoon/gbp.svg" width="190" alt="卡通 50 英镑纸币"></td>
+    <td align="center"><strong>美元 · 100</strong><br><img src="assets/img/notes/US-100.webp" width="190" alt="美国 100 美元纸币正面"></td>
+    <td align="center"><strong>欧元 · 100</strong><br><img src="assets/img/notes/EU-100.webp" width="190" alt="欧元区 100 欧元纸币正面"></td>
+    <td align="center"><strong>英镑 · 50</strong><br><img src="assets/img/notes/GB-50.webp" width="190" alt="英国 50 英镑纸币正面"></td>
   </tr>
   <tr>
-    <td align="center"><strong>日元 · 10,000</strong><br><img src="docs/cartoon/jpy.svg" width="190" alt="卡通 10,000 日元纸币"></td>
-    <td align="center"><strong>人民币 · 100</strong><br><img src="docs/cartoon/cny.svg" width="190" alt="卡通 100 元人民币纸币"></td>
-    <td align="center"><strong>瑞士法郎 · 100</strong><br><img src="docs/cartoon/chf.svg" width="190" alt="卡通 100 瑞士法郎纸币"></td>
+    <td align="center"><strong>日元 · 10,000</strong><br><img src="assets/img/notes/JP-10000.webp" width="190" alt="日本 10,000 日元纸币正面"></td>
+    <td align="center"><strong>人民币 · 100</strong><br><img src="assets/img/notes/CN-100.webp" width="190" alt="中国 100 元人民币纸币正面"></td>
+    <td align="center"><strong>瑞士法郎 · 100</strong><br><img src="assets/img/notes/CH-100.webp" width="190" alt="瑞士 100 法郎纸币正面"></td>
   </tr>
   <tr>
-    <td align="center"><strong>澳元 · 100</strong><br><img src="docs/cartoon/aud.svg" width="190" alt="卡通 100 澳元纸币"></td>
-    <td align="center"><strong>加元 · 100</strong><br><img src="docs/cartoon/cad.svg" width="190" alt="卡通 100 加元纸币"></td>
-    <td align="center"><strong>港币 · 1,000</strong><br><img src="docs/cartoon/hkd.svg" width="190" alt="卡通 1,000 港元纸币"></td>
+    <td align="center"><strong>澳元 · 100</strong><br><img src="assets/img/notes/AU-100.webp" width="190" alt="澳大利亚 100 澳元纸币正面"></td>
+    <td align="center"><strong>加元 · 100</strong><br><img src="assets/img/notes/CA-100.webp" width="190" alt="加拿大 100 加元纸币正面"></td>
+    <td align="center"><strong>港币 · 1,000</strong><br><img src="assets/img/notes/HK-1000-hsbc.webp" width="190" alt="香港 1,000 港元纸币正面"></td>
   </tr>
 </table>
 
-<p align="center"><sub>九大货币卡通卡面：美元 · 欧元 · 英镑 · 日元 · 人民币 · 瑞士法郎 · 澳元 · 加元 · 港币（<code>tools/make_cartoon.py</code> 生成）</sub></p>
+<p align="center"><sub>九大货币真钞正面：美元 · 欧元 · 英镑 · 日元 · 人民币 · 瑞士法郎 · 澳元 · 加元 · 港币 —— 纯白底、摆正平视、统一 640×320</sub></p>
 
-> 内置 **546 张**真钞正面照片，覆盖 **81 个国家 / 地区**，全部走同一套处理管线（见[照片规范](#照片规范)）。
+> 内置 **563 张**真钞正面照片，覆盖 **86 个国家 / 地区**，全部走同一套处理管线（见[照片规范](#照片规范)）。
 
 ## 核心体验
 
@@ -74,11 +76,11 @@
 | 欧洲 | 20 | 123 | 119 张（20 个地区） |
 | 非洲 | 42 | 231 | 21 张（4 个地区） |
 | 北美洲 | 20 | 131 | 19 张（3 个地区） |
-| 南美洲 | 12 | 93 | 44 张（4 个地区） |
+| 南美洲 | 12 | 93 | 61 张（9 个地区） |
 | 大洋洲 | 9 | 47 | 10 张（2 个地区） |
-| **合计** | **152** | **964** | **546 张 / 81 个地区** |
+| **合计** | **152** | **964** | **563 张 / 86 个地区** |
 
-> 暂缺 7 个面额（所在地区其它面额有照片）：巴林 10、伊朗 5,000,000、乌兹别克斯坦 2,000、波黑 200、冰岛 10,000、北马其顿 50、塞尔维亚 5,000。其余没有内置照片的面额：未收录时显示「?」占位卡，收录后显示卡通卡面，可在地区页用「批量加照片」自己补。
+> 仍有少量面额暂缺照片：未收录时显示「?」占位卡、收录后显示卡通卡面，可在地区页用「批量加照片」自己补。
 
 ## 照片规范
 
@@ -119,11 +121,11 @@ NoteDex/
 │   ├── data.js             152 地区 / 964 面额（build_world.py 生成）
 │   ├── fonts/              自托管 Baloo 2 + ZCOOL KuaiLe（OFL，按需分片）
 │   ├── flags/              147 面国旗 SVG（MIT）
-│   └── img/notes/          546 张 640×320 WebP + CREDITS.json
+│   └── img/notes/          563 张 640×320 WebP + CREDITS.json
 ├── desktop/                Windows 应用窗口启动器
 ├── worker/                 云同步 Worker（Cloudflare KV）
 ├── tools/                  build_world / fetch_photos / make_icons / make_cartoon / smoke / shot
-└── docs/                   README 截图 + cartoon/ 九大货币卡通卡面（make_cartoon.py 生成）
+└── docs/                   README 截图 + cartoon/ 钞票风标签（make_cartoon.py 生成）
 ```
 
 ## 开发说明
@@ -141,6 +143,6 @@ NoteDex/
 
 ## English
 
-**NoteDex** is a lightweight anime card-binder style world banknote collection dex — a pure static, zero-dependency PWA covering **152 countries/regions, 964 denominations and 546 real banknote photos** (pure white background, rectified, uniform 640×320). Track condition, price, date, source and notes; wishlist; custom notes/regions; batch photo import; JSON backup; optional Cloudflare Worker sync. Code MIT licensed; see `CREDITS.json` for photo credits.
+**NoteDex** is a lightweight anime card-binder style world banknote collection dex — a pure static, zero-dependency PWA covering **152 countries/regions, 964 denominations and 563 real banknote photos** (pure white background, rectified, uniform 640×320). Track condition, price, date, source and notes; wishlist; custom notes/regions; batch photo import; JSON backup; optional Cloudflare Worker sync. Code MIT licensed; see `CREDITS.json` for photo credits.
 
 <sub>Keywords: world banknote collection · paper money · banknotes · foreign currency · numismatics · currency collector · world currencies · collection tracker · money collection app · offline PWA · 世界纸币图鉴 · 纸币收藏 · 外币收藏 · 钱币收藏 · 纸币图鉴 · 集钞 · 世界货币 · 收藏管理 · 离线应用</sub>
