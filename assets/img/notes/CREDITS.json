@@ -3683,8 +3683,8 @@
  },
  "BO:100": {
   "img": "assets/img/notes/BO-100.webp",
-  "credit": "玻利维亚 100 纸币正面 · 来源网页 abanknote.com",
-  "source": "https://www.abanknote.com/banknote/bolivia/100/bolivianos/2019-2024/5011",
+  "credit": "玻利维亚 100 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/boliviapnew100-bolivianos2018",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "现行流通版"
  },
@@ -4138,8 +4138,8 @@
  },
  "CD:20000": {
   "img": "assets/img/notes/CD-20000.webp",
-  "credit": "刚果（金） 20,000 纸币正面 · 来源网页 abanknote.com",
-  "source": "https://www.abanknote.com/banknote/democratic-republic-of-the-congo/20000/francs/2006-2022/19558",
+  "credit": "刚果（金） 20,000 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/congo-dem-republicp104c-b326d20000-francs2022",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "现行流通版"
  },
@@ -5209,8 +5209,8 @@
  },
  "XOF:10000": {
   "img": "assets/img/notes/XOF-10000.webp",
-  "credit": "西非法郎区 10,000 纸币正面 · 来源网页 abanknote.com",
-  "source": "https://www.abanknote.com/banknote/western-african-states/10000/francs/2003-2026/11758",
+  "credit": "西非法郎区 10,000 纸币正面 · 来源网页 ma-shops.com",
+  "source": "https://www.ma-shops.com/bodet/item.php?id=8516&lang=ru",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "现行流通版"
  },
@@ -5288,6 +5288,1049 @@
   "img": "assets/img/notes/ZW-50.webp",
   "credit": "津巴布韦 50 纸币正面 · 来源网页 abanknote.com",
   "source": "https://www.abanknote.com/banknote/zimbabwe/50/zig/2026/24164",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "BS:1": {
+  "img": "assets/img/notes/BS-1.webp",
+  "credit": "巴哈马 1 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/bahamas/1/dollars/2024/15893",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "BS:3": {
+  "img": "assets/img/notes/BS-3.webp",
+  "credit": "巴哈马 3 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/bahamas/3/dollars-elizabeth-ii/2019/15888",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "BS:5": {
+  "img": "assets/img/notes/BS-5.webp",
+  "credit": "巴哈马 5 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/bahamas/5/dollars/2020/15890",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "BS:10": {
+  "img": "assets/img/notes/BS-10.webp",
+  "credit": "巴哈马 10 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/bahamas/10/dollars/2026/24167",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "BS:20": {
+  "img": "assets/img/notes/BS-20.webp",
+  "credit": "巴哈马 20 纸币正面 · 来源网页 ma-shops.com",
+  "source": "https://www.ma-shops.com/mueller/item.php?id=38258",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "BS:50": {
+  "img": "assets/img/notes/BS-50.webp",
+  "credit": "巴哈马 50 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/bahamasb34250-dollars2019",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "BS:100": {
+  "img": "assets/img/notes/BS-100.webp",
+  "credit": "巴哈马 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/bahamas/100/dollars/2021/15891",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "BB:2": {
+  "img": "assets/img/notes/BB-2.webp",
+  "credit": "巴巴多斯 2 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/barbados/2/dollars/2022-2024/4570",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "BB:5": {
+  "img": "assets/img/notes/BB-5.webp",
+  "credit": "巴巴多斯 5 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/barbados/5/dollars/2022-2024/4571",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "BB:10": {
+  "img": "assets/img/notes/BB-10.webp",
+  "credit": "巴巴多斯 10 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/barbados/10/dollars/2022/4569",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "BB:20": {
+  "img": "assets/img/notes/BB-20.webp",
+  "credit": "巴巴多斯 20 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/barbados/20/dollars/2022-2024/4572",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "BB:50": {
+  "img": "assets/img/notes/BB-50.webp",
+  "credit": "巴巴多斯 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/barbados/50/dollars/2022-2024/4573",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "BB:100": {
+  "img": "assets/img/notes/BB-100.webp",
+  "credit": "巴巴多斯 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/barbados/100/dollars/2022-2024/4574",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "BZ:2": {
+  "img": "assets/img/notes/BZ-2.webp",
+  "credit": "伯利兹 2 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/belizep66fb324f2-dollars2025",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "BZ:5": {
+  "img": "assets/img/notes/BZ-5.webp",
+  "credit": "伯利兹 5 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/belizepw74b3325-dollars2025",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "BZ:10": {
+  "img": "assets/img/notes/BZ-10.webp",
+  "credit": "伯利兹 10 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/belizepw74b3325-dollars2025-2",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "BZ:20": {
+  "img": "assets/img/notes/BZ-20.webp",
+  "credit": "伯利兹 20 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/belizepw75b33320-dollars2025",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "BZ:50": {
+  "img": "assets/img/notes/BZ-50.webp",
+  "credit": "伯利兹 50 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/belizepw77b33550-dollars2025",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "BZ:100": {
+  "img": "assets/img/notes/BZ-100.webp",
+  "credit": "伯利兹 100 纸币正面 · 来源网页 en.shopofmoney.com",
+  "source": "https://en.shopofmoney.com/catalog/amerika/beliz/beliz-100-dollarov8715/",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "BM:2": {
+  "img": "assets/img/notes/BM-2.webp",
+  "credit": "百慕大 2 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/bermuda/2/dollars-charles-iii/2024/23244",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "BM:5": {
+  "img": "assets/img/notes/BM-5.webp",
+  "credit": "百慕大 5 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/bermuda/5/dollars-charles-iii/2024/23251",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "BM:10": {
+  "img": "assets/img/notes/BM-10.webp",
+  "credit": "百慕大 10 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/bermuda/10/dollars-elizabeth-ii/2009/23258",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "BM:20": {
+  "img": "assets/img/notes/BM-20.webp",
+  "credit": "百慕大 20 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/bermuda/20/dollars-elizabeth-ii/2009/23267",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "BM:50": {
+  "img": "assets/img/notes/BM-50.webp",
+  "credit": "百慕大 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/bermuda/50/dollars-elizabeth-ii/2009/23277",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "BM:100": {
+  "img": "assets/img/notes/BM-100.webp",
+  "credit": "百慕大 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/bermuda/100/dollars-elizabeth-ii/2009/23284",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "KY:1": {
+  "img": "assets/img/notes/KY-1.webp",
+  "credit": "开曼群岛 1 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/cayman-islands/1/dollar-elizabeth-ii/2010-2024/23290",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "KY:5": {
+  "img": "assets/img/notes/KY-5.webp",
+  "credit": "开曼群岛 5 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/cayman-islands/5/dollars-elizabeth-ii/2010-2018/23297",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "KY:10": {
+  "img": "assets/img/notes/KY-10.webp",
+  "credit": "开曼群岛 10 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/cayman-islands/10/dollars-elizabeth-ii/2010-2018/23303",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "KY:25": {
+  "img": "assets/img/notes/KY-25.webp",
+  "credit": "开曼群岛 25 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/cayman-islands/25/dollars-elizabeth-ii/2010-2024/23309",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "KY:50": {
+  "img": "assets/img/notes/KY-50.webp",
+  "credit": "开曼群岛 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/cayman-islands/50/dollars-elizabeth-ii/2022/23316",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "KY:100": {
+  "img": "assets/img/notes/KY-100.webp",
+  "credit": "开曼群岛 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/cayman-islands/100/dollars-elizabeth-ii/2010-2024/23323",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "CR:1000": {
+  "img": "assets/img/notes/CR-1000.webp",
+  "credit": "哥斯达黎加 1,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/costa-rica/1000/colones/2019/6085",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "CR:2000": {
+  "img": "assets/img/notes/CR-2000.webp",
+  "credit": "哥斯达黎加 2,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/costa-rica/2000/colones/2018-2022/6084",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "CR:5000": {
+  "img": "assets/img/notes/CR-5000.webp",
+  "credit": "哥斯达黎加 5,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/costa-rica/5000/colones/2018/6082",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "CR:10000": {
+  "img": "assets/img/notes/CR-10000.webp",
+  "credit": "哥斯达黎加 10,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/costa-rica/10000/colones/2019-2022/6086",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "CR:20000": {
+  "img": "assets/img/notes/CR-20000.webp",
+  "credit": "哥斯达黎加 20,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/costa-rica/20000/colones/2018/6083",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "CU:1": {
+  "img": "assets/img/notes/CU-1.webp",
+  "credit": "古巴 1 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/cuba/1/peso/2006-2017/7313",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "CU:3": {
+  "img": "assets/img/notes/CU-3.webp",
+  "credit": "古巴 3 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/cuba/3/pesos/2004-2025/7305",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "CU:5": {
+  "img": "assets/img/notes/CU-5.webp",
+  "credit": "古巴 5 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/cuba/5/pesos/1997-2020/7293",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "CU:10": {
+  "img": "assets/img/notes/CU-10.webp",
+  "credit": "古巴 10 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/cuba/10/pesos/1997-2020/7294",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "CU:20": {
+  "img": "assets/img/notes/CU-20.webp",
+  "credit": "古巴 20 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/cuba/20/pesos/2004-2025/7306",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "CU:50": {
+  "img": "assets/img/notes/CU-50.webp",
+  "credit": "古巴 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/cuba/50/pesos/2002-2025/7300",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "CU:100": {
+  "img": "assets/img/notes/CU-100.webp",
+  "credit": "古巴 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/cuba/100/pesos/2023-2026/7320",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "CU:200": {
+  "img": "assets/img/notes/CU-200.webp",
+  "credit": "古巴 200 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/cuba/200/pesos/2010-2024/7316",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "CU:500": {
+  "img": "assets/img/notes/CU-500.webp",
+  "credit": "古巴 500 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/cuba/500/pesos/2010-2024/7317",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "CU:1000": {
+  "img": "assets/img/notes/CU-1000.webp",
+  "credit": "古巴 1,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/cuba/1000/pesos/2010-2025/7318",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "DO:50": {
+  "img": "assets/img/notes/DO-50.webp",
+  "credit": "多米尼加 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/dominican-republic/50/pesos/2017-2025/6533",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "DO:100": {
+  "img": "assets/img/notes/DO-100.webp",
+  "credit": "多米尼加 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/dominican-republic/100/pesos/2017-2025/6534",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "DO:200": {
+  "img": "assets/img/notes/DO-200.webp",
+  "credit": "多米尼加 200 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/dominican-republic/200/pesos/2017-2025/6535",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "DO:500": {
+  "img": "assets/img/notes/DO-500.webp",
+  "credit": "多米尼加 500 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/dominican-republic/500/pesos/2014-2025/6531",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "DO:1000": {
+  "img": "assets/img/notes/DO-1000.webp",
+  "credit": "多米尼加 1,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/dominican-republic/1000/pesos/2017-2025/6536",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "DO:2000": {
+  "img": "assets/img/notes/DO-2000.webp",
+  "credit": "多米尼加 2,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/dominican-republic/2000/pesos/2017-2025/6537",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "XCD:5": {
+  "img": "assets/img/notes/XCD-5.webp",
+  "credit": "东加勒比元区 5 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/eastern-caribbean-states/5/dollars/2021/8888",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "XCD:10": {
+  "img": "assets/img/notes/XCD-10.webp",
+  "credit": "东加勒比元区 10 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/eastern-caribbean-states/10/dollars/2019/8884",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "XCD:20": {
+  "img": "assets/img/notes/XCD-20.webp",
+  "credit": "东加勒比元区 20 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/eastern-caribbean-states/20/dollars/2019/8885",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "XCD:50": {
+  "img": "assets/img/notes/XCD-50.webp",
+  "credit": "东加勒比元区 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/eastern-caribbean-states/50/dollars/2024/8890",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "XCD:100": {
+  "img": "assets/img/notes/XCD-100.webp",
+  "credit": "东加勒比元区 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/eastern-caribbean-states/100/dollars/2019/8887",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "GT:1": {
+  "img": "assets/img/notes/GT-1.webp",
+  "credit": "危地马拉 1 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/guatemala/1/quetzal/2023/9125",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "GT:5": {
+  "img": "assets/img/notes/GT-5.webp",
+  "credit": "危地马拉 5 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/guatemala/5/quetzales/2014-2023/9122",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "GT:10": {
+  "img": "assets/img/notes/GT-10.webp",
+  "credit": "危地马拉 10 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/guatemala/10/quetzales/2010-2022/9119",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "GT:20": {
+  "img": "assets/img/notes/GT-20.webp",
+  "credit": "危地马拉 20 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/guatemala/20/quetzales/2010-2023/9120",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "GT:50": {
+  "img": "assets/img/notes/GT-50.webp",
+  "credit": "危地马拉 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/guatemala/50/quetzales/2012-2020/9121",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "GT:100": {
+  "img": "assets/img/notes/GT-100.webp",
+  "credit": "危地马拉 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/guatemala/100/quetzales/2008-2022/9116",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "GT:200": {
+  "img": "assets/img/notes/GT-200.webp",
+  "credit": "危地马拉 200 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/guatemala/200/quetzales/2020/9124",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "HT:10": {
+  "img": "assets/img/notes/HT-10.webp",
+  "credit": "海地 10 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/haiti/10/gourdes/2004-2021/17832",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "HT:25": {
+  "img": "assets/img/notes/HT-25.webp",
+  "credit": "海地 25 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/haiti/25/gourdes/2000-2021/17841",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "HT:50": {
+  "img": "assets/img/notes/HT-50.webp",
+  "credit": "海地 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/haiti/50/gourdes/2004-2023/17855",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "HT:100": {
+  "img": "assets/img/notes/HT-100.webp",
+  "credit": "海地 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/haiti/100/gourdes/2004-2023/17868",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "HT:250": {
+  "img": "assets/img/notes/HT-250.webp",
+  "credit": "海地 250 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/haiti/250/gourdes/2004-2019/17874",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "HT:500": {
+  "img": "assets/img/notes/HT-500.webp",
+  "credit": "海地 500 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/haiti/500/gourdes/2004-2021/17880",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "HT:1000": {
+  "img": "assets/img/notes/HT-1000.webp",
+  "credit": "海地 1,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/haiti/1000/gourdes/1999-2021/17881",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "HN:1": {
+  "img": "assets/img/notes/HN-1.webp",
+  "credit": "洪都拉斯 1 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/honduras/1/lempira/2012-2022/7914",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "HN:2": {
+  "img": "assets/img/notes/HN-2.webp",
+  "credit": "洪都拉斯 2 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/honduras/2/lempiras/2012-2022/7915",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "HN:5": {
+  "img": "assets/img/notes/HN-5.webp",
+  "credit": "洪都拉斯 5 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/honduras/5/lempiras/2012-2022/7916",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "HN:10": {
+  "img": "assets/img/notes/HN-10.webp",
+  "credit": "洪都拉斯 10 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/honduras/10/lempiras/2012-2022/7917",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "HN:20": {
+  "img": "assets/img/notes/HN-20.webp",
+  "credit": "洪都拉斯 20 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/honduras/20/lempiras/2012-2022/7918",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "HN:50": {
+  "img": "assets/img/notes/HN-50.webp",
+  "credit": "洪都拉斯 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/honduras/50/lempiras/2016-2022/7919",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "HN:100": {
+  "img": "assets/img/notes/HN-100.webp",
+  "credit": "洪都拉斯 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/honduras/100/lempiras/2022/7921",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "HN:200": {
+  "img": "assets/img/notes/HN-200.webp",
+  "credit": "洪都拉斯 200 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/honduras/200/lempiras/2019/7920",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "HN:500": {
+  "img": "assets/img/notes/HN-500.webp",
+  "credit": "洪都拉斯 500 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/honduras/500/lempiras/2022/7922",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "JM:50": {
+  "img": "assets/img/notes/JM-50.webp",
+  "credit": "牙买加 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/jamaica/50/dollars/2022/11193",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "JM:100": {
+  "img": "assets/img/notes/JM-100.webp",
+  "credit": "牙买加 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/jamaica/100/dollars/2022/11194",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "JM:500": {
+  "img": "assets/img/notes/JM-500.webp",
+  "credit": "牙买加 500 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/jamaica/500/dollars/2022/11195",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "JM:1000": {
+  "img": "assets/img/notes/JM-1000.webp",
+  "credit": "牙买加 1,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/jamaica/1000/dollars/2022/11196",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "JM:2000": {
+  "img": "assets/img/notes/JM-2000.webp",
+  "credit": "牙买加 2,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/jamaica/2000/dollars/2022/11197",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "JM:5000": {
+  "img": "assets/img/notes/JM-5000.webp",
+  "credit": "牙买加 5,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/jamaica/5000/dollars/2022/11198",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "NI:5": {
+  "img": "assets/img/notes/NI-5.webp",
+  "credit": "尼加拉瓜 5 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/nicaragua/5/cordobas-60th/2020/5444",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "NI:10": {
+  "img": "assets/img/notes/NI-10.webp",
+  "credit": "尼加拉瓜 10 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/nicaragua/10/cordobas/2014-2022/5437",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "NI:20": {
+  "img": "assets/img/notes/NI-20.webp",
+  "credit": "尼加拉瓜 20 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/nicaragua/20/cordobas/2014-2022/5438",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "NI:50": {
+  "img": "assets/img/notes/NI-50.webp",
+  "credit": "尼加拉瓜 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/nicaragua/50/cordobas/2014-2021/5435",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "NI:100": {
+  "img": "assets/img/notes/NI-100.webp",
+  "credit": "尼加拉瓜 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/nicaragua/100/cordobas/2014-2021/5436",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "NI:200": {
+  "img": "assets/img/notes/NI-200.webp",
+  "credit": "尼加拉瓜 200 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/nicaragua/200/cordobas/2014-2022/5439",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "NI:500": {
+  "img": "assets/img/notes/NI-500.webp",
+  "credit": "尼加拉瓜 500 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/nicaragua/500/cordobas/2017-2021/5443",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "NI:1000": {
+  "img": "assets/img/notes/NI-1000.webp",
+  "credit": "尼加拉瓜 1,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/nicaragua/1000/cordobas/2017/5442",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "TT:1": {
+  "img": "assets/img/notes/TT-1.webp",
+  "credit": "特立尼达和多巴哥 1 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/trinidad-and-tobago/1/dollars/2020/5524",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "TT:5": {
+  "img": "assets/img/notes/TT-5.webp",
+  "credit": "特立尼达和多巴哥 5 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/trinidad-and-tobago/5/dollars/2020/5525",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "TT:10": {
+  "img": "assets/img/notes/TT-10.webp",
+  "credit": "特立尼达和多巴哥 10 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/trinidad-and-tobago/10/dollars/2020/5526",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "TT:20": {
+  "img": "assets/img/notes/TT-20.webp",
+  "credit": "特立尼达和多巴哥 20 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/trinidad-and-tobago/20/dollars/2020/5527",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "TT:50": {
+  "img": "assets/img/notes/TT-50.webp",
+  "credit": "特立尼达和多巴哥 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/trinidad-and-tobago/50/dollars/2020/5528",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "TT:100": {
+  "img": "assets/img/notes/TT-100.webp",
+  "credit": "特立尼达和多巴哥 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/trinidad-and-tobago/100/dollars/2019/5523",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "XPF:500": {
+  "img": "assets/img/notes/XPF-500.webp",
+  "credit": "太平洋法郎区 500 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/french-pacific-territories/500/francs/2014-2017/10135",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "XPF:1000": {
+  "img": "assets/img/notes/XPF-1000.webp",
+  "credit": "太平洋法郎区 1,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/french-pacific-territories/1000/francs/2014-2018/10137",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "XPF:5000": {
+  "img": "assets/img/notes/XPF-5000.webp",
+  "credit": "太平洋法郎区 5,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/french-pacific-territories/5000/francs/2014-2017/10136",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "XPF:10000": {
+  "img": "assets/img/notes/XPF-10000.webp",
+  "credit": "太平洋法郎区 10,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/french-pacific-territories/10000/francs/2014/10134",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "FJ:5": {
+  "img": "assets/img/notes/FJ-5.webp",
+  "credit": "斐济 5 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/fijipw125b534-53515-dollars2026set",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "FJ:10": {
+  "img": "assets/img/notes/FJ-10.webp",
+  "credit": "斐济 10 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/fijipw126b534-53515-dollars2026set",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "FJ:20": {
+  "img": "assets/img/notes/FJ-20.webp",
+  "credit": "斐济 20 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/fijip127b536a20-dollars2026",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "FJ:50": {
+  "img": "assets/img/notes/FJ-50.webp",
+  "credit": "斐济 50 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/fijipw127b536a50-dollars2026",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "FJ:100": {
+  "img": "assets/img/notes/FJ-100.webp",
+  "credit": "斐济 100 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/fijip129b538a100-dollars2026",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "PG:2": {
+  "img": "assets/img/notes/PG-2.webp",
+  "credit": "巴布亚新几内亚 2 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/papua-new-guinea/2/kina/2017-2023/12975",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "PG:5": {
+  "img": "assets/img/notes/PG-5.webp",
+  "credit": "巴布亚新几内亚 5 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/papua-new-guinea/5/kina/2016-2021/12973",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "PG:10": {
+  "img": "assets/img/notes/PG-10.webp",
+  "credit": "巴布亚新几内亚 10 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/papua-new-guinea/10/kina/2020-2025/12978",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "PG:20": {
+  "img": "assets/img/notes/PG-20.webp",
+  "credit": "巴布亚新几内亚 20 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/papua-new-guinea/20/kina/2021/12980",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "PG:50": {
+  "img": "assets/img/notes/PG-50.webp",
+  "credit": "巴布亚新几内亚 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/papua-new-guinea/50/kina/2023/12982",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "PG:100": {
+  "img": "assets/img/notes/PG-100.webp",
+  "credit": "巴布亚新几内亚 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/papua-new-guinea/100/kina/2021/12981",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "WS:5": {
+  "img": "assets/img/notes/WS-5.webp",
+  "credit": "萨摩亚 5 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/samoa/5/tala/2024/12208",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "WS:10": {
+  "img": "assets/img/notes/WS-10.webp",
+  "credit": "萨摩亚 10 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/samoa/10/tala/2024/12209",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "WS:20": {
+  "img": "assets/img/notes/WS-20.webp",
+  "credit": "萨摩亚 20 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/samoa/20/tala/2024/12210",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "WS:50": {
+  "img": "assets/img/notes/WS-50.webp",
+  "credit": "萨摩亚 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/samoa/50/tala/2008-2017/12199",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "WS:100": {
+  "img": "assets/img/notes/WS-100.webp",
+  "credit": "萨摩亚 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/samoa/100/tala/2017/12202",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "SB:5": {
+  "img": "assets/img/notes/SB-5.webp",
+  "credit": "所罗门群岛 5 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/solomon-islands/5/dollars/2019-2022/11734",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "SB:10": {
+  "img": "assets/img/notes/SB-10.webp",
+  "credit": "所罗门群岛 10 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/solomon-islands/10/dollars/2023/11735",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "SB:20": {
+  "img": "assets/img/notes/SB-20.webp",
+  "credit": "所罗门群岛 20 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/solomon-islands/20/dollars/2017-2021/11731",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "SB:50": {
+  "img": "assets/img/notes/SB-50.webp",
+  "credit": "所罗门群岛 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/solomon-islands/50/dollars/2023/11736",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "SB:100": {
+  "img": "assets/img/notes/SB-100.webp",
+  "credit": "所罗门群岛 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/solomon-islands/100/dollars/2023/11737",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "TO:2": {
+  "img": "assets/img/notes/TO-2.webp",
+  "credit": "汤加 2 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/tonga/2/paanga/2023/11649",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "TO:5": {
+  "img": "assets/img/notes/TO-5.webp",
+  "credit": "汤加 5 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/tonga/5/paanga/2023/11650",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "TO:10": {
+  "img": "assets/img/notes/TO-10.webp",
+  "credit": "汤加 10 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/tonga/10/paanga/2023/11651",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "TO:20": {
+  "img": "assets/img/notes/TO-20.webp",
+  "credit": "汤加 20 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/tonga/20/paanga/2023/11652",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "TO:50": {
+  "img": "assets/img/notes/TO-50.webp",
+  "credit": "汤加 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/tonga/50/paanga/2023/11653",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "TO:100": {
+  "img": "assets/img/notes/TO-100.webp",
+  "credit": "汤加 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/tonga/100/paanga/2023/11654",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "VU:200": {
+  "img": "assets/img/notes/VU-200.webp",
+  "credit": "瓦努阿图 200 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/vanuatu/200/vatu/2014-2020/5052",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "VU:500": {
+  "img": "assets/img/notes/VU-500.webp",
+  "credit": "瓦努阿图 500 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/vanuatu/500/vatu/2017/5054",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "VU:1000": {
+  "img": "assets/img/notes/VU-1000.webp",
+  "credit": "瓦努阿图 1,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/vanuatu/1000/vatu/2014-2020/5053",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "VU:2000": {
+  "img": "assets/img/notes/VU-2000.webp",
+  "credit": "瓦努阿图 2,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/vanuatu/2000/vatu/2014/5051",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "VU:5000": {
+  "img": "assets/img/notes/VU-5000.webp",
+  "credit": "瓦努阿图 5,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/vanuatu/5000/vatu/2017/5056",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "VU:10000": {
+  "img": "assets/img/notes/VU-10000.webp",
+  "credit": "瓦努阿图 10,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/vanuatu/10000/vatu-30th/2010/5050",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "AW:10": {
+  "img": "assets/img/notes/AW-10.webp",
+  "credit": "阿鲁巴 10 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/arubab12110-florin2019",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "AW:25": {
+  "img": "assets/img/notes/AW-25.webp",
+  "credit": "阿鲁巴 25 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/arubab12225-florin2019",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "AW:50": {
+  "img": "assets/img/notes/AW-50.webp",
+  "credit": "阿鲁巴 50 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/arubab12350-florin2019",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "AW:100": {
+  "img": "assets/img/notes/AW-100.webp",
+  "credit": "阿鲁巴 100 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/arubab124100-florin2019",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "AW:200": {
+  "img": "assets/img/notes/AW-200.webp",
+  "credit": "阿鲁巴 200 纸币正面 · 来源网页 realbanknotes.com",
+  "source": "https://www.realbanknotes.com/banknote/54569-Aruba-p25-200-Florin-from-2019",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "XCG:10": {
+  "img": "assets/img/notes/XCG-10.webp",
+  "credit": "加勒比盾区 10 纸币正面 · 来源网页 meshok-monet.net",
+  "source": "https://meshok-monet.net/info/bonistics/uncos/n-caribbean-guilder",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "XCG:20": {
+  "img": "assets/img/notes/XCG-20.webp",
+  "credit": "加勒比盾区 20 纸币正面 · 来源网页 meshok-monet.net",
+  "source": "https://meshok-monet.net/info/bonistics/uncos/n-caribbean-guilder",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "XCG:50": {
+  "img": "assets/img/notes/XCG-50.webp",
+  "credit": "加勒比盾区 50 纸币正面 · 来源网页 meshok-monet.net",
+  "source": "https://meshok-monet.net/info/bonistics/uncos/n-caribbean-guilder",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "XCG:100": {
+  "img": "assets/img/notes/XCG-100.webp",
+  "credit": "加勒比盾区 100 纸币正面 · 来源网页 meshok-monet.net",
+  "source": "https://meshok-monet.net/info/bonistics/uncos/n-caribbean-guilder",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "XCG:200": {
+  "img": "assets/img/notes/XCG-200.webp",
+  "credit": "加勒比盾区 200 纸币正面 · 来源网页 meshok-monet.net",
+  "source": "https://meshok-monet.net/info/bonistics/uncos/n-caribbean-guilder",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "CU:2000": {
+  "img": "assets/img/notes/CU-2000.webp",
+  "credit": "古巴 2,000 纸币正面 · 来源网页 shopofmoney.com",
+  "source": "https://shopofmoney.com/catalog/amerika/kuba/kuba-2000-peso/",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "CU:5000": {
+  "img": "assets/img/notes/CU-5000.webp",
+  "credit": "古巴 5,000 纸币正面 · 来源网页 ma-shops.com",
+  "source": "https://www.ma-shops.com/numiscollection/item.php?id=200043270",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "现行流通版"
  }
