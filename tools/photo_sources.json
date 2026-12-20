@@ -3736,6 +3736,42 @@
       "series": "2020 系列",
       "side": "obverse",
       "verified": "2026-12-20"
+    },
+    "AR:1000": {
+      "url": "https://auction.conros.ru/img/1109/5618+.jpg",
+      "credit": "阿根廷 1000 雷亚尔（2023 系列）纸币正面 · 来源网页 auction.conros.ru",
+      "source": "https://auction.conros.ru/lot/3853657/1109/1/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2023 系列",
+      "side": "obverse",
+      "verified": "2026-12-20"
+    },
+    "AR:2000": {
+      "url": "https://img.ma-shops.com/abram/pic/8503_arg368-1060.jpg",
+      "credit": "阿根廷 2,000 比索（2023 系列）纸币正面 · 来源网页 ma-shops.com",
+      "source": "https://www.ma-shops.com/abram/item.php?id=8503",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2023 系列",
+      "side": "obverse",
+      "verified": "2026-12-20"
+    },
+    "AR:10000": {
+      "url": "https://shopofmoney.com/upload/iblock/113/q3ozl4iuhvt5j063cjf6bz9mn907wtgh.jpg",
+      "credit": "阿根廷 10,000 比索（2024 系列）纸币正面 · 来源网页 shopofmoney.com",
+      "source": "https://shopofmoney.com/catalog/amerika/argentina/argentina-10000-peso-2024/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2024 系列",
+      "side": "obverse",
+      "verified": "2026-12-20"
+    },
+    "AR:20000": {
+      "url": "https://meshok-monet.net/image/catalog/blog/bonistic/b31102024_1.jpg",
+      "credit": "阿根廷 20,000 比索（2025 系列）纸币正面 · 来源网页 meshok-monet.net",
+      "source": "https://meshok-monet.net/info/bonistics/uncos/b31102024",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2025 系列",
+      "side": "obverse",
+      "verified": "2026-12-20"
     }
   }
 }

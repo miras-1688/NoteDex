@@ -3414,5 +3414,33 @@
   "source": "https://banknotego.ru/banknota-Braziliya-200-dvesti-realov-2020-god-Pick-w258-UNC.html",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "2020 系列"
+ },
+ "AR:1000": {
+  "img": "assets/img/notes/AR-1000.webp",
+  "credit": "阿根廷 1000 雷亚尔（2023 系列）纸币正面 · 来源网页 auction.conros.ru",
+  "source": "https://auction.conros.ru/lot/3853657/1109/1/",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2023 系列"
+ },
+ "AR:2000": {
+  "img": "assets/img/notes/AR-2000.webp",
+  "credit": "阿根廷 2,000 比索（2023 系列）纸币正面 · 来源网页 ma-shops.com",
+  "source": "https://www.ma-shops.com/abram/item.php?id=8503",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2023 系列"
+ },
+ "AR:10000": {
+  "img": "assets/img/notes/AR-10000.webp",
+  "credit": "阿根廷 10,000 比索（2024 系列）纸币正面 · 来源网页 shopofmoney.com",
+  "source": "https://shopofmoney.com/catalog/amerika/argentina/argentina-10000-peso-2024/",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2024 系列"
+ },
+ "AR:20000": {
+  "img": "assets/img/notes/AR-20000.webp",
+  "credit": "阿根廷 20,000 比索（2025 系列）纸币正面 · 来源网页 meshok-monet.net",
+  "source": "https://meshok-monet.net/info/bonistics/uncos/b31102024",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2025 系列"
  }
 }
