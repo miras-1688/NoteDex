@@ -1,5 +1,5 @@
 /* NoteDex 离线壳：页面与静态资源都走「网络优先，失败回退缓存」，保证更新后立刻生效；个人数据在 localStorage / 同步 API，不进缓存 */
-const CACHE_NAME = "notedex-shell-v54";
+const CACHE_NAME = "notedex-shell-v55";
 const SHELL = [
   "./",
   "./index.html",
