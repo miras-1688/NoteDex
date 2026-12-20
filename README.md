@@ -6,16 +6,16 @@
 
 ### 把全世界的流通纸币，一张一张收进卡册。
 
-**152 个国家和地区 · 964 个面额 · 595 张真钞照片**
+**152 个国家和地区 · 964 个面额 · 805 张真钞照片**
 
 [💴 **立即打开在线图鉴**](https://miras-1688.github.io/NoteDex/)　·　[🖼️ 照片规范](#照片规范)　·　[☁️ 云同步](#云同步可选)
 
 <p align="center">
   <img src="docs/cartoon/regions.svg" height="60" alt="€ 152 个国家 / 地区">
   <img src="docs/cartoon/denominations.svg" height="60" alt="$ 964 个纸币面额">
-  <img src="docs/cartoon/photos.svg" height="60" alt="¥ 595 张真钞照片">
+  <img src="docs/cartoon/photos.svg" height="60" alt="¥ 805 张真钞照片">
   <img src="docs/cartoon/current.svg" height="60" alt="₩ 936 个现行流通面额"><br>
-  <img src="docs/cartoon/covered.svg" height="60" alt="₹ 89 个地区有真钞照片">
+  <img src="docs/cartoon/covered.svg" height="60" alt="₹ 127 个地区有真钞照片">
   <img src="docs/cartoon/pwa.svg" height="60" alt="£ PWA 离线可用">
   <img src="docs/cartoon/license.svg" height="60" alt="Fr MIT 开源许可">
   <img src="docs/cartoon/deps.svg" height="60" alt="₫ 0 第三方依赖">
@@ -53,7 +53,7 @@
 
 <p align="center"><sub>九大货币真钞正面：美元 · 欧元 · 英镑 · 日元 · 人民币 · 瑞士法郎 · 澳元 · 加元 · 港币 —— 纯白底、摆正平视、统一 640×320</sub></p>
 
-> 内置 **595 张**真钞正面照片，覆盖 **89 个国家 / 地区**，全部走同一套处理管线（见[照片规范](#照片规范)）。
+> 内置 **805 张**真钞正面照片，覆盖 **127 个国家 / 地区**，全部走同一套处理管线（见[照片规范](#照片规范)）。
 
 ## 核心体验
 
@@ -77,11 +77,11 @@
 | --- | ---: | ---: | --- |
 | 亚洲 | 49 | 339 | 333 张（48 个地区） |
 | 欧洲 | 20 | 123 | 119 张（20 个地区） |
-| 非洲 | 42 | 231 | 21 张（4 个地区） |
+| 非洲 | 42 | 231 | 231 张（42 个地区） |
 | 北美洲 | 20 | 131 | 19 张（3 个地区） |
 | 南美洲 | 12 | 93 | 93 张（12 个地区） |
 | 大洋洲 | 9 | 47 | 10 张（2 个地区） |
-| **合计** | **152** | **964** | **595 张 / 89 个地区** |
+| **合计** | **152** | **964** | **805 张 / 127 个地区** |
 
 > 仍有少量面额暂缺照片：未收录时显示「?」占位卡、收录后显示卡通卡面，可在地区页用「批量加照片」自己补。
 
@@ -124,7 +124,7 @@ NoteDex/
 │   ├── data.js             152 地区 / 964 面额（build_world.py 生成）
 │   ├── fonts/              自托管 Baloo 2 + ZCOOL KuaiLe（OFL，按需分片）
 │   ├── flags/              147 面国旗 SVG（MIT）
-│   └── img/notes/          595 张 640×320 WebP + CREDITS.json
+│   └── img/notes/          805 张 640×320 WebP + CREDITS.json
 ├── desktop/                Windows 应用窗口启动器
 ├── worker/                 云同步 Worker（Cloudflare KV）
 ├── tools/                  build_world / fetch_photos / make_icons / make_cartoon / smoke / shot
@@ -146,6 +146,6 @@ NoteDex/
 
 ## English
 
-**NoteDex** is a lightweight anime card-binder style world banknote collection dex — a pure static, zero-dependency PWA covering **152 countries/regions, 964 denominations and 595 real banknote photos** (pure white background, rectified, uniform 640×320). Track condition, price, date, source and notes; wishlist; custom notes/regions; batch photo import; JSON backup; optional Cloudflare Worker sync. Code MIT licensed; see `CREDITS.json` for photo credits.
+**NoteDex** is a lightweight anime card-binder style world banknote collection dex — a pure static, zero-dependency PWA covering **152 countries/regions, 964 denominations and 805 real banknote photos** (pure white background, rectified, uniform 640×320). Track condition, price, date, source and notes; wishlist; custom notes/regions; batch photo import; JSON backup; optional Cloudflare Worker sync. Code MIT licensed; see `CREDITS.json` for photo credits.
 
 <sub>Keywords: world banknote collection · paper money · banknotes · foreign currency · numismatics · currency collector · world currencies · collection tracker · money collection app · offline PWA · 世界纸币图鉴 · 纸币收藏 · 外币收藏 · 钱币收藏 · 纸币图鉴 · 集钞 · 世界货币 · 收藏管理 · 离线应用</sub>
