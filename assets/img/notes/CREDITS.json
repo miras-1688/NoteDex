@@ -3442,5 +3442,40 @@
   "source": "https://meshok-monet.net/info/bonistics/uncos/b31102024",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "2025 系列"
+ },
+ "CL:1000": {
+  "img": "assets/img/notes/CL-1000.webp",
+  "credit": "智利 1000 比索纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/chilep161kb296k1000-pesos2020",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行版"
+ },
+ "CL:2000": {
+  "img": "assets/img/notes/CL-2000.webp",
+  "credit": "智利 2000 比索纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/chilep162fb297f2000-pesos2021",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行版"
+ },
+ "CL:5000": {
+  "img": "assets/img/notes/CL-5000.webp",
+  "credit": "智利 5000 比索纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/chilep163b298e5000-pesos2021",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行版"
+ },
+ "CL:10000": {
+  "img": "assets/img/notes/CL-10000.webp",
+  "credit": "智利 10000 比索纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/chilep164ib299i10000-pesos2021",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行版"
+ },
+ "CL:20000": {
+  "img": "assets/img/notes/CL-20000.webp",
+  "credit": "智利 20000 比索纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/chilep165b30020000-pesos2020",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行版"
  }
 }

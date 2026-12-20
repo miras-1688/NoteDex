@@ -27,6 +27,10 @@
     });
   }
   function num(v) { var n = parseFloat(v); return isFinite(n) ? n : 0; }
+  // 只接受 #rgb / #rrggbb / #rrggbbaa，防止导入的备份文件往 style 里注入任意 CSS
+  function safeColor(v, fallback) {
+    return /^#([0-9a-f]{3}|[0-9a-f]{6}|[0-9a-f]{8})$/i.test(String(v || "")) ? String(v) : fallback;
+  }
   function money(n) {
     n = Math.round(num(n) * 100) / 100;
     var s = (Math.abs(n % 1) > 0.001) ? n.toFixed(2) : String(Math.round(n));
@@ -227,9 +231,9 @@
         var key = c.id + ":" + n.id;
         if (used[key] || hidden[key]) return;
         used[key] = true;
-        notes.push(Object.assign({}, n, { key: key, color: n.color || "#6f8fa8" }));
+        notes.push(Object.assign({}, n, { key: key, color: safeColor(n.color, "#6f8fa8") }));
       });
-      out.push(Object.assign({ continent: "AS", flag: "🏳️", tint: "#5ab8ff" }, c, { notes: notes, custom: extraC.indexOf(c) >= 0 }));
+      out.push(Object.assign({ continent: "AS", flag: "🏳️" }, c, { tint: safeColor(c.tint, "#5ab8ff"), notes: notes, custom: extraC.indexOf(c) >= 0 }));
     });
     return out;
   }
@@ -259,9 +263,12 @@
     Object.keys(state.want || {}).forEach(function (k) {
       if (state.want[k] && !state.owned[k]) wantCount++;
     });
-    return { cat: cat, total: total, owned: owned, completed: completed, countries: cat.length, spent: spent, byCont: byCont, want: wantCount };
+    var index = {};
+    cat.forEach(function (c) { c.notes.forEach(function (n) { index[n.key] = { c: c, n: n }; }); });
+    return { cat: cat, index: index, total: total, owned: owned, completed: completed, countries: cat.length, spent: spent, byCont: byCont, want: wantCount };
   }
-  function findNote(key) {
+  function findNote(key, index) {
+    if (index && index[key]) return index[key];
     var i = key.indexOf(":");
     if (i < 0) return null;
     var cid = key.slice(0, i), nid = key.slice(i + 1);
@@ -278,14 +285,6 @@
       if (o.photoUrl) return true;
     }
     return !!n.img; // 内置照片：未收录也显示
-  }
-  function photoSrc(n, o) {
-    if (!o) return "";
-    if (!localPhotos.has(n.key)) {
-      if (o.photoUrl) return o.photoUrl;
-      if (n.img) return n.img;
-    }
-    return "";
   }
   function illustrationHtml(c, n) {
     var r = rng(hashStr(n.key || n.id || "note"));
@@ -505,7 +504,6 @@
     } else {
       foot = '<span class="nc-hint">' + (wanted ? "♥ 在心愿单" : "点击查看") + "</span>";
     }
-    var lenCls = String(n.label).length >= 6 ? " sm" : "";
     return '<div class="note-card ' + cls + (photo ? " has-photo" : "") + (n.legacy ? " legacy" : "") + '" role="button" tabindex="0" data-key="' + esc(n.key) + '" data-note="' + esc(n.id) + '" style="--art:' + esc(n.color || "#6f8fa8") + '">' +
       '<div class="nc-top"><span class="nc-no">No.' + pad2(j + 1) + ((o && o.extras && o.extras.length) ? ' <span class="nc-cnt" title="共 ' + (1 + o.extras.length) + ' 张">' + (1 + o.extras.length) + "</span>" : "") + (n.legacy ? '<em class="nc-era">✦ ' + esc(eraText(n)) + "</em>" : "") + "</span><span class=\"nc-tags\">" + tags + "</span></div>" +
       '<div class="nc-art' + (photo ? " has-photo" : "") + '">' + artHtml(c, n, o) +
@@ -699,6 +697,8 @@
     sheetOpen = false;
     wrap.classList.remove("open");
     if ($("#lightbox").hidden) document.body.classList.remove("no-scroll");
+    // 弹层里改的品相 / 价格 / 日期是即时保存的，关闭时让下面的卡片同步刷新
+    refreshUnderlying();
     setTimeout(function () { if (!sheetOpen) { wrap.hidden = true; $("#sheet").innerHTML = ""; } }, 220);
   }
 
@@ -726,7 +726,6 @@
     var groupNotes = c.notes.filter(function (x) { return !!x.legacy === !!n.legacy && (x.legacy || "") === (n.legacy || ""); });
     var j = groupNotes.indexOf(n);
     var wanted = !!state.want[key] && !o;
-    var lenCls = String(n.label).length >= 6 ? " sm" : "";
     var preset = (window.NOTEDEX_DATA.countries || []).filter(function (x) { return x.id === c.id; })[0];
     var isPresetNote = !!(preset && preset.notes.some(function (x) { return x.id === noteId; }));
     var photo = hasPhoto(n, o);
@@ -927,7 +926,11 @@
         fPhoto.value = "";
       });
       var btnUrl = $("#btnUrl");
-      if (btnUrl) btnUrl.addEventListener("click", function () { $("#urlRow").hidden = !$("#urlRow").hidden; var inp = $("#fPhotoUrl"); if (!inp.hidden) inp.focus(); });
+      if (btnUrl) btnUrl.addEventListener("click", function () {
+        var row = $("#urlRow");
+        row.hidden = !row.hidden;
+        if (!row.hidden) $("#fPhotoUrl").focus();
+      });
       var btnUrlSave = $("#btnUrlSave");
       if (btnUrlSave) btnUrlSave.addEventListener("click", function () {
         var v = $("#fPhotoUrl").value.trim();
@@ -1190,7 +1193,7 @@
 
     var recent = [];
     Object.keys(state.owned).forEach(function (key) {
-      var f = findNote(key);
+      var f = st.index[key];
       if (!f) return;
       recent.push({ c: f.c, n: f.n, o: state.owned[key] });
     });
@@ -1205,7 +1208,7 @@
 
     var wants = Object.keys(state.want || {}).filter(function (k) { return state.want[k] && !state.owned[k]; });
     var wantRows = wants.slice(0, 12).map(function (key) {
-      var f = findNote(key);
+      var f = st.index[key];
       if (!f) return "";
       return '<button class="rc-row" data-key="' + esc(key) + '" style="--tint:' + esc(f.c.tint || "#5ab8ff") + '">' +
         '<i class="rc-dot">' + flagHtml(f.c, "rc-flag") + "</i>" +
@@ -1405,6 +1408,20 @@
         '<p class="hint tiny">换设备时输入同一个密码即可恢复。断开后本机数据保留。图片链接随收藏同步；本机上传的照片不同步。</p>';
     }
 
+    // 「关于图鉴」里的数字全部从当前内置数据实时统计，避免改数据后文案过时
+    var baseC = (window.NOTEDEX_DATA && window.NOTEDEX_DATA.countries) || [];
+    var statTotal = 0, statLegacy = 0, statPhotos = 0, statPhotoRegions = 0;
+    baseC.forEach(function (c) {
+      var hasPhoto = false;
+      (c.notes || []).forEach(function (n) {
+        statTotal++;
+        if (n.legacy) statLegacy++;
+        if (n.img) { statPhotos++; hasPhoto = true; }
+      });
+      if (hasPhoto) statPhotoRegions++;
+    });
+    var statCurrent = statTotal - statLegacy;
+
     var hiddenCount = (state.hidden || []).length;
     var html =
       '<div class="hero compact"><div class="hero-title">⚙️ 设置</div></div>' +
@@ -1424,10 +1441,10 @@
 
       '<div class="panel about"><h2>📖 关于图鉴</h2>' +
         '<ul class="about-list">' +
-          "<li><b>收录范围</b>：全世界 152 个国家和地区、936 个当前流通纸币面额（按 ISO 货币归并，欧元区、西非/中非法郎区等共用货币合并为一张地区卡）。</li>" +
+          "<li><b>收录范围</b>：全世界 " + baseC.length + " 个国家和地区、" + statTotal + " 个纸币面额（现行流通 " + statCurrent + " + 往期版别 " + statLegacy + "，全部计入收藏进度；按 ISO 货币归并，欧元区、西非/中非法郎区等共用货币合并为一张地区卡）。</li>" +
           "<li><b>只按面额算</b>：不区分年份、签名与发行版别；纪念钞、已停止流通的旧版、硬币与辅币不计入。</li>" +
           "<li><b>少见面额</b>：标有「少见」的面额仍计入全套，但会单独提示（如老挝 500 基普、美国 2 美元、台湾 200 / 2,000 元）。</li>" +
-          "<li><b>纸币照片</b>：点「收进图鉴」后，卡片会用对应纸币色块的动漫卡框显示正面真实照片——内置 450 张、覆盖 69 个国家/地区（越南 13 张为作者自摄）（美国公共领域、老挝 CC BY-SA 4.0，其余为公开网页参考图；统一纯白底、摆正、640×320），出处见 <code>assets/img/notes/CREDITS.json</code>；其他国家可用面额详情页的 📷 拍自己的钞 / 贴图片链接，或地区页的「批量加照片」一次选多张（文件名带面额数字自动匹配），都会统一成 2:1（640×320）横版并只保存在本机。</li>" +
+          "<li><b>纸币照片</b>：内置 " + statPhotos + " 张真钞正面照片、覆盖 " + statPhotoRegions + " 个国家/地区（越南等 17 张为作者自摄，美元为公共领域，老挝部分为 CC BY-SA 4.0，其余为公开网页参考图；统一纯白底、摆正、640×320），出处见 <code>assets/img/notes/CREDITS.json</code>。收进图鉴后卡片会用对应纸币色块的动漫卡框展示照片；还没有内置照片的面额，未收录时显示「?」占位卡、收录后显示卡通卡面，可用面额详情页的 📷 换照片 / 🔗 图片链接，或地区页的「批量加照片」一次选多张（文件名带面额数字自动匹配），都会统一成 2:1（640×320）横版并只保存在本机。</li>" +
           "<li><b>数据说明</b>：面额表整理自开源数据（mledoze/countries、iso4217-currencies-data）并人工校对部分地区，仅供参考；发现出入可在地区页自行增删面额。</li>" +
         "</ul>" +
         '<p class="hint tiny center">NoteDex · 开源动漫卡册风纸币图鉴 · MIT License</p>' +
@@ -1505,6 +1522,7 @@
     if (navigator.onLine === false) { dirty = true; updateLed(); if (!opts.silent) toast("当前离线，联网后会自动同步"); return Promise.resolve(false); }
     var base = SYNC_API.replace(/\/+$/, "");
     pushing = true; updateLed();
+    var requeue = false; // 推送途中又有新改动 → 这次成功后需要再推一次
     return fetch(base + "/api/state", { headers: { "X-User": sync.uid }, cache: "no-store" })
       .then(function (res) {
         if (!res.ok) throw new Error("HTTP " + res.status);
@@ -1520,13 +1538,16 @@
           if (!opts.silent) toast("已从云端同步 ✓");
           return true;
         }
+        var sending = JSON.stringify(state);
+        var sentAt = state.updatedAt;
         return fetch(base + "/api/state", {
           method: "POST",
           headers: { "X-User": sync.uid, "Content-Type": "application/json" },
-          body: JSON.stringify(state)
+          body: sending
         }).then(function (put) {
           if (!put.ok) throw new Error("HTTP " + put.status);
-          dirty = false;
+          if (state.updatedAt === sentAt) dirty = false;
+          else requeue = true;
           sync.last = Date.now(); saveSync();
           if (!opts.silent) toast("已同步到云端 ✓");
           else if (opts.onLogin) toast("已连接并同步 ✓");
@@ -1534,11 +1555,15 @@
         });
       })
       .catch(function (e) {
-        dirty = true;
+        dirty = true; requeue = false;
         if (!opts.silent) toast("同步失败：" + (e && e.message ? e.message : "网络错误"));
         return false;
       })
-      .then(function (r) { pushing = false; updateLed(); return r; });
+      .then(function (r) {
+        pushing = false; updateLed();
+        if (requeue) { requeue = false; queuePush(); }
+        return r;
+      });
   }
 
   /* ───────── 导入导出 ───────── */

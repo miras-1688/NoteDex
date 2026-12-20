@@ -47,6 +47,8 @@ ok((await ev("document.querySelectorAll('#homeList .country-card').length")) ===
 ok((await ev("document.querySelectorAll('#homeList .cont-sec').length")) === 6, "按 6 个大洲分组");
 ok((await ev("document.querySelector('.hero .stat b').textContent.trim()")) === "0/964", "初始 0/964");
 ok((await ev("!!document.querySelector('#contChips [data-cont=\"EU\"]')")) === true, "大洲分类 chips 存在");
+ok((await ev("document.querySelectorAll('link[href*=\"googleapis\"], link[href*=\"gstatic\"], script[src*=\"googleapis\"]').length")) === 0, "页面不依赖外部 Google 字体");
+ok((await ev("document.fonts.size > 0 && [...document.styleSheets].some(s => (s.href || '').indexOf('assets/fonts/fonts.css') >= 0)")) === true, "自托管字体样式表已加载");
 
 // 大洲筛选
 await ev("document.querySelector('#contChips [data-cont=\"EU\"]').click(); 0"); await sleep(250);
@@ -82,6 +84,8 @@ await ev("document.querySelector('[data-cond=\"XF\"]').click(); 0"); await sleep
 ok((await state()).owned["LA:500"].cond === "XF", "品相切换为 XF");
 ok((await ev("!!document.getElementById('fPhoto') && !!document.getElementById('btnUrl')")) === true, "已收录后有照片工具");
 await ev("document.querySelector('#sheet .js-close').click(); 0"); await sleep(350);
+ok((await ev("document.querySelector('.note-card.owned[data-note=\"500\"] .nc-price')?.textContent")) === "¥15", "关闭弹层后卡片同步显示新价格");
+ok((await ev("document.querySelector('.note-card.owned[data-note=\"500\"] .nc-rank')?.textContent")) === "XF", "关闭弹层后卡片同步显示新品相");
 
 // 心愿单 + 收录（未收录卡片）
 await ev("document.querySelector('.note-card.locked').click(); 0"); await sleep(400); // LA:1000
@@ -136,6 +140,7 @@ await ev("document.querySelector('.pr-row[data-cont=\"EU\"]').click(); 0"); awai
 ok((await ev("document.querySelectorAll('#homeList .country-card').length")) === 20, "点大洲进度跳回图鉴并筛选");
 await ev("location.hash='#/settings'; 0"); await sleep(400);
 ok((await ev("!!document.getElementById('syncGo') && !!document.getElementById('expBtn')")) === true, "设置页同步与导出入口存在");
+ok((await ev("(function(){var t=document.querySelector('#view-settings .about-list').textContent;var cs=window.NOTEDEX_DATA.countries;var n=cs.reduce(function(a,c){return a+c.notes.length;},0);var p=cs.reduce(function(a,c){return a+c.notes.filter(function(x){return x.img;}).length;},0);return t.indexOf(n+' 个纸币面额')>=0 && t.indexOf(p+' 张真钞正面照片')>=0;})()")) === true, "关于图鉴的数字随数据实时统计");
 
 ok(errors.length === 0, "无 JS 运行时错误" + (errors.length ? "：" + errors.join(" | ") : ""));
 ws.close();
