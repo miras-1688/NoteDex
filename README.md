@@ -12,31 +12,43 @@
 
 [![Regions](https://img.shields.io/badge/regions-152-ff7a6b?style=for-the-badge)](#)
 [![Denominations](https://img.shields.io/badge/denominations-964-ffb03b?style=for-the-badge)](#)
-[![Photos](https://img.shields.io/badge/real_photos-541-3ddc97?style=for-the-badge)](#)
+[![Photos](https://img.shields.io/badge/real_photos-546-3ddc97?style=for-the-badge)](#)
 [![PWA](https://img.shields.io/badge/PWA-offline_ready-5ab8ff?style=for-the-badge)](#)
 [![License](https://img.shields.io/badge/license-MIT-9b7bff?style=for-the-badge)](LICENSE)
 
 <sub>纯静态 HTML / CSS / JavaScript · 零依赖 · 不用注册 · 本地优先 · 可选云同步 · MIT</sub>
 
 <a href="https://miras-1688.github.io/NoteDex/">
-  <img src="docs/hero.png" width="920" alt="NoteDex 首页：我的纸币图鉴，大洲分类、国旗卡片与进度条">
+  <img src="docs/us.png" width="920" alt="NoteDex 美国地区页：1 / 2 / 5 / 10 / 20 / 50 / 100 美元 + 金箔 2 美元纪念版">
 </a>
 
 <sub>打开网页就能用；手机 / 平板浏览器里「添加到主屏幕」，离线也能翻卡册。</sub>
 
 </div>
 
-## 展示界面｜美元
+## 展示界面｜九大货币
 
 <table>
   <tr>
-    <td align="center"><strong>1 美元</strong><br><img src="assets/img/notes/US-1.webp" width="210" alt="美国 1 美元纸币正面"></td>
-    <td align="center"><strong>20 美元</strong><br><img src="assets/img/notes/US-20.webp" width="210" alt="美国 20 美元纸币正面"></td>
-    <td align="center"><strong>100 美元</strong><br><img src="assets/img/notes/US-100.webp" width="210" alt="美国 100 美元纸币正面"></td>
+    <td align="center"><strong>美元 · 100</strong><br><img src="assets/img/notes/US-100.webp" width="190" alt="美国 100 美元纸币正面"></td>
+    <td align="center"><strong>欧元 · 100</strong><br><img src="assets/img/notes/EU-100.webp" width="190" alt="欧元区 100 欧元纸币正面"></td>
+    <td align="center"><strong>英镑 · 50</strong><br><img src="assets/img/notes/GB-50.webp" width="190" alt="英国 50 英镑纸币正面"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>日元 · 10,000</strong><br><img src="assets/img/notes/JP-10000.webp" width="190" alt="日本 10,000 日元纸币正面"></td>
+    <td align="center"><strong>人民币 · 100</strong><br><img src="assets/img/notes/CN-100.webp" width="190" alt="中国 100 元人民币纸币正面"></td>
+    <td align="center"><strong>瑞士法郎 · 100</strong><br><img src="assets/img/notes/CH-100.webp" width="190" alt="瑞士 100 法郎纸币正面"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>澳元 · 100</strong><br><img src="assets/img/notes/AU-100.webp" width="190" alt="澳大利亚 100 澳元纸币正面"></td>
+    <td align="center"><strong>加元 · 100</strong><br><img src="assets/img/notes/CA-100.webp" width="190" alt="加拿大 100 加元纸币正面"></td>
+    <td align="center"><strong>港币 · 1,000</strong><br><img src="assets/img/notes/HK-1000-hsbc.webp" width="190" alt="香港 1,000 港元纸币正面"></td>
   </tr>
 </table>
 
-> 内置 **546 张**真钞正面照片，覆盖 **80 个国家 / 地区**，全部走同一套处理管线（见[照片规范](#照片规范)）：纯白底、摆正平视、统一 640×320。
+<p align="center"><sub>美元 · 欧元 · 英镑 · 日元 · 人民币 · 瑞士法郎 · 澳元 · 加元 · 港币 —— 九大货币真钞正面，纯白底、摆正平视、统一 640×320</sub></p>
+
+> 内置 **546 张**真钞正面照片，覆盖 **81 个国家 / 地区**，全部走同一套处理管线（见[照片规范](#照片规范)）。
 
 ## 核心体验
 
@@ -62,9 +74,9 @@
 | 欧洲 | 20 | 123 | 119 张（20 个地区） |
 | 非洲 | 42 | 231 | 21 张（4 个地区） |
 | 北美洲 | 20 | 131 | 19 张（3 个地区） |
-| 南美洲 | 12 | 93 | 39 张（3 个地区） |
+| 南美洲 | 12 | 93 | 44 张（4 个地区） |
 | 大洋洲 | 9 | 47 | 10 张（2 个地区） |
-| **合计** | **152** | **964** | **546 张 / 80 个地区** |
+| **合计** | **152** | **964** | **546 张 / 81 个地区** |
 
 > 暂缺 7 个面额（所在地区其它面额有照片）：巴林 10、伊朗 5,000,000、乌兹别克斯坦 2,000、波黑 200、冰岛 10,000、北马其顿 50、塞尔维亚 5,000。其余没有内置照片的面额：未收录时显示「?」占位卡，收录后显示卡通卡面，可在地区页用「批量加照片」自己补。
 
@@ -129,4 +141,4 @@ NoteDex/
 
 ## English
 
-**NoteDex** is a lightweight anime card-binder style world banknote collection dex — a pure static, zero-dependency PWA covering **152 countries/regions, 964 denominations and 541 real banknote photos** (pure white background, rectified, uniform 640×320). Track condition, price, date, source and notes; wishlist; custom notes/regions; batch photo import; JSON backup; optional Cloudflare Worker sync. Code MIT licensed; see `CREDITS.json` for photo credits.
+**NoteDex** is a lightweight anime card-binder style world banknote collection dex — a pure static, zero-dependency PWA covering **152 countries/regions, 964 denominations and 546 real banknote photos** (pure white background, rectified, uniform 640×320). Track condition, price, date, source and notes; wishlist; custom notes/regions; batch photo import; JSON backup; optional Cloudflare Worker sync. Code MIT licensed; see `CREDITS.json` for photo credits.
