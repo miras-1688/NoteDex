@@ -3540,5 +3540,61 @@
   "source": "https://www.ebanknoteshop.com/falkland-islandsp16b222a50-pounds1990",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "现行流通版"
+ },
+ "UY:20": {
+  "img": "assets/img/notes/UY-20.webp",
+  "credit": "乌拉圭 20 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/uruguayb56020-pesos-uruguayos2020",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "UY:50": {
+  "img": "assets/img/notes/UY-50.webp",
+  "credit": "乌拉圭 50 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/uruguayb56150-pesos-uruguayos2020",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "GY:2000": {
+  "img": "assets/img/notes/GY-2000.webp",
+  "credit": "圭亚那 2,000 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/guyanab1212000-dollars2022ab",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "PY:5000": {
+  "img": "assets/img/notes/PY-5000.webp",
+  "credit": "巴拉圭 5,000 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/paraguayp234bb857d5000-guarani2022",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "PY:20000": {
+  "img": "assets/img/notes/PY-20000.webp",
+  "credit": "巴拉圭 20,000 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/paraguayp238b862b20-000-guarani2017series-h",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "PY:100000": {
+  "img": "assets/img/notes/PY-100000.webp",
+  "credit": "巴拉圭 100,000 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/paraguayp246b864e100-000-guarani2024serie-l",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "CO:10000": {
+  "img": "assets/img/notes/CO-10000.webp",
+  "credit": "哥伦比亚 10,000 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/colombiap460c10-000-pesos2018ad",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "CO:50000": {
+  "img": "assets/img/notes/CO-50000.webp",
+  "credit": "哥伦比亚 50,000 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/colombia50-k",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  }
 }
