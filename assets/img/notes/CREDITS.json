@@ -1435,28 +1435,31 @@
  },
  "IL:20": {
   "img": "assets/img/notes/IL-20.webp",
-  "credit": "以色列 20 纸币正面 · 来源网页 banknote24.eu",
-  "source": "https://www.banknote24.eu/contents/en-us/p5536_Israel-20-Shenkels-2015-Unc.html",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "以色列 20 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/israel/20/new-sheqalim/2017-2021/8096",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "IL:50": {
   "img": "assets/img/notes/IL-50.webp",
-  "credit": "以色列 50 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-azii/izrail/izrail-50-shekelej-2014-g-israel-50-new-sheqalim-2014-p66b-unc",
+  "credit": "以色列 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/israel/50/new-sheqalim/2013-2022/8093",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
-  "series": "新谢克尔系列（2014）"
+  "series": "现行流通版"
  },
  "IL:100": {
   "img": "assets/img/notes/IL-100.webp",
-  "credit": "以色列 100 纸币正面 · 来源网页 kladokop.ru",
-  "source": "https://www.kladokop.ru/bonistika/banknoty-stran-blizhnego-vostoka/100-shekelei-1979-goda-pick-47a-izrail-p2z5/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "以色列 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/israel/100/new-sheqalim/2017-2020/8095",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "IL:200": {
   "img": "assets/img/notes/IL-200.webp",
-  "credit": "以色列 200 纸币正面 · 来源网页 shopofmoney.com",
-  "source": "https://shopofmoney.com/catalog/sredniy-vostok/izrail/izrail-200-shekeley/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "以色列 200 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/israel/200/new-sheqalim/2015-2020/8094",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "JO:1": {
   "img": "assets/img/notes/JO-1.webp",
