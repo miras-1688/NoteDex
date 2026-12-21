@@ -602,82 +602,87 @@
  },
  "MO:10-bnu": {
   "img": "assets/img/notes/MO-10-bnu.webp",
-  "credit": "澳门 10 纸币正面 · 来源网页 numizmat.ru",
-  "source": "https://numizmat.ru/archive/banknoty-azii/bw_00332_10_patak_2024_goda_makao_banco_nacional_ultramarino/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "澳门 10 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/macau/10/patacas/2020/21356",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2020 年版"
  },
  "MO:10-boc": {
   "img": "assets/img/notes/MO-10-boc.webp",
-  "credit": "澳门 10 纸币正面 · 来源网页 shopofmoney.com",
-  "source": "https://shopofmoney.com/catalog/aziya/makao-10-patak-bank-of-china_2013_2/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "澳门 10 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/macau/10/patacas/2020/21357",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2020 年版"
  },
  "MO:20-bnu": {
   "img": "assets/img/notes/MO-20-bnu.webp",
-  "credit": "澳门 20 纸币正面 · 来源网页 numizmat.ru",
-  "source": "https://numizmat.ru/catalog/banknoty-azii/bw_00334_20_patak_2024_goda_makao_banco_nacional_ultramarino/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "澳门 20 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/macau/20/patacas/2020/21372",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2020 年版"
  },
  "MO:20-boc": {
   "img": "assets/img/notes/MO-20-boc.webp",
-  "credit": "澳门 20 纸币正面 · 来源网页 ma-shops.co.uk",
-  "source": "https://www.ma-shops.co.uk/abram/item.php?id=2126",
+  "credit": "澳门 20 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/macau/20/patacas/2020/21373",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
-  "crop": [
-   150,
-   125,
-   1095,
-   615
-  ]
+  "series": "2020 年版"
  },
  "MO:50-bnu": {
   "img": "assets/img/notes/MO-50-bnu.webp",
-  "credit": "澳门 50 纸币正面 · 来源网页 realbanknotes.com",
-  "source": "https://www.realbanknotes.com/banknote/23611-Macau-p32-50-Patacas-from-1945",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "澳门 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/macau/50/patacas/2020/21386",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2020 年版"
  },
  "MO:50-boc": {
   "img": "assets/img/notes/MO-50-boc.webp",
-  "credit": "澳门 50 纸币正面 · 来源网页 shopofmoney.com",
-  "source": "https://shopofmoney.com/catalog/aziya/makao/makao-50-patak-bank-of-china-110c/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "澳门 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/macau/50/patacas/2020/21387",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2020 年版"
  },
  "MO:100-boc": {
   "img": "assets/img/notes/MO-100-boc.webp",
-  "credit": "澳门 100 纸币正面 · 来源网页 en.shopofmoney.com",
-  "source": "https://en.shopofmoney.com/catalog/aziya/makao/makao-100-patak-bank-of-china-111c/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "澳门 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/macau/100/patacas/2020/21404",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2020 年版"
  },
  "MO:100-bnu": {
   "img": "assets/img/notes/MO-100-bnu.webp",
-  "credit": "澳门 100-bnu 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-azii/makao/makao-100-pataka-2013-god-macau-100-patacas-2013-year-p-82c-2-unc",
+  "credit": "澳门 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/macau/100/patacas/2020/21403",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
-  "series": "2013 年版"
+  "series": "2020 年版"
  },
  "MO:500-bnu": {
   "img": "assets/img/notes/MO-500-bnu.webp",
-  "credit": "澳门 500 纸币正面 · 来源网页 realbanknotes.com",
-  "source": "https://www.realbanknotes.com/banknote/86163-Macau-p90C-500-Pataca-from-2025",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "澳门 500 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/macau2-note-set-500100-patacasboc-b238bnu-b922020",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2020 年版"
  },
  "MO:500-boc": {
   "img": "assets/img/notes/MO-500-boc.webp",
-  "credit": "澳门 500 纸币正面 · 来源网页 shopofmoney.com",
-  "source": "https://shopofmoney.com/catalog/aziya/makao/makao-500-patak-bank-of-china/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "澳门 500 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/macau2-note-set-500-1000patacasboc-b239ab240a2020",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2020 年版"
  },
  "MO:1000-bnu": {
   "img": "assets/img/notes/MO-1000-bnu.webp",
-  "credit": "澳门 1,000 纸币正面 · 来源网页 en.shopofmoney.com",
-  "source": "https://en.shopofmoney.com/catalog/aziya/makao/makao-1000-patak-p84c/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "澳门 1,000 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/macau2-note-set-500100-patacasboc-b238bnu-b922020",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2020 年版"
  },
  "MO:1000-boc": {
   "img": "assets/img/notes/MO-1000-boc.webp",
-  "credit": "澳门 1,000 纸币正面 · 来源网页 en.shopofmoney.com",
-  "source": "https://en.shopofmoney.com/catalog/aziya/makao-1000-patak-bank-of-china/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "澳门 1,000 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/macau2-note-set-500-1000patacasboc-b239ab240a2020",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2020 年版"
  },
  "TW:100": {
   "img": "assets/img/notes/TW-100.webp",
