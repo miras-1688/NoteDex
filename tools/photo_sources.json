@@ -237,7 +237,7 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "拉玛十世系列（2018）",
       "side": "obverse",
-      "verified": "2026-12-18"
+      "verified": "2026-12-21"
     },
     "MY:1": {
       "url": "https://static.kladokop.ru/cache/img/75/35/7535a833299414c9d61572165c568929_rightxbottom.jpg",
@@ -392,7 +392,7 @@
     "SG:2": {
       "url": "",
       "credit": "新加坡 2 纸币正面 · 来源网页 wikimedia",
-      "source": "",
+      "source": "https://commons.wikimedia.org/",
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "肖像系列 Portrait Series",
       "side": "obverse",
@@ -401,7 +401,7 @@
     "SG:5": {
       "url": "",
       "credit": "新加坡 5 纸币正面 · 来源网页 wikimedia",
-      "source": "",
+      "source": "https://commons.wikimedia.org/",
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "肖像系列 Portrait Series",
       "side": "obverse",
@@ -410,7 +410,7 @@
     "SG:10": {
       "url": "",
       "credit": "新加坡 10 纸币正面 · 来源网页 wikimedia",
-      "source": "",
+      "source": "https://commons.wikimedia.org/",
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "肖像系列 Portrait Series",
       "side": "obverse",
@@ -419,7 +419,7 @@
     "SG:50": {
       "url": "",
       "credit": "新加坡 50 纸币正面 · 来源网页 wikimedia",
-      "source": "",
+      "source": "https://commons.wikimedia.org/",
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "肖像系列 Portrait Series",
       "side": "obverse",
@@ -428,7 +428,7 @@
     "SG:100": {
       "url": "",
       "credit": "新加坡 100 纸币正面 · 来源网页 wikimedia",
-      "source": "",
+      "source": "https://commons.wikimedia.org/",
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "肖像系列 Portrait Series",
       "side": "obverse",
@@ -963,7 +963,8 @@
       "url": "https://media2.allnumis.com/15948/20-rupees-2012_15948_0659519fb373d139cL.jpg",
       "credit": "印度 20 纸币正面 · 来源网页 allnumis.com",
       "source": "https://www.allnumis.com/banknotes-catalog/india/2013-issue/20-rupees-2012-5090",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "verified": "2026-12-21"
     },
     "IN:50": {
       "url": "https://www.numiscollection.com/upload/image/india-50-rupees---gandhi---2021---pnew-p-image-139944-grande.jpg",
@@ -1113,7 +1114,7 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "2010 系列（2016 印）",
       "side": "obverse",
-      "verified": "2026-12-20"
+      "verified": "2026-12-21"
     },
     "LK:1000": {
       "url": "https://bonist-shop.ru/image/cache/catalog/SriLanka/bonscan_08-25-2021_00049-1280x720.jpg",
@@ -1839,7 +1840,7 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "2015 新版（AH 1436）",
       "side": "obverse",
-      "verified": "2026-12-18"
+      "verified": "2026-12-21"
     },
     "AE:20": {
       "url": "https://i.ebayimg.com/images/g/IL0AAOSwn~JdsXHo/s-l1600.jpg",
@@ -2085,10 +2086,13 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "AL:500": {
-      "url": "https://numizmat.ru/upload/resize_cache/iblock/1d1/1000_1000_1/ab0d7yzaco0u9b8vc3qkl0bqhs2viewl.jpg",
-      "credit": "阿尔巴尼亚 500 纸币正面 · 来源网页 numizmat.ru",
-      "source": "https://numizmat.ru/catalog/banknoty-evropy/bw_00360_500_lek_1996_goda_albaniya/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/albania/500_lek_-2020-obverse.jpg",
+      "credit": "阿尔巴尼亚 500 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/albania/500/leke/2020/327",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2019–2020 年版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "BY:10": {
       "url": "https://banknotego.ru/image/cache/catalog/SNG/BELARUS/p38a/banknota-belarus-10-desyat-rublei-pick-38a-unc.-800x600.JPG",
@@ -2352,7 +2356,8 @@
       "url": "https://shopofmoney.com/upload/iblock/64e/z7x3v20i004aud26ho35cwy9bkxptv4v.jpg",
       "credit": "北马其顿 500 纸币正面 · 来源网页 shopofmoney.com",
       "source": "https://shopofmoney.com/catalog/evropa/makedoniya/makedoniya-500-denar-2014/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "verified": "2026-12-21"
     },
     "NO:50": {
       "url": "https://bonist-shop.ru/image/cache/catalog/norvegiya/P-53_4201124435_02-1280x720.jpg",
@@ -2454,7 +2459,8 @@
       "url": "https://shopofmoney.com/upload/iblock/6a4/vnjadgw2disd11lq2b2in22updvizf12.jpg",
       "credit": "罗马尼亚 100 纸币正面 · 来源网页 shopofmoney.com",
       "source": "https://shopofmoney.com/catalog/evropa/rumyniya/rumyniya-100-ley-2024/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "verified": "2026-12-21"
     },
     "RO:200": {
       "url": "https://www.abanknote.com/storage/images/romania/200_lei_coa_with_crown_-2018_2025-obverse.jpg",
@@ -2469,7 +2475,8 @@
       "url": "https://media2.allnumis.com/15905/10-03-2015/_15905_47912110e88530L.jpg",
       "credit": "罗马尼亚 500 纸币正面 · 来源网页 allnumis.com",
       "source": "https://www.allnumis.com/banknotes-catalog/romania/2005-2005-issue-500-lei/500-lei-20052009-4198",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "verified": "2026-12-21"
     },
     "RU:5": {
       "url": "https://cdn.insales-shop.ru/images/products/1/6086/807819206/1.jpg",
@@ -2708,7 +2715,7 @@
     "GB:5": {
       "url": "",
       "credit": "英国 5 纸币正面 · 来源网页 wikimedia",
-      "source": "",
+      "source": "https://commons.wikimedia.org/",
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "英格兰银行聚合物钞（2016）",
       "side": "obverse",
@@ -2717,7 +2724,7 @@
     "GB:10": {
       "url": "",
       "credit": "英国 10 纸币正面 · 来源网页 wikimedia",
-      "source": "",
+      "source": "https://commons.wikimedia.org/",
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "英格兰银行聚合物钞（2017）",
       "side": "obverse",
@@ -2726,7 +2733,7 @@
     "GB:20": {
       "url": "",
       "credit": "英国 20 纸币正面 · 来源网页 wikimedia",
-      "source": "",
+      "source": "https://commons.wikimedia.org/",
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "英格兰银行聚合物钞（2020）",
       "side": "obverse",
@@ -2754,10 +2761,13 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "AL:1000": {
-      "url": "https://platform.keesingtechnologies.com/wp-content/uploads/2021/06/10000_leke_r.jpg",
-      "credit": "阿尔巴尼亚 1,000 纸币正面 · 来源网页 platform.keesingtechnologies.com",
-      "source": "https://platform.keesingtechnologies.com/albanias-new-1000-leke-and-10000-leke-banknotes/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/albania/1000_lek_-2019-obverse.jpg",
+      "credit": "阿尔巴尼亚 1,000 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/albania/1000/leke/2019/325",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2019–2020 年版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "AL:10000": {
       "url": "https://platform.keesingtechnologies.com/wp-content/uploads/2021/06/10000_leke_r.jpg",
@@ -2778,10 +2788,13 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "AL:5000": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Albania-5000-%28July-2019%29-back-600dpi.jpg",
-      "credit": "阿尔巴尼亚 5,000 纸币正面 · 来源网页 commons.wikimedia.org",
-      "source": "https://commons.wikimedia.org/wiki/File:Albania-5000-(July-2019)-back-600dpi.jpg",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/albania/5000_leke-2017_2019-obverse.jpg",
+      "credit": "阿尔巴尼亚 5,000 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/albania/5000/leke/2017-2019/324",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "2019–2020 年版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "AM:1000": {
       "url": "https://www.abanknote.com/storage/images/armenia/1000_dram_2018-2022-779-obverse.jpg",
@@ -3015,7 +3028,8 @@
       "url": "https://media2.allnumis.com/309/1000-denar-1992_309_517753246949b5fd2L.jpg",
       "credit": "北马其顿 1,000 纸币正面 · 来源网页 allnumis.com",
       "source": "https://www.allnumis.com/banknotes-catalog/macedonia/national-bank-1992-issue/1000-denar-1992-5559",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "verified": "2026-12-21"
     },
     "MK:2000": {
       "url": "https://numizmat.ru/upload/iblock/c57/mqcc4mz1dojt9f90c359x336n9w3keg0.jpg",
@@ -3057,7 +3071,8 @@
       "url": "https://media2.allnumis.com/15948/16-02-2019/2000-ruble-2017_15948_336429453be1ddL.jpg",
       "credit": "俄罗斯 2,000 纸币正面 · 来源网页 allnumis.com",
       "source": "https://www.allnumis.com/banknotes-catalog/russia/2017-issue/2000-rubles-2017-12293",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "verified": "2026-12-21"
     },
     "RU:5000": {
       "url": "https://www.abanknote.com/storage/images/russia/5000_roubles_2023-18527-obverse.jpg",
@@ -3699,7 +3714,7 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "2012–2019 系列",
       "side": "obverse",
-      "verified": "2026-12-19"
+      "verified": "2026-12-21"
     },
     "KE:50": {
       "url": "https://bonist-shop.ru/image/cache/catalog/Kenya/bonscan_10-20-2023_0043-1280x720.jpg",
@@ -3897,7 +3912,7 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "2010 系列",
       "side": "obverse",
-      "verified": "2026-12-20"
+      "verified": "2026-12-21"
     },
     "BR:50": {
       "url": "https://bonist-shop.ru/image/cache/catalog/braziliya/P246n_D0149003201A_01-1280x720.jpg",
@@ -3969,7 +3984,7 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "现行版",
       "side": "obverse",
-      "verified": "2026-12-20"
+      "verified": "2026-12-21"
     },
     "CL:2000": {
       "url": "https://www.ebanknoteshop.com/content/images/thumbs/0009311_chilep162gb297g2000-pesos2021_700.jpeg",
@@ -4896,7 +4911,7 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "现行流通版",
       "side": "obverse",
-      "verified": "2026-12-20"
+      "verified": "2026-12-21"
     },
     "ER:50": {
       "url": "https://www.abanknote.com/storage/images/eritrea/50_nakfa_2015-7462-obverse.jpg",
@@ -5004,7 +5019,7 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "现行流通版",
       "side": "obverse",
-      "verified": "2026-12-20"
+      "verified": "2026-12-21"
     },
     "GM:5": {
       "url": "https://www.abanknote.com/storage/images/gambia/5_dalasis_2019-2023-17670-obverse.jpg",
@@ -5463,7 +5478,7 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "现行流通版",
       "side": "obverse",
-      "verified": "2026-12-20"
+      "verified": "2026-12-21"
     },
     "MR:500": {
       "url": "https://www.abanknote.com/storage/images/mauritania/500_ouguiya_2017-2020-8640-obverse.jpg",
@@ -6057,7 +6072,7 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "现行流通版",
       "side": "obverse",
-      "verified": "2026-12-20"
+      "verified": "2026-12-21"
     },
     "ST:200": {
       "url": "https://www.abanknote.com/storage/images/sao-tome-and-principe/200_dobras_2020-13967-obverse.jpg",
@@ -6066,7 +6081,7 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "现行流通版",
       "side": "obverse",
-      "verified": "2026-12-20"
+      "verified": "2026-12-21"
     },
     "TZ:1000": {
       "url": "https://www.abanknote.com/storage/images/tanzania/1000_shillings_2010-2025-14858-obverse.jpg",
@@ -6318,7 +6333,7 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "现行流通版",
       "side": "obverse",
-      "verified": "2026-12-20"
+      "verified": "2026-12-21"
     },
     "ZW:20": {
       "url": "https://www.abanknote.com/storage/images/zimbabwe/20_zig_2024-8226-obverse.jpg",
@@ -6453,7 +6468,7 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "现行流通版",
       "side": "obverse",
-      "verified": "2026-12-20"
+      "verified": "2026-12-21"
     },
     "BZ:2": {
       "url": "https://www.ebanknoteshop.com/content/images/thumbs/0009200_belizepw73b3312-dollars2025_700.jpeg",
@@ -6624,7 +6639,7 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "现行流通版",
       "side": "obverse",
-      "verified": "2026-12-20"
+      "verified": "2026-12-21"
     },
     "CR:2000": {
       "url": "https://www.abanknote.com/storage/images/costa-rica/2000_colones_2018-2022-6084-obverse.jpg",
@@ -6633,7 +6648,7 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "现行流通版",
       "side": "obverse",
-      "verified": "2026-12-20"
+      "verified": "2026-12-21"
     },
     "CR:5000": {
       "url": "https://www.abanknote.com/storage/images/costa-rica/5000_colones_2018-6082-obverse.jpg",
@@ -7443,7 +7458,7 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "现行流通版",
       "side": "obverse",
-      "verified": "2026-12-20"
+      "verified": "2026-12-21"
     },
     "SB:50": {
       "url": "https://www.abanknote.com/storage/images/solomon-islands/50_dollars_2023-11736-obverse.jpg",
@@ -7551,7 +7566,7 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "现行流通版",
       "side": "obverse",
-      "verified": "2026-12-20"
+      "verified": "2026-12-21"
     },
     "VU:5000": {
       "url": "https://www.abanknote.com/storage/images/vanuatu/5000_vatu_2017-5056-obverse.jpg",

@@ -378,35 +378,35 @@
  "SG:2": {
   "img": "assets/img/notes/SG-2.webp",
   "credit": "新加坡 2 纸币正面 · 来源网页 wikimedia",
-  "source": "",
+  "source": "https://commons.wikimedia.org/",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "肖像系列 Portrait Series"
  },
  "SG:5": {
   "img": "assets/img/notes/SG-5.webp",
   "credit": "新加坡 5 纸币正面 · 来源网页 wikimedia",
-  "source": "",
+  "source": "https://commons.wikimedia.org/",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "肖像系列 Portrait Series"
  },
  "SG:10": {
   "img": "assets/img/notes/SG-10.webp",
   "credit": "新加坡 10 纸币正面 · 来源网页 wikimedia",
-  "source": "",
+  "source": "https://commons.wikimedia.org/",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "肖像系列 Portrait Series"
  },
  "SG:50": {
   "img": "assets/img/notes/SG-50.webp",
   "credit": "新加坡 50 纸币正面 · 来源网页 wikimedia",
-  "source": "",
+  "source": "https://commons.wikimedia.org/",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "肖像系列 Portrait Series"
  },
  "SG:100": {
   "img": "assets/img/notes/SG-100.webp",
   "credit": "新加坡 100 纸币正面 · 来源网页 wikimedia",
-  "source": "",
+  "source": "https://commons.wikimedia.org/",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "肖像系列 Portrait Series"
  },
@@ -1934,9 +1934,10 @@
  },
  "AL:500": {
   "img": "assets/img/notes/AL-500.webp",
-  "credit": "阿尔巴尼亚 500 纸币正面 · 来源网页 numizmat.ru",
-  "source": "https://numizmat.ru/catalog/banknoty-evropy/bw_00360_500_lek_1996_goda_albaniya/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "阿尔巴尼亚 500 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/albania/500/leke/2020/327",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2019–2020 年版"
  },
  "BY:10": {
   "img": "assets/img/notes/BY-10.webp",
@@ -2474,21 +2475,21 @@
  "GB:5": {
   "img": "assets/img/notes/GB-5.webp",
   "credit": "英国 5 纸币正面 · 来源网页 wikimedia",
-  "source": "",
+  "source": "https://commons.wikimedia.org/",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "英格兰银行聚合物钞（2016）"
  },
  "GB:10": {
   "img": "assets/img/notes/GB-10.webp",
   "credit": "英国 10 纸币正面 · 来源网页 wikimedia",
-  "source": "",
+  "source": "https://commons.wikimedia.org/",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "英格兰银行聚合物钞（2017）"
  },
  "GB:20": {
   "img": "assets/img/notes/GB-20.webp",
   "credit": "英国 20 纸币正面 · 来源网页 wikimedia",
-  "source": "",
+  "source": "https://commons.wikimedia.org/",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "英格兰银行聚合物钞（2020）"
  },
@@ -2513,9 +2514,10 @@
  },
  "AL:1000": {
   "img": "assets/img/notes/AL-1000.webp",
-  "credit": "阿尔巴尼亚 1,000 纸币正面 · 来源网页 platform.keesingtechnologies.com",
-  "source": "https://platform.keesingtechnologies.com/albanias-new-1000-leke-and-10000-leke-banknotes/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "阿尔巴尼亚 1,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/albania/1000/leke/2019/325",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2019–2020 年版"
  },
  "AL:10000": {
   "img": "assets/img/notes/AL-10000.webp",
@@ -2537,9 +2539,10 @@
  },
  "AL:5000": {
   "img": "assets/img/notes/AL-5000.webp",
-  "credit": "阿尔巴尼亚 5,000 纸币正面 · 来源网页 commons.wikimedia.org",
-  "source": "https://commons.wikimedia.org/wiki/File:Albania-5000-(July-2019)-back-600dpi.jpg",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "阿尔巴尼亚 5,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/albania/5000/leke/2017-2019/324",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "2019–2020 年版"
  },
  "AM:1000": {
   "img": "assets/img/notes/AM-1000.webp",
