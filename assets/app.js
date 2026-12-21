@@ -531,12 +531,14 @@
     var pct = total ? Math.round(o / total * 100) : 0;
     var isDone = total > 0 && o === total;
     var rows = [], mainItems = [], legacyGroups = [], legacyByLabel = {};
+    var IT = { "汇丰": "汇丰银行", "中银": "中国银行（香港）", "渣打": "渣打银行", "政府": "香港政府", "汇丰银行": "汇丰银行", "中国银行": "中国银行", "大西洋银行": "大西洋银行" };
     var curIdx = 0;
     c.notes.forEach(function (n) {
       var owned = !!state.owned[n.key];
       if (n.legacy) {
-        var lg = legacyByLabel[n.legacy];
-        if (!lg) { lg = legacyByLabel[n.legacy] = { label: n.legacy, items: [], total: 0, owned: 0 }; legacyGroups.push(lg); }
+        var lk = n.legacy + "|" + (n.issuer || "");
+        var lg = legacyByLabel[lk];
+        if (!lg) { lg = legacyByLabel[lk] = { label: n.legacy, issuer: n.issuer || "", items: [], total: 0, owned: 0 }; legacyGroups.push(lg); }
         var lj = lg.total;
         lg.total++;
         if (owned) lg.owned++;
@@ -584,7 +586,6 @@
           var names = {}; mainItems.forEach(function (x) { if (x.issuer) names[x.issuer] = 1; });
           var multi = Object.keys(names).length > 1;
           if (!multi) return '<div class="notes-grid" id="notesGrid">' + rows.join("") + "</div>";
-          var IT = { "汇丰": "汇丰银行", "中银": "中国银行（香港）", "渣打": "渣打银行", "政府": "香港政府", "汇丰银行": "汇丰银行" };
           var secs = [], byI = {};
           mainItems.forEach(function (x) {
             var k = x.issuer || "其他";
@@ -600,7 +601,7 @@
           : '<div class="empty"><span class="empty-emoji">🗂️</span>' + (countryFilter === "owned" ? "这个地区还没有收录的纸币" : countryFilter === "missing" ? "太棒了，这个地区已经集齐！" : "这个地区还没有面额，点下面添加吧") + "</div>")) +
       (legacyShown.length ? legacyShown.map(function (g) {
           return '<div class="legacy-sec">' +
-            '<div class="legacy-head"><span class="legacy-title">⟲ ' + esc(g.label) + "</span>" +
+            '<div class="legacy-head"><span class="legacy-title">⟲ ' + esc(g.label) + (g.issuer ? " · " + esc(IT[g.issuer] || g.issuer) : "") + "</span>" +
             '<span class="legacy-sub">特殊面额 · 计入总张数 · 已收 ' + g.owned + "/" + g.total + "</span></div>" +
             '<div class="notes-grid">' + g.items.join("") + "</div>" +
           "</div>";
