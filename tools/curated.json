@@ -808,16 +808,6 @@
     "color": "#b89a4a"
    },
    {
-    "id": "100-hsbc-old",
-    "value": 100.5,
-    "label": "100",
-    "mat": "纸",
-    "color": "#d9649a",
-    "issuer": "汇丰银行",
-    "legacy": "上一版",
-    "era": "2010"
-   },
-   {
     "id": "20-hsbc-old",
     "value": 20.5,
     "label": "20",
@@ -826,6 +816,16 @@
     "issuer": "汇丰银行",
     "legacy": "上一版",
     "era": "2002"
+   },
+   {
+    "id": "100-hsbc-old",
+    "value": 100.5,
+    "label": "100",
+    "mat": "纸",
+    "color": "#d9649a",
+    "issuer": "汇丰银行",
+    "legacy": "上一版",
+    "era": "2010"
    }
   ]
  },

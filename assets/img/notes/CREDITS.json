@@ -6522,23 +6522,23 @@
  },
  "HK:20-hsbc-old": {
   "img": "assets/img/notes/HK-20-hsbc-old.webp",
-  "credit": "香港 汇丰银行 20 港元（上一版）纸币正面 · 作者自摄",
-  "source": "",
-  "license": "作者自摄",
+  "credit": "香港 汇丰银行 20 港元（上一版）纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/hong-kong/20/dollars/1993-2002/21472",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "上一版"
  },
  "MO:10-boc-old": {
   "img": "assets/img/notes/MO-10-boc-old.webp",
-  "credit": "澳门 中国银行 10 澳门元（上一版）纸币正面 · 作者自摄",
-  "source": "",
-  "license": "作者自摄",
+  "credit": "澳门 中国银行 10 澳门元（上一版）纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/macau/10/patacas/2008-2013/21337",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "上一版"
  },
  "MO:50-bnu-old": {
   "img": "assets/img/notes/MO-50-bnu-old.webp",
-  "credit": "澳门 大西洋银行 50 澳门元（上一版）纸币正面 · 作者自摄",
-  "source": "",
-  "license": "作者自摄",
+  "credit": "澳门 大西洋银行 50 澳门元（上一版）纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/macau/50/patacas/2009-2017/21385",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "上一版"
  }
 }
