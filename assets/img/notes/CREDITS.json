@@ -6333,5 +6333,75 @@
   "source": "https://www.ma-shops.com/numiscollection/item.php?id=200043270",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "现行流通版"
+ },
+ "BH:10": {
+  "img": "assets/img/notes/BH-10.webp",
+  "credit": "巴林 10 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/bahrain/10/dinars/2006/4424",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "IR:5000000": {
+  "img": "assets/img/notes/IR-5000000.webp",
+  "credit": "伊朗 5,000,000 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/asiapw164ab3025a5-million-r2025",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "GS:5": {
+  "img": "assets/img/notes/GS-5.webp",
+  "credit": "南乔治亚 5 纸币正面 · 来源网页 mriguide.com",
+  "source": "https://mriguide.com/st-helena-unveils-its-new-polymer-banknotes/",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "GS:10": {
+  "img": "assets/img/notes/GS-10.webp",
+  "credit": "南乔治亚 10 纸币正面 · 来源网页 mriguide.com",
+  "source": "https://mriguide.com/st-helena-unveils-its-new-polymer-banknotes/",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "GS:20": {
+  "img": "assets/img/notes/GS-20.webp",
+  "credit": "南乔治亚 20 纸币正面 · 来源网页 mriguide.com",
+  "source": "https://mriguide.com/st-helena-unveils-its-new-polymer-banknotes/",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "UZ:2000": {
+  "img": "assets/img/notes/UZ-2000.webp",
+  "credit": "乌兹别克斯坦 2,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/uzbekistan/2000/som/2021/14731",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "BA:200": {
+  "img": "assets/img/notes/BA-200.webp",
+  "credit": "波斯尼亚和黑塞哥维那 200 纸币正面 · 来源网页 cristianocoins.it",
+  "source": "https://cristianocoins.it/gb/banknotes_europa/937-bosnia-herzegovina-200-convertible-maraka-2002.html",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "IS:10000": {
+  "img": "assets/img/notes/IS-10000.webp",
+  "credit": "冰岛 10,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/iceland/10000/kronur/2019/930",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "MK:50": {
+  "img": "assets/img/notes/MK-50.webp",
+  "credit": "北马其顿 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/north-macedonia/50/denari/2018/2304",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
+ },
+ "RS:5000": {
+  "img": "assets/img/notes/RS-5000.webp",
+  "credit": "塞尔维亚 5,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/serbia/5000/dinara/2016/2472",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  }
 }
