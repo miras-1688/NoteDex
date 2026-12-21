@@ -7944,6 +7944,33 @@
       "series": "现行流通版",
       "side": "obverse",
       "verified": "2026-12-21"
+    },
+    "HK:20-hsbc-old": {
+      "url": "",
+      "credit": "香港 汇丰银行 20 港元（上一版）纸币正面 · 作者自摄",
+      "source": "",
+      "license": "作者自摄",
+      "series": "上一版",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "MO:10-boc-old": {
+      "url": "",
+      "credit": "澳门 中国银行 10 澳门元（上一版）纸币正面 · 作者自摄",
+      "source": "",
+      "license": "作者自摄",
+      "series": "上一版",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "MO:50-bnu-old": {
+      "url": "",
+      "credit": "澳门 大西洋银行 50 澳门元（上一版）纸币正面 · 作者自摄",
+      "source": "",
+      "license": "作者自摄",
+      "series": "上一版",
+      "side": "obverse",
+      "verified": "2026-12-22"
     }
   }
 }
