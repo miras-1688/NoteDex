@@ -419,27 +419,31 @@
  },
  "BN:1": {
   "img": "assets/img/notes/BN-1.webp",
-  "credit": "文莱 1 纸币正面 · 来源网页 ma-shops.com",
-  "source": "https://www.ma-shops.com/schmuckstube/item.php?shopVoucher=SCHMUCKSTUBE112020&id=3709&lang=ru",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "文莱 1 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/brunei/1/ringgit/2011-2019/6969",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "BN:5": {
   "img": "assets/img/notes/BN-5.webp",
-  "credit": "文莱 5 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/brunej-5-ringgit-2002-g-brunei-5-ringgit-dollars-2002-g-p23b-unc",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "文莱 5 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/brunei/5/ringgit/2011/6967",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "BN:10": {
   "img": "assets/img/notes/BN-10.webp",
-  "credit": "文莱 10 纸币正面 · 来源网页 banknote24.eu",
-  "source": "https://www.banknote24.eu/contents/en-us/p8779_Brunei-10-Ringgit-1998-Unc-Polymer.html",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "文莱 10 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/brunei/10/ringgit/2011-2013/6968",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "BN:50": {
   "img": "assets/img/notes/BN-50.webp",
-  "credit": "文莱 50 纸币正面 · 来源网页 mcoin.ru",
-  "source": "https://www.mcoin.ru/eng/catalog/goods/8/2/38/29686/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "文莱 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/brunei/50/ringgit/2017-2022/6971",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "BN:100": {
   "img": "assets/img/notes/BN-100.webp",
@@ -449,9 +453,10 @@
  },
  "BN:500": {
   "img": "assets/img/notes/BN-500.webp",
-  "credit": "文莱 500 纸币正面 · 来源网页 realbanknotes.com",
-  "source": "https://www.realbanknotes.com/banknote/1764-brunei-p11b-500-ringgit-from-1987",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "文莱 500 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/brunei/500/ringgit/2006-2013/6965",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "BN:1000": {
   "img": "assets/img/notes/BN-1000.webp",
@@ -801,9 +806,10 @@
  },
  "MN:10": {
   "img": "assets/img/notes/MN-10.webp",
-  "credit": "蒙古 10 纸币正面 · 来源网页 numizm.at",
-  "source": "https://numizm.at/catalog/products/k12_43982_10_tugrikov_1955_goda_mongoliya/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "蒙古 10 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/mongolia/10/togrog/2002-2020/12388",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "MN:20": {
   "img": "assets/img/notes/MN-20.webp",
@@ -990,21 +996,24 @@
  },
  "LK:20": {
   "img": "assets/img/notes/LK-20.webp",
-  "credit": "斯里兰卡 20 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/banknoty-mira/shri-lanka-20-rupij-1990-god-sri-lanka-20-rupees-1990-year-p-97c-unc",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "斯里兰卡 20 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/sri-lanka/20/rupees/2010-2022/14197",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "LK:50": {
   "img": "assets/img/notes/LK-50.webp",
-  "credit": "斯里兰卡 50 纸币正面 · 来源网页 mcoin.ru",
-  "source": "https://mcoin.ru/eng/catalog/goods/8/2/81/37394/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "斯里兰卡 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/sri-lanka/50/rupees/2010-2022/14198",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "LK:100": {
   "img": "assets/img/notes/LK-100.webp",
-  "credit": "斯里兰卡 100 纸币正面 · 来源网页 worbes-verlag.de",
-  "source": "https://worbes-verlag.de/en/Banknotes-Worldwide/Banknotes-Asia/Sri-Lanka/Sri-Lanka-P-080A-100-Rupien-1974-3.html",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "斯里兰卡 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/sri-lanka/100/rupees/2010-2022/14199",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "LK:500": {
   "img": "assets/img/notes/LK-500.webp",
@@ -1015,15 +1024,17 @@
  },
  "LK:1000": {
   "img": "assets/img/notes/LK-1000.webp",
-  "credit": "斯里兰卡 1,000 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/shri-lanka-1000-rupij-1987-god-sri-lanka-1000-rupees-1987-year-p-101a-unc",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "斯里兰卡 1,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/sri-lanka/1000/rupees/2010-2022/14201",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "LK:2000": {
   "img": "assets/img/notes/LK-2000.webp",
-  "credit": "斯里兰卡 2,000 纸币正面 · 来源网页 numizmat.ru",
-  "source": "https://numizmat.ru/catalog/banknoty-azii/bw_1939_2000_rupiy_2025_goda_shri_lanka_75_letie_tsentralnogo_banka/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "斯里兰卡 2,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/sri-lanka/2000/rupees/2005-2006/14195",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "LK:5000": {
   "img": "assets/img/notes/LK-5000.webp",
@@ -1078,15 +1089,17 @@
  },
  "BT:1": {
   "img": "assets/img/notes/BT-1.webp",
-  "credit": "不丹 1 纸币正面 · 来源网页 numiscollection.com",
-  "source": "https://www.numiscollection.com/bhutan-1-ngultrum-dragons-simtokha-palace-2019-2021-pnew-a37828-en.html",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "不丹 1 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/bhutan/1/ngultrum/2006-2019/6898",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "BT:5": {
   "img": "assets/img/notes/BT-5.webp",
-  "credit": "不丹 5 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/butan-5-ngultrum-nd-1974-bhutan-5-ngultrum-nd-1974-p-2-unc",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "不丹 5 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/bhutan/5/ngultrum/2006-2015/6897",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "BT:10": {
   "img": "assets/img/notes/BT-10.webp",
@@ -1114,9 +1127,10 @@
  },
  "BT:500": {
   "img": "assets/img/notes/BT-500.webp",
-  "credit": "不丹 500 纸币正面 · 来源网页 ru.wikipedia.org",
-  "source": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:500_Ngultrum_banknote_1st_series_(B).png",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "不丹 500 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/bhutan/500/ngultrum/2006-2020/6901",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "BT:1000": {
   "img": "assets/img/notes/BT-1000.webp",
@@ -1132,16 +1146,17 @@
  },
  "MV:10": {
   "img": "assets/img/notes/MV-10.webp",
-  "credit": "马尔代夫 10 纸币正面 · 来源网页 auction.conros.ru",
-  "source": "https://auction.conros.ru/lot/3087575/914/1/",
+  "credit": "马尔代夫 10 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/maldives/10/rufiyaa/2015-2018/15044",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "2015 系列"
  },
  "MV:20": {
   "img": "assets/img/notes/MV-20.webp",
-  "credit": "马尔代夫 20 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/banknoty-azii/maldivy-maldives/maldivskie-ostrova-20-rufiya-1987-maldives-20-rufiyaa-1987-p-12b-unc",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "马尔代夫 20 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/maldives/20/rufiyaa/2015-2020/15046",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "MV:50": {
   "img": "assets/img/notes/MV-50.webp",
@@ -1181,27 +1196,31 @@
  },
  "AF:50": {
   "img": "assets/img/notes/AF-50.webp",
-  "credit": "阿富汗 50 纸币正面 · 来源网页 numiscollection.com",
-  "source": "https://www.numiscollection.com/afghanistan-50-afghanis-roi-muhammad-zahir-mosque-1961-a27807-en.html",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "阿富汗 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/afghanistan/50/afghanis/2002-2022/259",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "AF:100": {
   "img": "assets/img/notes/AF-100.webp",
-  "credit": "阿富汗 100 纸币正面 · 来源网页 mcoin.ru",
-  "source": "https://www.mcoin.ru/eng/catalog/goods/8/2/49/27704/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "阿富汗 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/afghanistan/100/afghanis/2002-2022/260",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "AF:500": {
   "img": "assets/img/notes/AF-500.webp",
-  "credit": "阿富汗 500 纸币正面 · 来源网页 Yandex Market",
-  "source": "https://market.yandex.ru/card/banknota-afganistan-500-afgani-1979-god-xf-pick-59a/4380191254?utm_source_service=img&icookie=z8d8b%2BvNfDNkwaJYmTr2vcBtwP%2BzIjPUxIcKb7v4oaVqJRD5Zc2zb9KmZ0qJB1JeNzc8PZcsylhb2x%2BdC5QcqNYtERA%3D&wprid=1797534657255563-3074282053431008370-hxb4fwdtnschqpfa-BAL&src_pof=972",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "阿富汗 500 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/afghanistan/500/afghanis/2008-2022/263",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "AF:1000": {
   "img": "assets/img/notes/AF-1000.webp",
-  "credit": "阿富汗 1,000 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-azii/afganistan-1000-afgani-sh-1370-1991-g-afghanistan-1000-afghanis-sh-1370-1991-r-61s-unc",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "阿富汗 1,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/afghanistan/1000/afghanis/2008-2022/264",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "VN:100": {
   "img": "assets/img/notes/VN-100.webp",
@@ -1373,9 +1392,10 @@
  },
  "GE:50": {
   "img": "assets/img/notes/GE-50.webp",
-  "credit": "格鲁吉亚 50 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-sng-i-stran-baltii/gruziya/gruziya-50-lari-2004-goda-georgia-50-lari-2004-p-73a-unc",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "格鲁吉亚 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/georgia/50/lari/2016-2020/1827",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "GE:100": {
   "img": "assets/img/notes/GE-100.webp",
@@ -1506,15 +1526,17 @@
  },
  "LB:50000": {
   "img": "assets/img/notes/LB-50000.webp",
-  "credit": "黎巴嫩 50,000 纸币正面 · 来源网页 ma-shops.co.uk",
-  "source": "https://www.ma-shops.co.uk/cdma/item.php?id=121120",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "黎巴嫩 50,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/lebanon/50000/livres/2011-2019/18005",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "LB:100000": {
   "img": "assets/img/notes/LB-100000.webp",
-  "credit": "黎巴嫩 100,000 纸币正面 · 来源网页 allnumis.com",
-  "source": "https://www.allnumis.com/banknotes-catalog/lebanon/2011-2016-issue/100000-livres-2012--12346",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "黎巴嫩 100,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/lebanon/100000/livres/2023/18015",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "OM:0.5": {
   "img": "assets/img/notes/OM-0.5.webp",
@@ -1532,39 +1554,45 @@
  },
  "OM:5": {
   "img": "assets/img/notes/OM-5.webp",
-  "credit": "阿曼 5 纸币正面 · 来源网页 en.shopofmoney.com",
-  "source": "https://en.shopofmoney.com/catalog/sredniy-vostok/oman/oman-5-rial-1990/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "阿曼 5 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/oman/5/rials/2020/8281",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "OM:10": {
   "img": "assets/img/notes/OM-10.webp",
-  "credit": "阿曼 10 纸币正面 · 来源网页 imperial-mag.ru",
-  "source": "https://imperial-mag.ru/banknoty/mir/10-rialov-2010-40-let-nezavisimosti-oman",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "阿曼 10 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/oman/10/rials/2020/8282",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "OM:20": {
   "img": "assets/img/notes/OM-20.webp",
-  "credit": "阿曼 20 纸币正面 · 来源网页 imperial-mag.ru",
-  "source": "https://imperial-mag.ru/banknoty/mir/20-rialov-1977-oman",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "阿曼 20 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/oman/20/rials/2020/8283",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "OM:50": {
   "img": "assets/img/notes/OM-50.webp",
-  "credit": "阿曼 50 纸币正面 · 来源网页 shopofmoney.com",
-  "source": "https://shopofmoney.com/catalog/sredniy-vostok/oman/oman-50-rial/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "阿曼 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/oman/50/rials/2020/8284",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "QA:1": {
   "img": "assets/img/notes/QA-1.webp",
-  "credit": "卡塔尔 1 纸币正面 · 来源网页 numizmat.ru",
-  "source": "https://numizmat.ru/catalog/banknoty-azii/bw_1501_1_riyal_2022_goda_katar/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "卡塔尔 1 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/qatar/1/riyals/2020-2025/8515",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "QA:5": {
   "img": "assets/img/notes/QA-5.webp",
-  "credit": "卡塔尔 5 纸币正面 · 来源网页 numiscollection.com",
-  "source": "https://www.numiscollection.com/qatar-5-riyals-national-museum-native-animals-2008-2015-a54255-en.html",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "卡塔尔 5 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/qatar/5/riyals/2020-2025/8516",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "QA:10": {
   "img": "assets/img/notes/QA-10.webp",
@@ -1598,9 +1626,10 @@
  },
  "SA:5": {
   "img": "assets/img/notes/SA-5.webp",
-  "credit": "沙特阿拉伯 5 纸币正面 · 来源网页 en.shopofmoney.com",
-  "source": "https://en.shopofmoney.com/catalog/sredniy-vostok/saudovskaya-araviya/saudovskaya-araviya-5-rialov-2024/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "沙特阿拉伯 5 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/saudi-arabia/5/riyals/2024/12265",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "SA:10": {
   "img": "assets/img/notes/SA-10.webp",
@@ -1610,21 +1639,24 @@
  },
  "SA:50": {
   "img": "assets/img/notes/SA-50.webp",
-  "credit": "沙特阿拉伯 50 纸币正面 · 来源网页 en.shopofmoney.com",
-  "source": "https://en.shopofmoney.com/catalog/sredniy-vostok/saudovskaya-araviya/saudovskaya-araviya-50-rial-1983/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "沙特阿拉伯 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/saudi-arabia/50/riyals/2021-2024/12261",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "SA:100": {
   "img": "assets/img/notes/SA-100.webp",
-  "credit": "沙特阿拉伯 100 纸币正面 · 来源网页 imperial-mag.ru",
-  "source": "https://imperial-mag.ru/banknoty/mir/100-rialov-1976-1977-saudovskaya-araviya--0100345",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "沙特阿拉伯 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/saudi-arabia/100/riyals/2021-2024/12262",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "SA:500": {
   "img": "assets/img/notes/SA-500.webp",
-  "credit": "沙特阿拉伯 500 纸币正面 · 来源网页 shopofmoney.com",
-  "source": "https://shopofmoney.com/catalog/sredniy-vostok/saudovskaya-araviya/saudovskaya-araviya-500-rialov-p36c/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "沙特阿拉伯 500 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/saudi-arabia/500/riyals/2021-2025/12263",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "SY:10": {
   "img": "assets/img/notes/SY-10.webp",
@@ -1640,27 +1672,31 @@
  },
  "SY:50": {
   "img": "assets/img/notes/SY-50.webp",
-  "credit": "叙利亚 50 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/banknoty-mira/siriya-50-funtov-1998-god-syria-50-pounds-1998-year-p-107-unc",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "叙利亚 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/syria/50/syrian-pounds/2021/17631",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "SY:100": {
   "img": "assets/img/notes/SY-100.webp",
-  "credit": "叙利亚 100 纸币正面 · 来源网页 numizmat.ru",
-  "source": "https://numizmat.ru/archive/banknoty-azii/bw_1471_100_funtov_1998_goda_siriya/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "叙利亚 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/syria/100/syrian-pounds/2019-2021/17648",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "SY:200": {
   "img": "assets/img/notes/SY-200.webp",
-  "credit": "叙利亚 200 纸币正面 · 来源网页 numizmat.ru",
-  "source": "https://numizmat.ru/catalog/banknoty-azii/bk_0538_200_funtov_2025_goda_siriya/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "叙利亚 200 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/syria/200/syrian-pounds/2021/17651",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "SY:500": {
   "img": "assets/img/notes/SY-500.webp",
-  "credit": "叙利亚 500 纸币正面 · 来源网页 numizmat.ru",
-  "source": "https://numizmat.ru/archive/banknoty-azii/bw_1477_500_funtov_1998_goda_siriya/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "叙利亚 500 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/syria/500/syrian-pounds/2013/17655",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "TR:5": {
   "img": "assets/img/notes/TR-5.webp",
@@ -1706,8 +1742,8 @@
  },
  "AE:10": {
   "img": "assets/img/notes/AE-10.webp",
-  "credit": "阿联酋 10 纸币正面 · 来源网页 allnumis.com",
-  "source": "https://www.allnumis.com/banknotes-catalog/united-arab-emirates/2013-issue/10-dirhams-2015-ah-1436--9212",
+  "credit": "阿联酋 10 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/united-arab-emirates/10/dirhams/2022-2024/11985",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "2015 新版（AH 1436）"
  },
@@ -1725,9 +1761,10 @@
  },
  "AE:100": {
   "img": "assets/img/notes/AE-100.webp",
-  "credit": "阿联酋 100 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/oae-100-dirham-2012-goda-uae-100-dirhams-2012-p30e-unc",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "阿联酋 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/united-arab-emirates/100/dirhams/2025/11988",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "AE:200": {
   "img": "assets/img/notes/AE-200.webp",
@@ -1737,9 +1774,10 @@
  },
  "AE:500": {
   "img": "assets/img/notes/AE-500.webp",
-  "credit": "阿联酋 500 纸币正面 · 来源网页 platform.keesingtechnologies.com",
-  "source": "https://platform.keesingtechnologies.com/the-uae-introduces-a-new-500-dirham-polymer-banknote/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "阿联酋 500 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/united-arab-emirates/500/dirhams/2023/11987",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "YE:50": {
   "img": "assets/img/notes/YE-50.webp",
@@ -1761,9 +1799,10 @@
  },
  "YE:250": {
   "img": "assets/img/notes/YE-250.webp",
-  "credit": "也门 250 纸币正面 · 来源网页 shopofmoney.com",
-  "source": "https://shopofmoney.com/catalog/sredniy-vostok/yemen/yemen-250-fils-1b-1965/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "也门 250 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/yemen/250/rials/2009/5098",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "YE:500": {
   "img": "assets/img/notes/YE-500.webp",
@@ -1808,9 +1847,10 @@
  },
  "KG:20": {
   "img": "assets/img/notes/KG-20.webp",
-  "credit": "吉尔吉斯斯坦 20 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/banknoty-sng-i-stran-baltii/kirgiziya/kirgiziya-20-som-2000-g-kyrgyzstan-1000-som-2000-r18-unc",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "吉尔吉斯斯坦 20 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/kyrgyzstan/20/som/2026/24173",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "KG:50": {
   "img": "assets/img/notes/KG-50.webp",
@@ -1826,9 +1866,10 @@
  },
  "KG:200": {
   "img": "assets/img/notes/KG-200.webp",
-  "credit": "吉尔吉斯斯坦 200 纸币正面 · 来源网页 banknotego.ru",
-  "source": "https://banknotego.ru/kirgiziya?product_id=6941&page=3",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "吉尔吉斯斯坦 200 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/kyrgyzstan/200/som/2023/19604",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "KG:500": {
   "img": "assets/img/notes/KG-500.webp",
@@ -2031,9 +2072,10 @@
  },
  "DK:200": {
   "img": "assets/img/notes/DK-200.webp",
-  "credit": "丹麦 200 纸币正面 · 来源网页 numiscollection.com",
-  "source": "https://www.numiscollection.com/denmark-200-kroner-johanne-l-heiberg-2008-p62f-a35176-en.html",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "丹麦 200 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/denmark/200/kroner/2021/16349",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "DK:500": {
   "img": "assets/img/notes/DK-500.webp",
@@ -2214,9 +2256,10 @@
  },
  "PL:50": {
   "img": "assets/img/notes/PL-50.webp",
-  "credit": "波兰 50 纸币正面 · 来源网页 numizmat.ru",
-  "source": "https://numizmat.ru/archive/banknoty-evropy/bt_1966_50_zlotykh_2006_goda_polsha_papa_ioann_pavel_ii/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "波兰 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/poland/50/zlotys/2012-2017/3550",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "PL:100": {
   "img": "assets/img/notes/PL-100.webp",
@@ -2331,9 +2374,10 @@
  },
  "RS:20": {
   "img": "assets/img/notes/RS-20.webp",
-  "credit": "塞尔维亚 20 纸币正面 · 来源网页 realbanknotes.com",
-  "source": "https://www.realbanknotes.com/banknote/33382-Serbia-p11a-20-Dinars-from-1905",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "塞尔维亚 20 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/serbia/20/dinara/2011-2013/2466",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "RS:50": {
   "img": "assets/img/notes/RS-50.webp",
@@ -2527,9 +2571,10 @@
  },
  "AE:1000": {
   "img": "assets/img/notes/AE-1000.webp",
-  "credit": "阿联酋 1,000 纸币正面 · 来源网页 shopofmoney.com",
-  "source": "https://shopofmoney.com/catalog/sredniy-vostok/oae/oae-1000-dirkham-2023/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "阿联酋 1,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/united-arab-emirates/1000/dirhams/2022-2024/11986",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "AL:2000": {
   "img": "assets/img/notes/AL-2000.webp",
@@ -2585,9 +2630,10 @@
  },
  "BH:5": {
   "img": "assets/img/notes/BH-5.webp",
-  "credit": "巴林 5 纸币正面 · 来源网页 imperial-mag.ru",
-  "source": "https://imperial-mag.ru/banknoty/mir/5-dinar-2016-bahrejn",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "巴林 5 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/bahrain/5/dinars/2006/4423",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "CZ:1000": {
   "img": "assets/img/notes/CZ-1000.webp",
@@ -2700,9 +2746,10 @@
  },
  "IS:5000": {
   "img": "assets/img/notes/IS-5000.webp",
-  "credit": "冰岛 5,000 纸币正面 · 来源网页 en.shopofmoney.com",
-  "source": "https://en.shopofmoney.com/catalog/evropa/islandiya/islandiya-5000-kron_1961/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "冰岛 5,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/iceland/5000/kronur/2001/928",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "KG:1000": {
   "img": "assets/img/notes/KG-1000.webp",
@@ -2750,9 +2797,10 @@
  },
  "MK:1000": {
   "img": "assets/img/notes/MK-1000.webp",
-  "credit": "北马其顿 1,000 纸币正面 · 来源网页 allnumis.com",
-  "source": "https://www.allnumis.com/banknotes-catalog/macedonia/national-bank-1992-issue/1000-denar-1992-5559",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "北马其顿 1,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/north-macedonia/1000/denari/2022/2308",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "MK:2000": {
   "img": "assets/img/notes/MK-2000.webp",
@@ -2821,21 +2869,24 @@
  },
  "UZ:100000": {
   "img": "assets/img/notes/UZ-100000.webp",
-  "credit": "乌兹别克斯坦 100,000 纸币正面 · 来源网页 en.wikipedia.org",
-  "source": "https://en.wikipedia.org/wiki/File:100_000_sum_new_rear.jpg",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "乌兹别克斯坦 100,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/uzbekistan/100000/som/2021/14736",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "UZ:200000": {
   "img": "assets/img/notes/UZ-200000.webp",
-  "credit": "乌兹别克斯坦 200,000 纸币正面 · 来源网页 platform.keesingtechnologies.com",
-  "source": "https://platform.keesingtechnologies.com/uzbekistans-central-bank-issues-200000-som-banknote/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "乌兹别克斯坦 200,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/uzbekistan/200000/som/2022/14737",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "UZ:5000": {
   "img": "assets/img/notes/UZ-5000.webp",
-  "credit": "乌兹别克斯坦 5,000 纸币正面 · 来源网页 cbu.uz",
-  "source": "https://cbu.uz/en/banknotes-coins/banknotes/2013/5000/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "乌兹别克斯坦 5,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/uzbekistan/5000/som/2021/14732",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "UZ:50000": {
   "img": "assets/img/notes/UZ-50000.webp",
@@ -2926,8 +2977,8 @@
  },
  "AU:100": {
   "img": "assets/img/notes/AU-100.webp",
-  "credit": "澳大利亚 100 纸币正面 · 来源网页 basemoney.ru",
-  "source": "https://basemoney.ru/territory/?countries=22&id=1257",
+  "credit": "澳大利亚 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/australia/100/dollars/2019-2023/4380",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "最新版聚合物钞（2020）"
  },
@@ -3248,8 +3299,8 @@
  },
  "EG:10": {
   "img": "assets/img/notes/EG-10.webp",
-  "credit": "埃及 10 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-afriki/egipet/egipet-10-funtov-2022-god-polimer-egypt-10-pounds-2022-polymer-p-w81-unc",
+  "credit": "埃及 10 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/egypt/10/pounds/2013-2026/7440",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "2015–2022 新版"
  },
@@ -3388,8 +3439,8 @@
  },
  "MX:20": {
   "img": "assets/img/notes/MX-20.webp",
-  "credit": "墨西哥 20 比索（G 系列，2021）纸币正面 · 来源网页 ma-shops.com",
-  "source": "https://www.ma-shops.com/cdma/item.php?id=246162&curr=USD",
+  "credit": "墨西哥 20 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/mexico/20/pesos/2021-2023/15454",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "G 系列（2018–）"
  },
@@ -3479,8 +3530,8 @@
  },
  "AR:1000": {
   "img": "assets/img/notes/AR-1000.webp",
-  "credit": "阿根廷 1000 雷亚尔（2023 系列）纸币正面 · 来源网页 auction.conros.ru",
-  "source": "https://auction.conros.ru/lot/3853657/1109/1/",
+  "credit": "阿根廷 1,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/argentina/1000/pesos/2023/4201",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "2023 系列"
  },
