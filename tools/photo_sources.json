@@ -195,13 +195,13 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "TH:20": {
-      "url": "https://shopofmoney.com/upload/iblock/9ce/fkr1wr732brahaxz03tc7odf1o6dmomu.jpg",
-      "credit": "泰国 20 纸币正面 · 来源网页 shopofmoney.com",
-      "source": "https://shopofmoney.com/catalog/aziya/tayland/tayland-20-bat-07/",
+      "url": "https://www.abanknote.com/storage/images/thailand/20_baht-rama-x_2022-2024-11597-obverse.jpg",
+      "credit": "泰国 20 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/thailand/20/baht/2022-2024/11597",
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "拉玛十世系列（2018）",
       "side": "obverse",
-      "verified": "2026-12-18"
+      "verified": "2026-12-21"
     },
     "TH:50": {
       "url": "https://img.ma-shops.com/numiscollection/pic/595737.jpg",
@@ -222,10 +222,13 @@
       "verified": "2026-12-20"
     },
     "TH:500": {
-      "url": "https://i.ebayimg.com/images/g/ypwAAOSws0FmVzWu/s-l1600.jpg",
-      "credit": "泰国 500 纸币正面 · 来源网页 ebay.com",
-      "source": "https://www.ebay.com/itm/235585570469",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/thailand/500_baht_2018-11591-obverse.jpg",
+      "credit": "泰国 500 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/thailand/500/baht/2018/11591",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "TH:1000": {
       "url": "https://s3-gallery.aystatic.by/650/14/842/5038/5038842014_1.jpg",
@@ -363,10 +366,13 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "PH:100": {
-      "url": "https://coinsbolhov.ru/upload/iblock/fb5/5mdl1zzdh9o3otz68hwfdyvi0i447ydq.jpg",
-      "credit": "菲律宾 100 纸币正面 · 来源网页 coinsbolhov.ru",
-      "source": "https://coinsbolhov.ru/catalog/banknoty/inostrannye-banknoty/banknoty-azii/11_87610_100_peso_2022_goda_filippiny/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/philippines/100_piso_2024-13851-obverse.jpg",
+      "credit": "菲律宾 100 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/philippines/100/piso/2024-2026/13851",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "PH:500": {
       "url": "https://numizmat.ru/upload/iblock/c77/y2y950guxnth9h6ms7ls509x21u4ksqf.jpg",
@@ -375,10 +381,13 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "PH:1000": {
-      "url": "https://numizmat.ru/upload/iblock/00c/mnpqmxvvxdbaep7ydpq8clvbj7vnq9ge.jpg",
-      "credit": "菲律宾 1,000 纸币正面 · 来源网页 numizmat.ru",
-      "source": "https://numizmat.ru/archive/banknoty-azii/bw_00171_1000_peso_2021_goda_filippiny/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/philippines/1000_piso_2022-2024-13847-obverse.jpg",
+      "credit": "菲律宾 1,000 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/philippines/1000/piso/2022-2025/13847",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "SG:2": {
       "url": "",
@@ -489,13 +498,13 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "CN:10": {
-      "url": "https://www.mir-monet.ru/uploadedFiles/eshopimages/big/img_9557_2.jpg",
-      "credit": "中国 10 纸币正面 · 来源网页 www.mir-monet.ru",
-      "source": "https://www.mir-monet.ru/store/imperiya-do-1911g/10-yuaney-2019g-kitay-mao-sostoyanie-unc/",
+      "url": "https://www.abanknote.com/storage/images/china/10_yuan_2019-21860-obverse.jpg",
+      "credit": "中国 10 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/china/10/yuan/2019/21860",
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "2019 年版（第五套）",
       "side": "obverse",
-      "verified": "2026-12-19"
+      "verified": "2026-12-21"
     },
     "CN:20": {
       "url": "https://numizmat.ru/upload/iblock/6ed/ai9ebjofmnbhyssv2suaolm4es2djswu.jpg",
@@ -1026,10 +1035,13 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "BD:100": {
-      "url": "https://shopofmoney.com/upload/resize_cache/iblock/ebc/1200_1200_1b25474c1f3495a1d659118ac4bb19ea1/ebca1c916671d0a1e6f9c2d22acbcc85.jpg",
-      "credit": "孟加拉国 100 纸币正面 · 来源网页 shopofmoney.com",
-      "source": "https://shopofmoney.com/catalog/aziya/bangladesh/bangladesh-100-taka-p49d/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/bangladesh/100_taka_2011-2023-4485-obverse.jpg",
+      "credit": "孟加拉国 100 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/bangladesh/100/taka/2011-2023/4485",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "BD:200": {
       "url": "https://www.numiscollection.com/upload/image/bangladesh-200-taka---father-of-the-nation-sheikh-m-rahman---2022---pnew-p-image-141123-grande.jpg",
@@ -1371,22 +1383,31 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "AM:20000": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/20%2C000_Armenian_dram_-_2012_%28reverse%29.jpg",
-      "credit": "亚美尼亚 20,000 纸币正面 · 来源网页 commons.wikimedia.org",
-      "source": "https://commons.wikimedia.org/wiki/File:20,000_Armenian_dram_-_2012_(reverse).jpg",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/armenia/20000_dram_2018-2024-782-obverse.jpg",
+      "credit": "亚美尼亚 20,000 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/armenia/20000/dram/2018-2024/782",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "AZ:1": {
-      "url": "https://www.leftovercurrency.com/app/uploads/2020/05/1-azerbaijani-manat-banknote-obverse-1.jpg",
-      "credit": "阿塞拜疆 1 纸币正面 · 来源网页 leftovercurrency.com",
-      "source": "https://www.leftovercurrency.com/exchange/azerbaijani-manat/current-azerbaijani-manat-banknotes/1-azerbaijani-manat-banknote/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/azerbaijan/1_manat-2020_2023-obverse.jpg",
+      "credit": "阿塞拜疆 1 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/azerbaijan/1/manat/2020-2023/720",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "AZ:5": {
-      "url": "https://media2.allnumis.com/15948/27-07-2018/5-manat-2009_15948_71261394895318L.jpg",
-      "credit": "阿塞拜疆 5 纸币正面 · 来源网页 allnumis.com",
-      "source": "https://www.allnumis.com/banknotes-catalog/azerbaijan/2009-issue/5-manat-2009-11335",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/azerbaijan/5_manat-2020_2022-obverse.jpg",
+      "credit": "阿塞拜疆 5 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/azerbaijan/5/manat/2020-2022/719",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "AZ:10": {
       "url": "https://shopofmoney.com/upload/resize_cache/iblock/548/1060_547_1b25474c1f3495a1d659118ac4bb19ea1/cpf2dwh5neot7j56b6pmvjgfyqkj4ebq.jpg",
@@ -1419,22 +1440,31 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "GE:5": {
-      "url": "https://coinweek.com/wp-content/uploads/2017/09/5larigeorgia2017.jpg",
-      "credit": "格鲁吉亚 5 纸币正面 · 来源网页 coinweek.com",
-      "source": "https://coinweek.com/georgia-issues-new-5-gel-banknote/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/georgia/5_lari_2017-2021-1830-obverse.jpg",
+      "credit": "格鲁吉亚 5 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/georgia/5/lari/2017-2021/1830",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "GE:10": {
-      "url": "https://21coins.ru/image/cache/catalog/bonds/georgia/georgia-2012-10lari-bona2-1200x800.jpg",
-      "credit": "格鲁吉亚 10 纸币正面 · 来源网页 21coins.ru",
-      "source": "https://21coins.ru/banknoti/bonds-europe/bonds-georgia/georgia-2012-10lari-bona.html",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/georgia/10_lari_2019-1831-obverse.jpg",
+      "credit": "格鲁吉亚 10 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/georgia/10/lari/2019/1831",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "GE:20": {
-      "url": "https://www.leftovercurrency.com/app/uploads/2018/07/20-georgian-laris-banknote-ilya-chavchavadze-obverse-1.jpg",
-      "credit": "格鲁吉亚 20 纸币正面 · 来源网页 leftovercurrency.com",
-      "source": "https://www.leftovercurrency.com/exchange/georgian-lari/withdrawn-georgian-lari-banknotes/20-georgian-laris-banknote-ilya-chavchavadze/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/georgia/20_lari_2016-2021-1828-obverse.jpg",
+      "credit": "格鲁吉亚 20 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/georgia/20/lari/2016-2021/1828",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "GE:50": {
       "url": "https://bonist-shop.ru/image/cache/catalog/gruziya/116-1280x720.jpg",
@@ -1593,10 +1623,13 @@
       "verified": "2026-12-20"
     },
     "OM:1": {
-      "url": "https://www.leftovercurrency.com/app/uploads/2018/09/1-omani-rial-banknote-type-2005-reverse-1.jpg",
-      "credit": "阿曼 1 纸币正面 · 来源网页 leftovercurrency.com",
-      "source": "https://www.leftovercurrency.com/exchange/omani-rials/current-omani-rial-banknotes/1-omani-rial-banknote-type-2005/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/oman/1_rial_1441-8280-obverse.jpg",
+      "credit": "阿曼 1 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/oman/1/rials/2020/8280",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "OM:5": {
       "url": "https://en.shopofmoney.com/upload/resize_cache/iblock/41c/1200_1200_10a15883da9dac54981e2943db7c1e0af/36wa5snhquknu8u2ll2ct33cfpwbmvjo.jpg",
@@ -1842,34 +1875,49 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "KZ:200": {
-      "url": "https://img.ma-shops.co.uk/cdma/pic/2b13935c3dc39b429fed1c995d44c265.jpg",
-      "credit": "哈萨克斯坦 200 纸币正面 · 来源网页 ma-shops.co.uk",
-      "source": "https://www.ma-shops.co.uk/cdma/item.php?id=155324",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/kazakhstan/200_tenge_2006-18082-obverse.jpg",
+      "credit": "哈萨克斯坦 200 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/kazakhstan/200/tenge/2006/18082",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "KZ:500": {
-      "url": "https://cdn.nur.kz/images/1200x675/0ba699788d3b21b0b66122bee6d3a38a.jpeg?version=1",
-      "credit": "哈萨克斯坦 500 纸币正面 · 来源网页 nur.kz",
-      "source": "https://www.nur.kz/nurfin/banks/2325239-banknotu-500-tenge-v-novom-dizayne-vypustili-v-obrashchenie-v-kazahstane-foto/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/kazakhstan/500_tenge_2017-18086-obverse.jpg",
+      "credit": "哈萨克斯坦 500 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/kazakhstan/500/tenge/2017/18086",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "KZ:5000": {
-      "url": "https://tengrinews.kz/userdata/news_en/2012/news_6641/resize/photo_12133.jpg",
-      "credit": "哈萨克斯坦 5,000 纸币正面 · 来源网页 en.tengrinews.kz",
-      "source": "https://en.tengrinews.kz/finance/photo-red-5000-tenge-banknote-issued-in-kazakhstan-6641/amp/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/kazakhstan/5000_tenge_2023-18107-obverse.jpg",
+      "credit": "哈萨克斯坦 5,000 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/kazakhstan/5000/tenge/2023/18107",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "KZ:10000": {
-      "url": "https://www.numiscollection.com/upload/image/kazakhstan-10-000-tenge--30-years-of-currency-1993-2023---hybrid-durasafe-p-image-187230-grande.jpg",
-      "credit": "哈萨克斯坦 10,000 纸币正面 · 来源网页 numiscollection.com",
-      "source": "https://www.numiscollection.com/kazakhstan-10000-tenge-30-years-of-currency-1993-2023-hybrid-durasafe-a60481-en.html",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/kazakhstan/10000_tenge_2024-18114-obverse.jpg",
+      "credit": "哈萨克斯坦 10,000 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/kazakhstan/10000/tenge/2024/18114",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "KZ:20000": {
-      "url": "https://tengrinews.kz/userdata/news_en/2013/news_24775/resize/photo_35568.jpg",
-      "credit": "哈萨克斯坦 20,000 纸币正面 · 来源网页 en.tengrinews.kz",
-      "source": "https://en.tengrinews.kz/finance/central-bank-governor-on-expediency-of-the-new-20000-tenge-24775/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/kazakhstan/20000_tenge_2022-18117-obverse.jpg",
+      "credit": "哈萨克斯坦 20,000 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/kazakhstan/20000/tenge/2022/18117",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "KG:20": {
       "url": "https://bonist-shop.ru/image/cache/catalog/kirgiziya/68-1280x720.jpg",
@@ -1962,16 +2010,22 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "TM:10": {
-      "url": "https://numizmat.ru/upload/resize_cache/iblock/669/1000_1000_1/hxilgw1xanarwq4tpjye84s6xe93lsnv.jpg",
-      "credit": "土库曼斯坦 10 纸币正面 · 来源网页 numizmat.ru",
-      "source": "https://numizmat.ru/catalog/banknoty-azii/bt_0644_10_manat_1993_goda_turkmenistan/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/turkmenistan/10_manat_2020-11697-obverse.jpg",
+      "credit": "土库曼斯坦 10 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/turkmenistan/10/manat/2020/11697",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "TM:20": {
-      "url": "https://numizmat.ru/upload/iblock/b98/liq8z0xni1mcyqjte84mucmy8bqyvbw7.jpg",
-      "credit": "土库曼斯坦 20 纸币正面 · 来源网页 numizmat.ru",
-      "source": "https://numizmat.ru/archive/banknoty-azii/bw_0832_20_manat_2005_goda_azerbaydzhan/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/turkmenistan/20_manat_2020-11698-obverse.jpg",
+      "credit": "土库曼斯坦 20 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/turkmenistan/20/manat/2020/11698",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "TM:50": {
       "url": "https://static.kladokop.ru/cache/img/d3/99/d399ed421978079fcbc71a8c0f751c08_rightxbottom.jpg",
@@ -1980,10 +2034,13 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "TM:100": {
-      "url": "https://numizmat.ru/upload/resize_cache/iblock/5af/1000_1000_1/w4axkpybx74vud5x6f3mw8r4r2za19l1.jpg",
-      "credit": "土库曼斯坦 100 纸币正面 · 来源网页 numizmat.ru",
-      "source": "https://numizmat.ru/catalog/banknoty-azii/bt_0648_100_manat_1995_goda_turkmenistan/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/turkmenistan/100_manat_2020-11700-obverse.jpg",
+      "credit": "土库曼斯坦 100 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/turkmenistan/100/manat/2020/11700",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "TM:200": {
       "url": "https://en.shopofmoney.com/upload/resize_cache/iblock/131/1188_586_10a15883da9dac54981e2943db7c1e0af/4q2rzda097b805jw48vker0yxb7hziun.jpg",
@@ -2205,10 +2262,13 @@
       "verified": "2026-12-20"
     },
     "IS:500": {
-      "url": "https://img.ma-shops.co.uk/heiler/pic/23523_130.jpg",
-      "credit": "冰岛 500 纸币正面 · 来源网页 ma-shops.co.uk",
-      "source": "https://www.ma-shops.co.uk/heiler/item.php?id=23523",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/iceland/500_kronur_2001-927-obverse.jpg",
+      "credit": "冰岛 500 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/iceland/500/kronur/2001/927",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "MD:20": {
       "url": "https://media2.allnumis.com/15099/20-lei-2006_15099_9681514051914797aL.jpg",
@@ -2370,10 +2430,13 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "RO:200": {
-      "url": "https://bonist-shop.ru/image/cache/catalog/ruminiya/91-1280x720.jpg",
-      "credit": "罗马尼亚 200 纸币正面 · 来源网页 bonist-shop.ru",
-      "source": "https://bonist-shop.ru/banknoty-mira/rumyniya-200-lej-1991-g-romania-500-lei-1991-p98b-unc",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/romania/200_lei_coa_with_crown_-2018_2025-obverse.jpg",
+      "credit": "罗马尼亚 200 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/romania/200/lei/2018-2026/169",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "RO:500": {
       "url": "https://media2.allnumis.com/15905/10-03-2015/_15905_47912110e88530L.jpg",
@@ -2574,10 +2637,13 @@
       "verified": "2026-12-21"
     },
     "UA:20": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/20-Hryvnia-2003-front.jpg/1920px-20-Hryvnia-2003-front.jpg",
-      "credit": "乌克兰 20 纸币正面 · 来源网页 en.wikipedia.org",
-      "source": "https://en.wikipedia.org/wiki/File:20-Hryvnia-2003-front.jpg",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/ukraine/20_hryven_2023-3032-obverse.jpg",
+      "credit": "乌克兰 20 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/ukraine/20/hryven/2023/3032",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "UA:50": {
       "url": "https://coinsbolhov.ru/upload/iblock/a3b/6cggumumpvs6y5wcei42h5686tgz71mh.jpg",
@@ -2586,10 +2652,13 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "UA:100": {
-      "url": "https://bonist-shop.ru/image/cache/catalog/ukraina/172-1280x720.jpg",
-      "credit": "乌克兰 100 纸币正面 · 来源网页 bonist-shop.ru",
-      "source": "https://bonist-shop.ru/banknoty-mira/banknoty-sng-i-stran-baltii/ukraina-100-griven-nd-1996-g-ukraine-50-hriven-nd-1996-p113b-unc",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/ukraine/100_hryven-30_2021-3027-obverse.jpg",
+      "credit": "乌克兰 100 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/ukraine/100/hryven/2021/3027",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "UA:200": {
       "url": "https://ebanknoteshop.com/content/images/thumbs/0009798_ukrainep141ab869a200-hyrven2026_700.jpeg",
@@ -2601,10 +2670,13 @@
       "verified": "2026-12-21"
     },
     "UA:500": {
-      "url": "https://media2.allnumis.com/15948/27-02-2018/500-hryven-2015_15948_12294397ec54a9L.jpg",
-      "credit": "乌克兰 500 纸币正面 · 来源网页 allnumis.com",
-      "source": "https://www.allnumis.com/banknotes-catalog/ukraine/2007-issue/500-hryven-2015-10754",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/ukraine/500_hryven_2024-3035-obverse.jpg",
+      "credit": "乌克兰 500 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/ukraine/500/hryven/2024/3035",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "GB:5": {
       "url": "",
@@ -2634,13 +2706,13 @@
       "verified": "2026-12-18"
     },
     "GB:50": {
-      "url": "",
-      "credit": "英国 50 纸币正面 · 来源网页 wikimedia",
-      "source": "",
+      "url": "https://www.abanknote.com/storage/images/england/50_pounds-elizabeth-ii_2021-2022-22491-obverse.jpg",
+      "credit": "英国 50 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/united-kingdom/50/pounds-elizabeth-ii/2021/22491",
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "英格兰银行聚合物钞（2021）",
       "side": "obverse",
-      "verified": "2026-12-18"
+      "verified": "2026-12-21"
     },
     "GB:100": {
       "url": "https://shopofmoney.com/upload/iblock/3e5/6o0fmemkr9oefcv7ruxdd0b31epua2bq.jpg",
@@ -2685,10 +2757,13 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "AM:1000": {
-      "url": "https://numizm.at/upload/cache_images/registered/88/10/881009/881009_1644_871.jpg",
-      "credit": "亚美尼亚 1,000 纸币正面 · 来源网页 numizm.at",
-      "source": "https://numizm.at/catalog/products/t11_46794_1000_dram_2015_goda_armeniya/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/armenia/1000_dram_2018-2022-779-obverse.jpg",
+      "credit": "亚美尼亚 1,000 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/armenia/1000/dram/2018-2022/779",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "AM:10000": {
       "url": "https://numizm.at/upload/cache_images/registered/75/00/750068/750068_1169_581.jpg",
@@ -2709,19 +2784,22 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "AM:5000": {
-      "url": "https://numizmat.ru/upload/resize_cache/iblock/7e8/1000_1000_1/sdh6mzmeaouqtt0qdi1jp2n5v4084nxm.jpg",
-      "credit": "亚美尼亚 5,000 纸币正面 · 来源网页 numizmat.ru",
-      "source": "https://numizmat.ru/catalog/banknoty-azii/bw_00487_5000_dram_2012_goda_armeniya/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/armenia/5000_dram_2018-2024-780-obverse.jpg",
+      "credit": "亚美尼亚 5,000 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/armenia/5000/dram/2018-2024/780",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "AM:50000": {
-      "url": "https://img.ma-shops.com/abram/pic/8177_p66-2512.jpg",
-      "credit": "亚美尼亚 50000 纸币正面 · 来源网页 www.ma-shops.com",
-      "source": "https://www.ma-shops.com/abram/item.php?id=8177",
+      "url": "https://www.abanknote.com/storage/images/armenia/50000_dram_2018-778-obverse.jpg",
+      "credit": "亚美尼亚 50,000 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/armenia/50000/dram/2018/778",
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "1998–2001 系列",
       "side": "obverse",
-      "verified": "2026-12-19"
+      "verified": "2026-12-21"
     },
     "BH:5": {
       "url": "https://imperial-mag.ru/img/s/L3Nob3BfMy84LzMvMS9pdGVtXzgzMTA4L3Nob3BfcHJvcGVydHlfZmlsZV84MzEwOF84NTg5NS5qcGc/large/5-dinar-2016-bahrejn-avers.jpg?signed=tiGeOS17egZNh7v5SDoD3g&at=1674745257",
@@ -2730,13 +2808,13 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "CZ:1000": {
-      "url": "https://auction.conros.ru/img/1144/5326.jpg",
-      "credit": "捷克 1000 纸币正面 · 来源网页 auction.conros.ru",
-      "source": "https://auction.conros.ru/lot/3989705/1144/1/",
+      "url": "https://www.abanknote.com/storage/images/czech republic/1000_korun_2008-1626-obverse.jpg",
+      "credit": "捷克 1,000 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/czech-republic/1000/kroner/2008/1626",
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "2008 年版",
       "side": "obverse",
-      "verified": "2026-12-19"
+      "verified": "2026-12-21"
     },
     "CZ:2000": {
       "url": "https://www.abanknote.com/storage/images/czech republic/2000_korun_2007-1625-obverse.jpg",
@@ -2781,10 +2859,13 @@
       "verified": "2026-12-20"
     },
     "HU:20000": {
-      "url": "https://img.ma-shops.com/abram/pic/7997_p207b-1833.jpg",
-      "credit": "匈牙利 20,000 纸币正面 · 来源网页 ma-shops.com",
-      "source": "https://www.ma-shops.com/abram/item.php?shopVoucher=ABRAM102020&id=7997&lang=ru",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/hungary/20_000_2015-2024-9579-obverse.jpg",
+      "credit": "匈牙利 20,000 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/hungary/20000/forint/2015-2026/9579",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "HU:5000": {
       "url": "https://banknotego.ru/image/cache/catalog/EVROPA%20V/VENGRIYA/p205a/banknota-Vengriya-pyat-tysyach-forintov-2016-god-Pick-205a-UNC-800x600.JPG",
@@ -2862,16 +2943,22 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "KZ:1000": {
-      "url": "https://bonist-shop.ru/image/cache/catalog/kazahstan/113-1280x720.jpg",
-      "credit": "哈萨克斯坦 1,000 纸币正面 · 来源网页 bonist-shop.ru",
-      "source": "https://bonist-shop.ru/banknoty-mira/banknoty-sng-i-stran-baltii/kazahstan-1000-tenge-2013-goda-kazakhstan-1000-tenge-2013-p-44-unc",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/kazakhstan/1000_tenge_2025-18094-obverse.jpg",
+      "credit": "哈萨克斯坦 1,000 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/kazakhstan/1000/tenge/2025/18094",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "KZ:2000": {
-      "url": "https://numizm.at/upload/cache_images/registered/75/01/750114/750114_1113_590.jpg",
-      "credit": "哈萨克斯坦 2,000 纸币正面 · 来源网页 numizm.at",
-      "source": "https://numizm.at/catalog/products/b2_14936_2000_tenge_2012_goda_kazakhstan/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/kazakhstan/2000_tenge_2024-18100-obverse.jpg",
+      "credit": "哈萨克斯坦 2,000 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/kazakhstan/2000/tenge/2024/18100",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "LB:10000": {
       "url": "https://numizmat.ru/upload/resize_cache/iblock/526/1000_1000_1/qu1du1saowgsher65ka9xrygopi1cqnr.jpg",
@@ -2931,10 +3018,13 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "RU:1000": {
-      "url": "https://static.kladokop.ru/cache/img/31/83/31835eaec11866ae1afe8386cf0233fa_rightxbottom.png",
-      "credit": "俄罗斯 1,000 纸币正面 · 来源网页 kladokop.ru",
-      "source": "https://www.kladokop.ru/bonistika/banknoty-rossii-regulyarnyi-vypusk/1000-rublei-2023-goda-regulyarnyi-vypusk-rossiya-p-hu2h/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/russia/1000_roubles_2023-18523-obverse.jpg",
+      "credit": "俄罗斯 1,000 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/russia/1000/rouble/2023/18523",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "RU:2000": {
       "url": "https://media2.allnumis.com/15948/16-02-2019/2000-ruble-2017_15948_336429453be1ddL.jpg",
@@ -2943,16 +3033,22 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "RU:5000": {
-      "url": "https://media2.allnumis.com/1807_7530403531e01f1L.jpg",
-      "credit": "俄罗斯 5,000 纸币正面 · 来源网页 allnumis.com",
-      "source": "https://www.allnumis.com/banknotes-catalog/russia/1992-issue-bank-of-russia-bank-rossii/5000-rubles-1992-3041",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/russia/5000_roubles_2023-18527-obverse.jpg",
+      "credit": "俄罗斯 5,000 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/russia/5000/rouble/2023/18527",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "UA:1000": {
-      "url": "https://img.tsn.ua/cached/474/tsn-044a03ab1c6615c0753d2de60e24b711/thumbs/1200x630/d6/a8/db5734798e4d6ec2507754c711a1a8d6.jpeg",
-      "credit": "乌克兰 1,000 纸币正面 · 来源网页 tsn.ua",
-      "source": "https://tsn.ua/tsikavinki/zelenskiy-ta-bandera-na-noviy-kupyuri-reakciya-ukrayinciv-na-poyavu-1000-grivnevoyi-banknoti-1368960.html",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/ukraine/1000_hryven_2024-3036-obverse.jpg",
+      "credit": "乌克兰 1,000 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/ukraine/1000/hryven/2024/3036",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "UA:2000": {
       "url": "https://ebanknoteshop.com/content/images/thumbs/0010070_ukrainep144b8722000-hyrven2026_700.jpeg",
