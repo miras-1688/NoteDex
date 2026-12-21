@@ -1817,9 +1817,10 @@
  },
  "KG:5000": {
   "img": "assets/img/notes/KG-5000.webp",
-  "credit": "吉尔吉斯斯坦 5,000 纸币正面 · 来源网页 mriguide.com",
-  "source": "https://mriguide.com/kyrgyzstan-new-commemorative-banknote/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "吉尔吉斯斯坦 5,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/kyrgyzstan/5000/som/2023/19614",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "TJ:10": {
   "img": "assets/img/notes/TJ-10.webp",
@@ -1966,9 +1967,10 @@
  },
  "BA:50": {
   "img": "assets/img/notes/BA-50.webp",
-  "credit": "波斯尼亚和黑塞哥维那 50 纸币正面 · 来源网页 leftovercurrency.com",
-  "source": "https://www.leftovercurrency.com/exchange/bosnia-and-herzegovina-convertible-marks/withdrawn-bosnia-and-herzegovina-convertible-mark-banknotes/50-konvertible-marks-banknote-bosnian-croatian-2007-2009-version/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "波斯尼亚和黑塞哥维那 50 纸币正面 · 来源网页 coinsbolhov.ru",
+  "source": "https://coinsbolhov.ru/catalog/banknoty/inostrannye-banknoty/banknoty-evropy/11_90078_50_konvertiruemykh_marok_2024_goda_bosniya_i_gertsegovina_musa_chazim_chatich/",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "BA:100": {
   "img": "assets/img/notes/BA-100.webp",
@@ -2308,9 +2310,10 @@
  },
  "RS:50": {
   "img": "assets/img/notes/RS-50.webp",
-  "credit": "塞尔维亚 50 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-evropy/serbiya-50-dinar-2014-serbia-50-dinara-2014-p-56b-unc",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "塞尔维亚 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/serbia/50/dinara/2011-2014/2468",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "RS:100": {
   "img": "assets/img/notes/RS-100.webp",

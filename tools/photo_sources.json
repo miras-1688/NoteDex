@@ -1902,10 +1902,13 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "KG:5000": {
-      "url": "https://mriguide.com/wp-content/uploads/2024/05/KGS5000.3B.jpg",
-      "credit": "吉尔吉斯斯坦 5,000 纸币正面 · 来源网页 mriguide.com",
-      "source": "https://mriguide.com/kyrgyzstan-new-commemorative-banknote/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/kyrgyzstan/5000_som_2023-19614-obverse.jpg",
+      "credit": "吉尔吉斯斯坦 5,000 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/kyrgyzstan/5000/som/2023/19614",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "TJ:10": {
       "url": "https://21coins.ru/image/cache/catalog/bonds/tajikistan/tajikistan-2018-10somoni-regular-1200x800.jpg",
@@ -2061,10 +2064,13 @@
       "verified": "2026-12-21"
     },
     "BA:50": {
-      "url": "https://www.leftovercurrency.com/app/uploads/2017/12/50-konvertible-marks-banknote-bosnian-croatian-2007-2009-version-reverse-1.jpg",
-      "credit": "波斯尼亚和黑塞哥维那 50 纸币正面 · 来源网页 leftovercurrency.com",
-      "source": "https://www.leftovercurrency.com/exchange/bosnia-and-herzegovina-convertible-marks/withdrawn-bosnia-and-herzegovina-convertible-mark-banknotes/50-konvertible-marks-banknote-bosnian-croatian-2007-2009-version/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://coinsbolhov.ru/upload/iblock/359/yo63ouiemxubkzacwvbekw82cflejult.jpg",
+      "credit": "波斯尼亚和黑塞哥维那 50 纸币正面 · 来源网页 coinsbolhov.ru",
+      "source": "https://coinsbolhov.ru/catalog/banknoty/inostrannye-banknoty/banknoty-evropy/11_90078_50_konvertiruemykh_marok_2024_goda_bosniya_i_gertsegovina_musa_chazim_chatich/",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "BA:100": {
       "url": "https://bonist-shop.ru/image/cache/catalog/bosniyaigaercegovina/reciept_09-13-2022_0017-1280x720.jpg",
@@ -2439,10 +2445,13 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "RS:50": {
-      "url": "https://bonist-shop.ru/image/cache/catalog/Serbiya/bonscan_11-16-2021_00038-1280x720.jpg",
-      "credit": "塞尔维亚 50 纸币正面 · 来源网页 bonist-shop.ru",
-      "source": "https://bonist-shop.ru/banknoty-mira/banknoty-evropy/serbiya-50-dinar-2014-serbia-50-dinara-2014-p-56b-unc",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/serbia/50_dinara-2nd_2011-2014-2468-obverse.jpg",
+      "credit": "塞尔维亚 50 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/serbia/50/dinara/2011-2014/2468",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "RS:100": {
       "url": "https://www.abanknote.com/storage/images/serbia/100_dinara-2nd_2012-2013-2470-obverse.jpg",
