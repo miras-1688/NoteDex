@@ -1983,7 +1983,10 @@
       "url": "https://en.shopofmoney.com/upload/resize_cache/iblock/131/1188_586_10a15883da9dac54981e2943db7c1e0af/4q2rzda097b805jw48vker0yxb7hziun.jpg",
       "credit": "土库曼斯坦 200 纸币正面 · 来源网页 en.shopofmoney.com",
       "source": "https://en.shopofmoney.com/catalog/aziya/turkmenistan/turkmenistan-200-manat-54-aa/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "AL:200": {
       "url": "https://21coins.ru/image/cache/catalog/bonds/albania/albania_2017_200leke_bona_2-1200x800.jpg",
@@ -2022,10 +2025,13 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "BY:200": {
-      "url": "https://shopofmoney.com/upload/iblock/3d9/uz0bxj08bl31d10lh0ge1ueodmhpr35n.jpg",
-      "credit": "白俄罗斯 200 纸币正面 · 来源网页 shopofmoney.com",
-      "source": "https://shopofmoney.com/catalog/evropa/belorussiya/belorussiya-200-rubley-2016/?_r=2706",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/belarus/200_roubles_2016-4633-obverse.jpg",
+      "credit": "白俄罗斯 200 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/belarus/200/rouble/2016-2026/4633",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "BY:500": {
       "url": "https://static.anumis.ru/global/images/photos/0294/huge/2767175.jpg",
@@ -2046,7 +2052,10 @@
       "url": "https://www.leftovercurrency.com/app/uploads/2018/08/20-konvertible-marks-banknote-bosnian-croatian-2008-version.jpeg",
       "credit": "波斯尼亚和黑塞哥维那 20 纸币正面 · 来源网页 leftovercurrency.com",
       "source": "https://www.leftovercurrency.com/exchange/bosnia-and-herzegovina-convertible-marks/current-bosnia-and-herzegovina-convertible-mark-banknotes/20-konvertible-marks-banknote-bosnian-croatian-2008-version/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "BA:50": {
       "url": "https://www.leftovercurrency.com/app/uploads/2017/12/50-konvertible-marks-banknote-bosnian-croatian-2007-2009-version-reverse-1.jpg",
@@ -2334,10 +2343,13 @@
       "verified": "2026-12-20"
     },
     "RO:20": {
-      "url": "https://media2.allnumis.com/309/13-12-2021/_309_214125706ed6dadfL.jpg",
-      "credit": "罗马尼亚 20 纸币正面 · 来源网页 allnumis.com",
-      "source": "https://www.allnumis.com/banknotes-catalog/romania/2021-2021-issue-20-lei/20-lei-20212021-14105",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/romania/20_lei_coa_with_crown_-2021_2023-obverse.jpg",
+      "credit": "罗马尼亚 20 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/romania/20/lei/2021-2026/173",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "RO:100": {
       "url": "https://shopofmoney.com/upload/iblock/6a4/vnjadgw2disd11lq2b2in22updvizf12.jpg",
@@ -2373,10 +2385,13 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "RU:50": {
-      "url": "https://imperial-mag.ru/img/s/L3Nob3BfMy8xLzAvMC9pdGVtXzEwMDI4MS9pdGVtX2ltYWdlMTAwMjgxLmpwZw/large/13601AD3-E033-5B13-716C-9660E09982E2-avers.jpg?signed=0NpHFAoFTlSI2sO-oOnU1g&at=1778682080",
-      "credit": "俄罗斯 50 纸币正面 · 来源网页 imperial-mag.ru",
-      "source": "https://imperial-mag.ru/banknoty/rf/50-rublej-1997-modifikacziya-2001--0100281",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/russia/50_roubles_2004-18509-obverse.jpg",
+      "credit": "俄罗斯 50 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/russia/50/rouble/2004/18509",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "RU:100": {
       "url": "https://coinsbolhov.ru/upload/iblock/ee4/v0ydvuvmt15z2cu9anq5av1wqit2h8gp.jpg",
@@ -2385,22 +2400,31 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "RU:200": {
-      "url": "https://auction.conros.ru/img/1071/5154+.jpg",
-      "credit": "俄罗斯 200 纸币正面 · 来源网页 auction.conros.ru",
-      "source": "https://auction.conros.ru/lot/3704168/1071/1/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/russia/200_roubles_2017-18516-obverse.jpg",
+      "credit": "俄罗斯 200 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/russia/200/rouble/2017/18516",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "RU:500": {
-      "url": "https://imperial-mag.ru/img/s/L3Nob3BfMy8xLzgvNC9pdGVtXzE4NDA0L3Nob3BfcHJvcGVydHlfZmlsZV8xODQwNF8zMTkxNy5qcGc/large/500-rublej-1993-avers.jpg?signed=xVRx1r9yp1iOtLMvboyBxA&at=1660128557",
-      "credit": "俄罗斯 500 纸币正面 · 来源网页 imperial-mag.ru",
-      "source": "https://imperial-mag.ru/banknoty/rf/500-rublej-1993",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/russia/500_roubles_2010-18519-obverse.jpg",
+      "credit": "俄罗斯 500 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/russia/500/rouble/2010/18519",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "RS:10": {
-      "url": "https://i.ebayimg.com/images/g/mgAAAOSwjXxgEHcq/s-l1600.jpg",
-      "credit": "塞尔维亚 10 纸币正面 · 来源网页 ebay.com",
-      "source": "https://www.ebay.com/itm/143929737851",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/serbia/10_dinars-2nd_2011-2013-2465-obverse.jpg",
+      "credit": "塞尔维亚 10 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/serbia/10/dinara/2011-2013/2465",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "RS:20": {
       "url": "https://www.realbanknotes.com/upload/234/Serbia_p11a_20_Dinars_b.jpg",
@@ -2433,43 +2457,58 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "SE:20": {
-      "url": "https://numizm.at/upload/cache_images/registered/49/80/49809/49809_1464_831.jpg",
-      "credit": "瑞典 20 纸币正面 · 来源网页 numizm.at",
-      "source": "https://numizm.at/catalog/products/20_kron_2015_goda_shvetsiya_astrid_lindgren_b2_3174/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/sweden/20_kronor_2014-2022-2653-obverse.jpg",
+      "credit": "瑞典 20 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/sweden/20/kronor/2014-2022/2653",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "SE:50": {
-      "url": "https://cdn.monetnik.ru/storage/market-lot/91/47/773491/2723774_big.jpg",
-      "credit": "瑞典 50 纸币正面 · 来源网页 monetnik.ru",
-      "source": "https://www.monetnik.ru/banknoty/mira/evropa/shveciya/shveciya-50-kron-2002-773491/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/sweden/50_kronor_2014-2650-obverse.jpg",
+      "credit": "瑞典 50 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/sweden/50/kronor/2014/2650",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "SE:100": {
-      "url": "https://numizmat.ru/upload/resize_cache/iblock/e63/1000_1000_1/dx9yvbblavke4qmjmfghxfa5hm99vijn.jpg",
-      "credit": "瑞典 100 纸币正面 · 来源网页 numizmat.ru",
-      "source": "https://numizmat.ru/archive/banknoty-evropy/bt_0017_100_kron_2016_goda_shvetsiya_prefiks_d/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/sweden/100_kronor_2014-2022-2654-obverse.jpg",
+      "credit": "瑞典 100 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/sweden/100/kronor/2014-2022/2654",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "SE:200": {
-      "url": "https://bonist-shop.ru/image/cache/catalog/SHveciya/IMG_E7702-500x300.JPG",
-      "credit": "瑞典 200 纸币正面 · 来源网页 bonist-shop.ru",
-      "source": "https://bonist-shop.ru/shveciya-200-kron-2015-sweden-200-kronor-2015-p-72-unc",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/sweden/200_kronor_2014-2651-obverse.jpg",
+      "credit": "瑞典 200 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/sweden/200/kronor/2014/2651",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "SE:500": {
-      "url": "https://media2.allnumis.com/15099/20-06-2019/500-kronor_15099_72535232c2f861L.jpg",
-      "credit": "瑞典 500 纸币正面 · 来源网页 allnumis.com",
-      "source": "https://www.allnumis.com/banknotes-catalog/sweden/2001-2012-issue-500-kronor/500-kronor-2003-12776",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/sweden/500_kronor_2014-2022-2655-obverse.jpg",
+      "credit": "瑞典 500 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/sweden/500/kronor/2014-2022/2655",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "SE:1000": {
-      "url": "https://img.ma-shops.co.uk/petersen/pic/2010_sv.1000.jpg",
-      "credit": "瑞典 1000 纸币正面 · 来源网页 ma-shops.co.uk",
-      "source": "https://www.ma-shops.co.uk/petersen/item.php?id=2010",
+      "url": "https://www.abanknote.com/storage/images/sweden/1000_kronor_2014-2652-obverse.jpg",
+      "credit": "瑞典 1,000 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/sweden/1000/kronor/2014/2652",
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
-      "series": "2015 年系列",
+      "series": "现行流通版",
       "side": "obverse",
-      "verified": "2026-12-19"
+      "verified": "2026-12-21"
     },
     "CH:10": {
       "url": "",
@@ -2535,10 +2574,13 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "UA:200": {
-      "url": "https://media2.allnumis.com/26061/200-hryven-2007_26061_91445175693862b5bL.jpg",
-      "credit": "乌克兰 200 纸币正面 · 来源网页 allnumis.com",
-      "source": "https://www.allnumis.com/banknotes-catalog/ukraine/2007-issue/200-hryven-2007-4915",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://ebanknoteshop.com/content/images/thumbs/0009798_ukrainep141ab869a200-hyrven2026_700.jpeg",
+      "credit": "乌克兰 200 纸币正面 · 来源网页 ebanknoteshop.com",
+      "source": "https://www.ebanknoteshop.com/ukrainep141ab869a200-hyrven2026",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "UA:500": {
       "url": "https://media2.allnumis.com/15948/27-02-2018/500-hryven-2015_15948_12294397ec54a9L.jpg",
@@ -2679,10 +2721,13 @@
       "verified": "2026-12-19"
     },
     "CZ:2000": {
-      "url": "https://shopofmoney.com/upload/iblock/b07/b0792f40c22e8d8a7bf37e809ebc8840.jpg",
-      "credit": "捷克 2,000 纸币正面 · 来源网页 shopofmoney.com",
-      "source": "https://shopofmoney.com/catalog/evropa/chekhiya/chekhiya-2000-kron-p26a/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://www.abanknote.com/storage/images/czech republic/2000_korun_2007-1625-obverse.jpg",
+      "credit": "捷克 2,000 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/czech-republic/2000/kroner/2007/1625",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "EU:100": {
       "url": "https://auction.conros.ru/img/932/5191+.jpg",
@@ -2892,10 +2937,13 @@
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
     },
     "UA:2000": {
-      "url": "https://img.ma-shops.co.uk/cdma/pic/b8718b2ace41e2f35e49bb775b0b6470.jpg",
-      "credit": "乌克兰 2,000 纸币正面 · 来源网页 ma-shops.co.uk",
-      "source": "https://www.ma-shops.co.uk/cdma/item.php?id=254880&lang=es&curr=USDEUR&save=1",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "url": "https://ebanknoteshop.com/content/images/thumbs/0010070_ukrainep144b8722000-hyrven2026_700.jpeg",
+      "credit": "乌克兰 2,000 纸币正面 · 来源网页 ebanknoteshop.com",
+      "source": "https://www.ebanknoteshop.com/ukraineb8722000-hyrven2026",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "现行流通版",
+      "side": "obverse",
+      "verified": "2026-12-21"
     },
     "UZ:10000": {
       "url": "https://cbu.uz/upload/iblock/941/5.jpg",

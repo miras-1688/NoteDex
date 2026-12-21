@@ -1897,7 +1897,8 @@
   "img": "assets/img/notes/TM-200.webp",
   "credit": "土库曼斯坦 200 纸币正面 · 来源网页 en.shopofmoney.com",
   "source": "https://en.shopofmoney.com/catalog/aziya/turkmenistan/turkmenistan-200-manat-54-aa/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "AL:200": {
   "img": "assets/img/notes/AL-200.webp",
@@ -1937,9 +1938,10 @@
  },
  "BY:200": {
   "img": "assets/img/notes/BY-200.webp",
-  "credit": "白俄罗斯 200 纸币正面 · 来源网页 shopofmoney.com",
-  "source": "https://shopofmoney.com/catalog/evropa/belorussiya/belorussiya-200-rubley-2016/?_r=2706",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "白俄罗斯 200 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/belarus/200/rouble/2016-2026/4633",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "BY:500": {
   "img": "assets/img/notes/BY-500.webp",
@@ -1958,7 +1960,8 @@
   "img": "assets/img/notes/BA-20.webp",
   "credit": "波斯尼亚和黑塞哥维那 20 纸币正面 · 来源网页 leftovercurrency.com",
   "source": "https://www.leftovercurrency.com/exchange/bosnia-and-herzegovina-convertible-marks/current-bosnia-and-herzegovina-convertible-mark-banknotes/20-konvertible-marks-banknote-bosnian-croatian-2008-version/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "BA:50": {
   "img": "assets/img/notes/BA-50.webp",
@@ -2225,9 +2228,10 @@
  },
  "RO:20": {
   "img": "assets/img/notes/RO-20.webp",
-  "credit": "罗马尼亚 20 纸币正面 · 来源网页 allnumis.com",
-  "source": "https://www.allnumis.com/banknotes-catalog/romania/2021-2021-issue-20-lei/20-lei-20212021-14105",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "罗马尼亚 20 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/romania/20/lei/2021-2026/173",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "RO:100": {
   "img": "assets/img/notes/RO-100.webp",
@@ -2262,9 +2266,10 @@
  },
  "RU:50": {
   "img": "assets/img/notes/RU-50.webp",
-  "credit": "俄罗斯 50 纸币正面 · 来源网页 imperial-mag.ru",
-  "source": "https://imperial-mag.ru/banknoty/rf/50-rublej-1997-modifikacziya-2001--0100281",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "俄罗斯 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/russia/50/rouble/2004/18509",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "RU:100": {
   "img": "assets/img/notes/RU-100.webp",
@@ -2274,21 +2279,24 @@
  },
  "RU:200": {
   "img": "assets/img/notes/RU-200.webp",
-  "credit": "俄罗斯 200 纸币正面 · 来源网页 auction.conros.ru",
-  "source": "https://auction.conros.ru/lot/3704168/1071/1/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "俄罗斯 200 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/russia/200/rouble/2017/18516",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "RU:500": {
   "img": "assets/img/notes/RU-500.webp",
-  "credit": "俄罗斯 500 纸币正面 · 来源网页 imperial-mag.ru",
-  "source": "https://imperial-mag.ru/banknoty/rf/500-rublej-1993",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "俄罗斯 500 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/russia/500/rouble/2010/18519",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "RS:10": {
   "img": "assets/img/notes/RS-10.webp",
-  "credit": "塞尔维亚 10 纸币正面 · 来源网页 ebay.com",
-  "source": "https://www.ebay.com/itm/143929737851",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "塞尔维亚 10 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/serbia/10/dinara/2011-2013/2465",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "RS:20": {
   "img": "assets/img/notes/RS-20.webp",
@@ -2322,40 +2330,45 @@
  },
  "SE:20": {
   "img": "assets/img/notes/SE-20.webp",
-  "credit": "瑞典 20 纸币正面 · 来源网页 numizm.at",
-  "source": "https://numizm.at/catalog/products/20_kron_2015_goda_shvetsiya_astrid_lindgren_b2_3174/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "瑞典 20 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/sweden/20/kronor/2014-2022/2653",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "SE:50": {
   "img": "assets/img/notes/SE-50.webp",
-  "credit": "瑞典 50 纸币正面 · 来源网页 monetnik.ru",
-  "source": "https://www.monetnik.ru/banknoty/mira/evropa/shveciya/shveciya-50-kron-2002-773491/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "瑞典 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/sweden/50/kronor/2014/2650",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "SE:100": {
   "img": "assets/img/notes/SE-100.webp",
-  "credit": "瑞典 100 纸币正面 · 来源网页 numizmat.ru",
-  "source": "https://numizmat.ru/archive/banknoty-evropy/bt_0017_100_kron_2016_goda_shvetsiya_prefiks_d/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "瑞典 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/sweden/100/kronor/2014-2022/2654",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "SE:200": {
   "img": "assets/img/notes/SE-200.webp",
-  "credit": "瑞典 200 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/shveciya-200-kron-2015-sweden-200-kronor-2015-p-72-unc",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "瑞典 200 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/sweden/200/kronor/2014/2651",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "SE:500": {
   "img": "assets/img/notes/SE-500.webp",
-  "credit": "瑞典 500 纸币正面 · 来源网页 allnumis.com",
-  "source": "https://www.allnumis.com/banknotes-catalog/sweden/2001-2012-issue-500-kronor/500-kronor-2003-12776",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "瑞典 500 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/sweden/500/kronor/2014-2022/2655",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "SE:1000": {
   "img": "assets/img/notes/SE-1000.webp",
-  "credit": "瑞典 1000 纸币正面 · 来源网页 ma-shops.co.uk",
-  "source": "https://www.ma-shops.co.uk/petersen/item.php?id=2010",
+  "credit": "瑞典 1,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/sweden/1000/kronor/2014/2652",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
-  "series": "2015 年系列"
+  "series": "现行流通版"
  },
  "CH:10": {
   "img": "assets/img/notes/CH-10.webp",
@@ -2412,9 +2425,10 @@
  },
  "UA:200": {
   "img": "assets/img/notes/UA-200.webp",
-  "credit": "乌克兰 200 纸币正面 · 来源网页 allnumis.com",
-  "source": "https://www.allnumis.com/banknotes-catalog/ukraine/2007-issue/200-hryven-2007-4915",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "乌克兰 200 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/ukrainep141ab869a200-hyrven2026",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "UA:500": {
   "img": "assets/img/notes/UA-500.webp",
@@ -2544,9 +2558,10 @@
  },
  "CZ:2000": {
   "img": "assets/img/notes/CZ-2000.webp",
-  "credit": "捷克 2,000 纸币正面 · 来源网页 shopofmoney.com",
-  "source": "https://shopofmoney.com/catalog/evropa/chekhiya/chekhiya-2000-kron-p26a/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "捷克 2,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/czech-republic/2000/kroner/2007/1625",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "EU:100": {
   "img": "assets/img/notes/EU-100.webp",
@@ -2747,9 +2762,10 @@
  },
  "UA:2000": {
   "img": "assets/img/notes/UA-2000.webp",
-  "credit": "乌克兰 2,000 纸币正面 · 来源网页 ma-shops.co.uk",
-  "source": "https://www.ma-shops.co.uk/cdma/item.php?id=254880&lang=es&curr=USDEUR&save=1",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "乌克兰 2,000 纸币正面 · 来源网页 ebanknoteshop.com",
+  "source": "https://www.ebanknoteshop.com/ukraineb8722000-hyrven2026",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "UZ:10000": {
   "img": "assets/img/notes/UZ-10000.webp",
