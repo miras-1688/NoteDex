@@ -848,9 +848,10 @@
  },
  "IN:10": {
   "img": "assets/img/notes/IN-10.webp",
-  "credit": "印度 10 纸币正面 · 来源网页 allnumis.com",
-  "source": "https://www.allnumis.com/banknotes-catalog/india/2011-2015-issue-10-rupees-with-rupee-symbol/10-rupees-2012-l-7146",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "印度 10 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/india/10/rupees/2017-2025/21090",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "IN:20": {
   "img": "assets/img/notes/IN-20.webp",
@@ -2099,9 +2100,10 @@
  },
  "MD:50": {
   "img": "assets/img/notes/MD-50.webp",
-  "credit": "摩尔多瓦 50 纸币正面 · 来源网页 banknotego.ru",
-  "source": "https://banknotego.ru/banknota-Banknota-Moldova-50-pyatdesyat-lej-2015-god-Pick-24-UNC.html",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "摩尔多瓦 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/moldova/50/lei/2015/2239",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "MD:100": {
   "img": "assets/img/notes/MD-100.webp",
@@ -2312,9 +2314,10 @@
  },
  "RS:100": {
   "img": "assets/img/notes/RS-100.webp",
-  "credit": "塞尔维亚 100 纸币正面 · 来源网页 banknotego.ru",
-  "source": "https://banknotego.ru/banknoty-evropy/banknoty-serbiya/banknota-serbiya-100-sto-dinar-2013-god-pick-57b-unc.html",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "塞尔维亚 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/serbia/100/dinara/2012-2013/2470",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行流通版"
  },
  "RS:200": {
   "img": "assets/img/notes/RS-200.webp",
@@ -2372,36 +2375,36 @@
  },
  "CH:10": {
   "img": "assets/img/notes/CH-10.webp",
-  "credit": "瑞士 10 纸币正面 · 来源网页 wikimedia",
-  "source": "",
+  "credit": "瑞士 10 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/switzerland/10/francs-9th/2016-2017/2812",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "第九版（2017）"
  },
  "CH:20": {
   "img": "assets/img/notes/CH-20.webp",
-  "credit": "瑞士 20 纸币正面 · 来源网页 wikimedia",
-  "source": "",
+  "credit": "瑞士 20 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/switzerland/20/francs-9th/2015-2021/2811",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "第九版（2016）"
  },
  "CH:50": {
   "img": "assets/img/notes/CH-50.webp",
-  "credit": "瑞士 50 纸币正面 · 来源网页 ma-shops.com",
-  "source": "https://www.ma-shops.com/cdma/item.php?id=230238&lang=ru",
+  "credit": "瑞士 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/switzerland/50/francs-9th/2015-2020/2810",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "第九版（2016）"
  },
  "CH:100": {
   "img": "assets/img/notes/CH-100.webp",
-  "credit": "瑞士 100 纸币正面 · 来源网页 adalex.ru",
-  "source": "https://adalex.ru/auction-130/lot-1179",
+  "credit": "瑞士 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/switzerland/100/francs-9th/2017-2020/2815",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "第九版（2017）"
  },
  "CH:200": {
   "img": "assets/img/notes/CH-200.webp",
-  "credit": "瑞士 200 纸币正面 · 来源网页 realbanknotes.com",
-  "source": "https://www.realbanknotes.com/banknote/53644-Switzerland-p78-200-Franken-from-2018",
+  "credit": "瑞士 200 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/switzerland/200/francs-9th/2016-2019/2813",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "第九版（2018）"
  },
@@ -2817,8 +2820,8 @@
  },
  "CH:1000": {
   "img": "assets/img/notes/CH-1000.webp",
-  "credit": "瑞士 1,000 纸币正面 · 来源网页 obmenvalut.spb.ru",
-  "source": "https://obmenvalut.spb.ru/chf.html",
+  "credit": "瑞士 1,000 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/switzerland/1000/francs-9th/2017/2814",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "第九版（2019）"
  },
@@ -2922,8 +2925,8 @@
  },
  "CA:10": {
   "img": "assets/img/notes/CA-10.webp",
-  "credit": "加拿大 10 纸币正面 · 来源网页 wikimedia",
-  "source": "",
+  "credit": "加拿大 10 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/canada/10/dollars/2018/6303",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "竖版 10 元（2018）"
  },
@@ -2950,155 +2953,155 @@
  },
  "VE:5": {
   "img": "assets/img/notes/VE-5.webp",
-  "credit": "委内瑞拉 5 玻利瓦尔 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-ameriki/venesuela/venesuela-5-bolivarov-2021-venezuela-5-bolivares-2021-p-new-unc",
+  "credit": "委内瑞拉 5 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/venezuela/5/bolivares/2021/14671",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "数字玻利瓦尔（2021）"
  },
  "VE:10": {
   "img": "assets/img/notes/VE-10.webp",
-  "credit": "委内瑞拉 10 玻利瓦尔 纸币正面 · 来源网页 ebanknoteshop.com",
-  "source": "https://www.ebanknoteshop.com/venezuela5-set-b379-b389185-bolivares2019",
+  "credit": "委内瑞拉 10 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/venezuela/10/bolivares/2021/14672",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "数字玻利瓦尔（2021–22）"
  },
  "VE:20": {
   "img": "assets/img/notes/VE-20.webp",
-  "credit": "委内瑞拉 20 玻利瓦尔 纸币正面 · 来源网页 ebanknoteshop.com",
-  "source": "https://www.ebanknoteshop.com/venezuela5-set-b379-b389185-bolivares2019",
+  "credit": "委内瑞拉 20 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/venezuela/20/bolivares/2021/14673",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "数字玻利瓦尔（2021–22）"
  },
  "VE:50": {
   "img": "assets/img/notes/VE-50.webp",
-  "credit": "委内瑞拉 50 玻利瓦尔 纸币正面 · 来源网页 ebanknoteshop.com",
-  "source": "https://www.ebanknoteshop.com/venezuela5-set-b379-b389185-bolivares2019",
+  "credit": "委内瑞拉 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/venezuela/50/bolivares/2021/14674",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "数字玻利瓦尔（2021–22）"
  },
  "VE:100": {
   "img": "assets/img/notes/VE-100.webp",
-  "credit": "委内瑞拉 100 玻利瓦尔 纸币正面 · 来源网页 ebanknoteshop.com",
-  "source": "https://www.ebanknoteshop.com/venezuela5-set-b379-b389185-bolivares2019",
+  "credit": "委内瑞拉 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/venezuela/100/bolivares/2021/14675",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "数字玻利瓦尔（2021–22）"
  },
  "VE:200": {
   "img": "assets/img/notes/VE-200.webp",
-  "credit": "委内瑞拉 200 玻利瓦尔 纸币正面 · 来源网页 keesingtechnologies.com",
-  "source": "https://platform.keesingtechnologies.com/venezuelas-new-200-and-500-bolivar-digital-banknotes/",
+  "credit": "委内瑞拉 200 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/venezuela/200/bolivares/2023-2025/14676",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "数字玻利瓦尔（2024）"
  },
  "VE:500": {
   "img": "assets/img/notes/VE-500.webp",
-  "credit": "委内瑞拉 500 玻利瓦尔 纸币正面 · 来源网页 keesingtechnologies.com",
-  "source": "https://platform.keesingtechnologies.com/venezuelas-new-200-and-500-bolivar-digital-banknotes/",
+  "credit": "委内瑞拉 500 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/venezuela/500/bolivares/2023-2025/14677",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "数字玻利瓦尔（2024）"
  },
  "VE:2-old": {
   "img": "assets/img/notes/VE-2-old.webp",
-  "credit": "委内瑞拉 2-old 玻利瓦尔 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-ameriki/venesuela/venesuela-2-bolivara-2018-goda-venezuela-2-bolivares-2018-p-101-unc",
+  "credit": "委内瑞拉 2 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/venezuela/2/bolivares/2018/14657",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "上一版·主权玻利瓦尔（2018）"
  },
  "VE:5-old": {
   "img": "assets/img/notes/VE-5-old.webp",
-  "credit": "委内瑞拉 5-old 玻利瓦尔 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-ameriki/venesuela/venesuela-5-bolivarov-2018-goda-venezuela-5-bolivares-2018-p-102-unc",
+  "credit": "委内瑞拉 5 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/venezuela/5/bolivares/2018/14658",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "上一版·主权玻利瓦尔（2018）"
  },
  "VE:10-old": {
   "img": "assets/img/notes/VE-10-old.webp",
-  "credit": "委内瑞拉 10-old 玻利瓦尔 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-ameriki/venesuela/venesuela-10-bolivarov-2018-goda-venezuela-10-bolivares-2018-p-103-unc",
+  "credit": "委内瑞拉 10 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/venezuela/10/bolivares/2018/14659",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "上一版·主权玻利瓦尔（2018）"
  },
  "VE:50-old": {
   "img": "assets/img/notes/VE-50-old.webp",
-  "credit": "委内瑞拉 50-old 玻利瓦尔 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-ameriki/venesuela/venesuela-50-bolivarov-2018-goda-venezuela-50-bolivares-2018-p-105-unc",
+  "credit": "委内瑞拉 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/venezuela/50/bolivares/2018/14661",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "上一版·主权玻利瓦尔（2018）"
  },
  "VE:100-old": {
   "img": "assets/img/notes/VE-100-old.webp",
-  "credit": "委内瑞拉 100-old 玻利瓦尔 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-ameriki/venesuela/venesuela-100-bolivarov-2018-goda-venezuela-100-bolivares-2018-p-106-unc",
+  "credit": "委内瑞拉 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/venezuela/100/bolivares/2018/14662",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "上一版·主权玻利瓦尔（2018）"
  },
  "VE:200-old": {
   "img": "assets/img/notes/VE-200-old.webp",
-  "credit": "委内瑞拉 200-old 玻利瓦尔 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-ameriki/venesuela/venesuela-200-bolivarov-2018-goda-venezuela-200-bolivares-2018-p-107-unc",
+  "credit": "委内瑞拉 200 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/venezuela/200/bolivares/2018/14663",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "上一版·主权玻利瓦尔（2018）"
  },
  "VE:500-old": {
   "img": "assets/img/notes/VE-500-old.webp",
-  "credit": "委内瑞拉 500-old 玻利瓦尔 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-ameriki/venesuela/venesuela-500-bolivarov-2018-goda-venezuela-500-bolivares-2018-p-108-unc",
+  "credit": "委内瑞拉 500 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/venezuela/500/bolivares/2018/14664",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "上一版·主权玻利瓦尔（2018）"
  },
  "VE:20-old": {
   "img": "assets/img/notes/VE-20-old.webp",
-  "credit": "委内瑞拉 20-old 玻利瓦尔 纸币正面 · 来源网页 auction.ru",
-  "source": "https://auction.ru/offer/venesuela_20_bolivar_2018_god_p_104_15_01_2018_serija_b_press_unc-i259519474592429.html",
+  "credit": "委内瑞拉 20 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/venezuela/20/bolivares/2018/14660",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "上一版·主权玻利瓦尔（2018）"
  },
  "VE:2-fuerte": {
   "img": "assets/img/notes/VE-2-fuerte.webp",
-  "credit": "委内瑞拉 2-fuerte 玻利瓦尔 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-ameriki/venesuela/venesuela-2-bolivara-2012-goda-venezuela-2-bolivares-2012-p-88e-unc",
+  "credit": "委内瑞拉 2 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/venezuela/2/bolivares/2007-2014/14644",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "强势玻利瓦尔（2008–2018）"
  },
  "VE:5-fuerte": {
   "img": "assets/img/notes/VE-5-fuerte.webp",
-  "credit": "委内瑞拉 5-fuerte 玻利瓦尔 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-ameriki/venesuela/venesuela-5-bolivarov-2011-goda-venezuela-5-bolivares-2011-p-89d-unc",
+  "credit": "委内瑞拉 5 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/venezuela/5/bolivares/2007-2014/14645",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "强势玻利瓦尔（2008–2018）"
  },
  "VE:10-fuerte": {
   "img": "assets/img/notes/VE-10-fuerte.webp",
-  "credit": "委内瑞拉 10-fuerte 玻利瓦尔 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-ameriki/venesuela/venesuela-10-bolivarov-2014-goda-venezuela-10-bolivares-2014-p-90e-unc",
+  "credit": "委内瑞拉 10 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/venezuela/10/bolivares/2007-2014/14646",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "强势玻利瓦尔（2008–2018）"
  },
  "VE:20-fuerte": {
   "img": "assets/img/notes/VE-20-fuerte.webp",
-  "credit": "委内瑞拉 20-fuerte 玻利瓦尔 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-ameriki/venesuela/venesuela-20-bolivarov-2014-goda-venezuela-20-bolivares-2014-p-91g-unc",
+  "credit": "委内瑞拉 20 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/venezuela/20/bolivares/2007-2014/14647",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "强势玻利瓦尔（2008–2018）"
  },
  "VE:100-fuerte": {
   "img": "assets/img/notes/VE-100-fuerte.webp",
-  "credit": "委内瑞拉 100-fuerte 玻利瓦尔 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-ameriki/venesuela/venesuela-100-bolivarov-2015-goda-venezuela-100-bolivares-2015-p-93i-unc",
+  "credit": "委内瑞拉 100 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/venezuela/100/bolivares/2007-2017/14649",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "强势玻利瓦尔（2008–2018）"
  },
  "VE:50-fuerte": {
   "img": "assets/img/notes/VE-50-fuerte.webp",
-  "credit": "委内瑞拉 50-fuerte 玻利瓦尔 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-ameriki/venesuela/venesuela-50-bolivarov-2011-goda-venezuela-50-bolivares-2011-p-92e-unc",
+  "credit": "委内瑞拉 50 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/venezuela/50/bolivares/2007-2015/14648",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "强势玻利瓦尔（2008–2018）"
  },
  "VE:500-fuerte": {
   "img": "assets/img/notes/VE-500-fuerte.webp",
-  "credit": "委内瑞拉 500 玻利瓦尔 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/banknoty-mira/banknoty-ameriki/venesuela/venesuela-500-bolivarov-2016-goda-venezuela-500-bolivares-2016-p-94a-unc",
+  "credit": "委内瑞拉 500 纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/venezuela/500/bolivares/2015-2017/14650",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "强势玻利瓦尔（2008–2018）"
  },
