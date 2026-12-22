@@ -190,7 +190,7 @@
   "code": "KHR",
   "symbol": "៛",
   "tint": "#e07a5f",
-  "note": "19 张 · 内置真实照片（正面）· 50 与 200,000 瑞尔少见；15,000 / 30,000 / 100,000 为纪念钞不计 · 往期：上一版 8 张",
+  "note": "21 张 · 内置真实照片（正面）· 50 与 200,000 瑞尔少见；15,000 / 30,000 / 100,000 为纪念钞不计 · 往期：上一版 10 张",
   "notes": [
    {
     "id": "50",
@@ -281,7 +281,7 @@
   "code": "MMK",
   "symbol": "K",
   "tint": "#c9a24b",
-  "note": "13 张 · 内置真实照片（正面）· 20,000 为限量发行 · 往期：上一版 5 张",
+  "note": "15 张 · 内置真实照片（正面）· 20,000 为限量发行 · 往期：上一版 7 张",
   "notes": [
    {
     "id": "50",
@@ -694,7 +694,7 @@
   "code": "CNY",
   "symbol": "¥",
   "tint": "#d95a5a",
-  "note": "11 张· 内置真实照片（正面）· 5 角 / 1 角辅币不计 · 往期：上一版 5 张",
+  "note": "12 张· 内置真实照片（正面）· 5 角 / 1 角辅币不计 · 往期：上一版 6 张",
   "notes": [
    {
     "id": "1",
@@ -742,7 +742,7 @@
   "code": "HKD",
   "symbol": "HK$",
   "tint": "#b57ae0",
-  "note": "32 张 · 现行：三家发钞银行（汇丰 / 中银 / 渣打）各 5 面额 + 政府 10 元 · 往期：上一版 16 张（三家银行各 5 + 政府 10 元）· 内置真实照片（正面）",
+  "note": "48 张 · 现行：三家发钞银行（汇丰 / 中银 / 渣打）各 5 面额 + 政府 10 元 · 往期：上一版 16 张（三家银行各 5 + 政府 10 元）+ 再上一版 16 张（1993–2002 系列：三家银行 20–1,000 + 渣打 10 元）· 内置真实照片（正面）",
   "notes": [
    {
     "id": "10-gov",
@@ -1048,6 +1048,198 @@
     "era": "2002–2005",
     "vset": true,
     "img": "assets/img/notes/HK-10-gov-old.webp"
+   },
+   {
+    "id": "20-hsbc-old2",
+    "value": 20.5,
+    "label": "20",
+    "mat": "纸",
+    "color": "#b85a5a",
+    "img": "assets/img/notes/HK-20-hsbc-old2.webp",
+    "issuer": "汇丰银行",
+    "legacy": "旧版（1993–2002）",
+    "era": "1993–2002",
+    "vset": true
+   },
+   {
+    "id": "50-hsbc-old2",
+    "value": 50.5,
+    "label": "50",
+    "mat": "纸",
+    "color": "#5aa06a",
+    "img": "assets/img/notes/HK-50-hsbc-old2.webp",
+    "issuer": "汇丰银行",
+    "legacy": "旧版（1993–2002）",
+    "era": "1993–2002",
+    "vset": true
+   },
+   {
+    "id": "100-hsbc-old2",
+    "value": 100.5,
+    "label": "100",
+    "mat": "纸",
+    "color": "#b85a6a",
+    "img": "assets/img/notes/HK-100-hsbc-old2.webp",
+    "issuer": "汇丰银行",
+    "legacy": "旧版（1993–2002）",
+    "era": "1993–2002",
+    "vset": true
+   },
+   {
+    "id": "500-hsbc-old2",
+    "value": 500.5,
+    "label": "500",
+    "mat": "纸",
+    "color": "#8a6a4a",
+    "img": "assets/img/notes/HK-500-hsbc-old2.webp",
+    "issuer": "汇丰银行",
+    "legacy": "旧版（1993–2002）",
+    "era": "1993–2002",
+    "vset": true
+   },
+   {
+    "id": "1000-hsbc-old2",
+    "value": 1000.5,
+    "label": "1,000",
+    "mat": "纸",
+    "color": "#c08a3a",
+    "img": "assets/img/notes/HK-1000-hsbc-old2.webp",
+    "issuer": "汇丰银行",
+    "legacy": "旧版（1993–2002）",
+    "era": "1993–1999",
+    "vset": true
+   },
+   {
+    "id": "20-boc-old2",
+    "value": 20.5,
+    "label": "20",
+    "mat": "纸",
+    "color": "#b85a5a",
+    "img": "assets/img/notes/HK-20-boc-old2.webp",
+    "issuer": "中国银行",
+    "legacy": "旧版（1993–2002）",
+    "era": "1994–2000",
+    "vset": true
+   },
+   {
+    "id": "50-boc-old2",
+    "value": 50.5,
+    "label": "50",
+    "mat": "纸",
+    "color": "#4a9a8a",
+    "img": "assets/img/notes/HK-50-boc-old2.webp",
+    "issuer": "中国银行",
+    "legacy": "旧版（1993–2002）",
+    "era": "1994–2000",
+    "vset": true
+   },
+   {
+    "id": "100-boc-old2",
+    "value": 100.5,
+    "label": "100",
+    "mat": "纸",
+    "color": "#b06a4a",
+    "img": "assets/img/notes/HK-100-boc-old2.webp",
+    "issuer": "中国银行",
+    "legacy": "旧版（1993–2002）",
+    "era": "1994–2000",
+    "vset": true
+   },
+   {
+    "id": "500-boc-old2",
+    "value": 500.5,
+    "label": "500",
+    "mat": "纸",
+    "color": "#8a6a4a",
+    "img": "assets/img/notes/HK-500-boc-old2.webp",
+    "issuer": "中国银行",
+    "legacy": "旧版（1993–2002）",
+    "era": "1994–2000",
+    "vset": true
+   },
+   {
+    "id": "1000-boc-old2",
+    "value": 1000.5,
+    "label": "1,000",
+    "mat": "纸",
+    "color": "#c08a3a",
+    "img": "assets/img/notes/HK-1000-boc-old2.webp",
+    "issuer": "中国银行",
+    "legacy": "旧版（1993–2002）",
+    "era": "1994–2000",
+    "vset": true
+   },
+   {
+    "id": "10-sc-old2",
+    "value": 10.5,
+    "label": "10",
+    "mat": "纸",
+    "color": "#8a5ab0",
+    "img": "assets/img/notes/HK-10-sc-old2.webp",
+    "issuer": "渣打银行",
+    "legacy": "旧版（1993–2002）",
+    "era": "1993–1995",
+    "vset": true
+   },
+   {
+    "id": "20-sc-old2",
+    "value": 20.5,
+    "label": "20",
+    "mat": "纸",
+    "color": "#8a5a9a",
+    "img": "assets/img/notes/HK-20-sc-old2.webp",
+    "issuer": "渣打银行",
+    "legacy": "旧版（1993–2002）",
+    "era": "1993–2002",
+    "vset": true
+   },
+   {
+    "id": "50-sc-old2",
+    "value": 50.5,
+    "label": "50",
+    "mat": "纸",
+    "color": "#4a8a8a",
+    "img": "assets/img/notes/HK-50-sc-old2.webp",
+    "issuer": "渣打银行",
+    "legacy": "旧版（1993–2002）",
+    "era": "1993–2002",
+    "vset": true
+   },
+   {
+    "id": "100-sc-old2",
+    "value": 100.5,
+    "label": "100",
+    "mat": "纸",
+    "color": "#8a5a6a",
+    "img": "assets/img/notes/HK-100-sc-old2.webp",
+    "issuer": "渣打银行",
+    "legacy": "旧版（1993–2002）",
+    "era": "1993–2002",
+    "vset": true
+   },
+   {
+    "id": "500-sc-old2",
+    "value": 500.5,
+    "label": "500",
+    "mat": "纸",
+    "color": "#a87a4a",
+    "img": "assets/img/notes/HK-500-sc-old2.webp",
+    "issuer": "渣打银行",
+    "legacy": "旧版（1993–2002）",
+    "era": "1993–2002",
+    "vset": true
+   },
+   {
+    "id": "1000-sc-old2",
+    "value": 1000.5,
+    "label": "1,000",
+    "mat": "纸",
+    "color": "#b89a4a",
+    "img": "assets/img/notes/HK-1000-sc-old2.webp",
+    "issuer": "渣打银行",
+    "legacy": "旧版（1993–2002）",
+    "era": "1993–2002",
+    "vset": true
    }
   ]
  },
