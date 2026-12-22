@@ -286,6 +286,32 @@ for code in sorted(iso.keys()):
     countries.append(entry)
     covered_codes.add(code)
 
+# 合并批量补录的往期/上一版面额（tools/legacy_notes.json；key = 地区 ID）
+legacy_path = os.path.join(HERE, "legacy_notes.json")
+if os.path.exists(legacy_path):
+    legacy_extra = json.load(open(legacy_path, encoding="utf-8"))
+    legacy_added = 0
+    for c in countries:
+        extra = legacy_extra.get(c["id"])
+        if not extra:
+            continue
+        ids = set(n["id"] for n in c["notes"])
+        curN = sum(1 for n in c["notes"] if not n.get("legacy"))
+        added = 0
+        for n in extra:
+            if n["id"] in ids:
+                continue
+            nn = {k: v for k, v in n.items() if not k.startswith("_")}
+            c["notes"].append(nn)
+            ids.add(nn["id"])
+            added += 1
+        legacy_added += added
+        if added and c["id"] not in curated:
+            legN = sum(1 for n in c["notes"] if n.get("legacy"))
+            rare = " · 含少见面额" if any(x.get("rare") for x in c["notes"]) else ""
+            c["note"] = f"{len(c['notes'])} 张（现行 {curN} + 往期 {legN}）{rare}"
+    print("legacy notes merged:", legacy_added)
+
 # 去掉无面额、去重
 countries = [c for c in countries if c.get("notes")]
 ids = [c["id"] for c in countries]

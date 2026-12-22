@@ -244,16 +244,29 @@
     dataContinents().forEach(function (ct) { byCont[ct.id] = { countries: 0, total: 0, owned: 0, completed: 0 }; });
     cat.forEach(function (c) {
       var o = 0, s = 0, req = 0;
+      var vers = {}, order = [];
       c.notes.forEach(function (n) {
         var ow = state.owned[n.key];
         if (ow) s += num(ow.price) + (ow.extras || []).reduce(function (a, x) { return a + num(x.price); }, 0);
-        req++; // 往期版别按「特殊面额」计入总张数与完成度
+        req++; // 往期版别按「特殊面额」计入总张数
         total++;
         if (ow) { owned++; o++; }
+        // 版本分组：现行版（PH 分纸钞/塑料钞）与标了 vset 的往期版本；任一版集齐该地区即算集齐
+        var vk = null, vlabel = "";
+        if (!n.legacy) { vk = "C:" + (n.ver || ""); vlabel = n.ver || "现行"; }
+        else if (n.vset) { vk = "L:" + n.legacy; vlabel = n.legacy; }
+        if (vk) {
+          if (!vers[vk]) { vers[vk] = { label: vlabel, total: 0, owned: 0, done: false }; order.push(vk); }
+          vers[vk].total++;
+          if (ow) vers[vk].owned++;
+        }
       });
+      var done = false;
+      order.forEach(function (vk) { var v = vers[vk]; v.done = v.total > 0 && v.owned === v.total; if (v.done) done = true; });
       spent += s;
       c._owned = o; c._spent = s; c._req = req;
-      var done = req > 0 && o === req;
+      c._vers = order.map(function (vk) { return vers[vk]; });
+      c._done = done;
       if (done) completed++;
       var bc = byCont[c.continent] || (byCont[c.continent] = { countries: 0, total: 0, owned: 0, completed: 0 });
       bc.countries++; bc.total += req; bc.owned += o;
@@ -345,9 +358,10 @@
   /* ───────── 首页 ───────── */
   function countryCard(c, idx) {
     var total = (c._req != null ? c._req : c.notes.length), o = c._owned || 0;
-    var pct = total ? Math.round(o / total * 100) : 0;
+    var done = !!c._done;
+    var pct = done ? 100 : (total ? Math.round(o / total * 100) : 0);
     var badge;
-    if (total && o === total) badge = '<span class="cc-badge done">⭐ 集齐</span>';
+    if (done) badge = '<span class="cc-badge done">⭐ 集齐</span>';
     else if (o > 0) badge = '<span class="cc-badge doing">' + o + "/" + total + "</span>";
     else badge = '<span class="cc-badge todo">未开始</span>';
     return '<a class="country-card" href="#/c/' + encodeURIComponent(c.id) + '" style="--tint:' + esc(c.tint || "#5ab8ff") + '">' +
@@ -357,7 +371,7 @@
       '<div class="cc-en">' + esc(c.en || "") + " · " + esc(c.code || "") + "</div>" +
       '<div class="pbar"><i style="width:' + pct + '%"></i></div>' +
       '<div class="cc-meta"><span class="cc-count">' + o + " / " + total + "</span>" +
-      '<span class="cc-spent">' + (c._spent ? money(c._spent) : (total && o === total ? "已集齐 ✨" : "")) + "</span></div>" +
+      '<span class="cc-spent">' + (c._spent ? money(c._spent) : (done ? "已集齐 ✨" : "")) + "</span></div>" +
       "</a>";
   }
 
@@ -453,8 +467,8 @@
     var list = st.cat.filter(function (c) {
       if (homeCont !== "all" && c.continent !== homeCont) return false;
       var o = c._owned || 0, t = (c._req != null ? c._req : c.notes.length);
-      if (homeStatus === "done" && !(t > 0 && o === t)) return false;
-      if (homeStatus === "doing" && !(o > 0 && o < t)) return false;
+      if (homeStatus === "done" && !c._done) return false;
+      if (homeStatus === "doing" && !(o > 0 && !c._done)) return false;
       if (homeStatus === "todo" && o !== 0) return false;
       if (q) {
         var hay = [c.name, c.en, c.code, c.id, c.cur, String(c.symbol || "")].join(" ").toLowerCase();
@@ -528,8 +542,8 @@
     }
     var c = st.cat[idx];
     var total = (c._req != null ? c._req : c.notes.length), o = c._owned || 0;
-    var pct = total ? Math.round(o / total * 100) : 0;
-    var isDone = total > 0 && o === total;
+    var isDone = !!c._done;
+    var pct = isDone ? 100 : (total ? Math.round(o / total * 100) : 0);
     var rows = [], mainItems = [], legacyGroups = [], legacyByLabel = {};
     var IT = { "汇丰": "汇丰银行", "中银": "中国银行（香港）", "渣打": "渣打银行", "政府": "香港政府", "汇丰银行": "汇丰银行", "中国银行": "中国银行", "大西洋银行": "大西洋银行" };
     var curIdx = 0;
@@ -538,7 +552,8 @@
       if (n.legacy) {
         var lk = n.legacy + "|" + (n.issuer || "");
         var lg = legacyByLabel[lk];
-        if (!lg) { lg = legacyByLabel[lk] = { label: n.legacy, issuer: n.issuer || "", items: [], total: 0, owned: 0 }; legacyGroups.push(lg); }
+        if (!lg) { lg = legacyByLabel[lk] = { label: n.legacy, issuer: n.issuer || "", items: [], total: 0, owned: 0, vset: false }; legacyGroups.push(lg); }
+        if (n.vset) lg.vset = true;
         var lj = lg.total;
         lg.total++;
         if (owned) lg.owned++;
@@ -557,6 +572,9 @@
     var curN = c.notes.filter(function (x) { return !x.legacy; }).length;
     var legN = c.notes.length - curN;
     var denomTxt = total + " 个面额" + (legN ? "（现行 " + curN + " + 往期 " + legN + "）" : "");
+    var versHtml = (c._vers && c._vers.length > 1) ? '<div class="cd-vers">' + c._vers.map(function (v) {
+          return '<span class="ver-chip' + (v.done ? " on" : "") + '">' + (v.done ? "✓ " : "") + esc(v.label) + " " + v.owned + "/" + v.total + "</span>";
+        }).join("") + "</div>" : "";
     var tint = esc(c.tint || "#5ab8ff");
     var html =
       '<div class="page-head">' +
@@ -570,7 +588,8 @@
           '<div class="cd-name">' + esc(c.name) + "</div>" +
           '<div class="cd-cur">' + esc(c.cur || "货币") + " · " + esc(c.code || "") + " · " + denomTxt + "</div>" +
           (c.note ? '<div class="cd-note">' + esc(c.note) + "</div>" : "") +
-          '<div class="cd-prog"><div class="pbar"><i style="width:' + pct + '%"></i></div><span class="cd-prog-txt">' + o + "/" + total + "</span></div>" +
+          '<div class="cd-prog"><div class="pbar"><i style="width:' + pct + '%"></i></div><span class="cd-prog-txt">' + (isDone ? "已集齐 ✓" : o + "/" + total) + "</span></div>" +
+          versHtml +
         "</div>" +
         (isDone ? '<span class="stamp-done">⭐ 集齐</span>' : "") +
       "</div>" +
@@ -602,7 +621,7 @@
       (legacyShown.length ? legacyShown.map(function (g) {
           return '<div class="legacy-sec">' +
             '<div class="legacy-head"><span class="legacy-title">⟲ ' + esc(g.label) + (g.issuer ? " · " + esc(IT[g.issuer] || g.issuer) : "") + "</span>" +
-            '<span class="legacy-sub">特殊面额 · 计入总张数 · 已收 ' + g.owned + "/" + g.total + "</span></div>" +
+            '<span class="legacy-sub">' + (g.vset ? "往期版本 · 集齐此版即算集齐" : "往期补遗 · 计入总张数") + " · 已收 " + g.owned + "/" + g.total + "</span></div>" +
             '<div class="notes-grid">' + g.items.join("") + "</div>" +
           "</div>";
         }).join("") : "") +
@@ -1345,7 +1364,7 @@
   }
   function openDoneSheet() {
     var st = catalogStats();
-    var done = st.cat.filter(function (c) { return c._req > 0 && c._owned === c._req; });
+    var done = st.cat.filter(function (c) { return c._done; });
     if (!done.length) { toast("还没有集齐的地区 — 继续加油"); return; }
     var body = done.map(function (c) {
       return '<button class="rc-row js-cid" data-cid="' + esc(c.id) + '" style="--tint:' + esc(c.tint || "#5ab8ff") + '">' +
@@ -1442,8 +1461,9 @@
 
       '<div class="panel about"><h2>📖 关于图鉴</h2>' +
         '<ul class="about-list">' +
-          "<li><b>收录范围</b>：全世界 " + baseC.length + " 个国家和地区、" + statTotal + " 个纸币面额（现行流通 " + statCurrent + " + 往期版别 " + statLegacy + "，全部计入收藏进度；按 ISO 货币归并，欧元区、西非/中非法郎区等共用货币合并为一张地区卡）。</li>" +
-          "<li><b>只按面额算</b>：不区分年份、签名与发行版别；纪念钞、已停止流通的旧版、硬币与辅币不计入。</li>" +
+          "<li><b>收录范围</b>：全世界 " + baseC.length + " 个国家和地区、" + statTotal + " 个纸币面额（现行流通 " + statCurrent + " + 往期版别 " + statLegacy + "，全部计入收藏张数；按 ISO 货币归并，欧元区、西非/中非法郎区等共用货币合并为一张地区卡）。</li>" +
+          "<li><b>怎么算集齐</b>：每个地区分「现行版」和各「上一版」；<b>任意一个版本收齐，该地区就算集齐</b>（例如只收齐现行版或只收齐上一版都算），往期补遗/纪念钞不计入版本。</li>" +
+          "<li><b>只按面额算</b>：同一版别内不区分年份与签名；纪念钞、硬币与辅币不计入。</li>" +
           "<li><b>少见面额</b>：标有「少见」的面额仍计入全套，但会单独提示（如老挝 500 基普、美国 2 美元、台湾 200 / 2,000 元）。</li>" +
           "<li><b>纸币照片</b>：内置 " + statPhotos + " 张真钞正面照片、覆盖 " + statPhotoRegions + " 个国家/地区（越南等 17 张为作者自摄，美元为公共领域，老挝部分为 CC BY-SA 4.0，其余为公开网页参考图；统一纯白底、摆正、640×320），出处见 <code>assets/img/notes/CREDITS.json</code>。收进图鉴后卡片会用对应纸币色块的动漫卡框展示照片；还没有内置照片的面额，未收录时显示「?」占位卡、收录后显示卡通卡面，可用面额详情页的 📷 换照片 / 🔗 图片链接，或地区页的「批量加照片」一次选多张（文件名带面额数字自动匹配），都会统一成 2:1（640×320）横版并只保存在本机。</li>" +
           "<li><b>数据说明</b>：面额表整理自开源数据（mledoze/countries、iso4217-currencies-data）并人工校对部分地区，仅供参考；发现出入可在地区页自行增删面额。</li>" +

@@ -45,7 +45,7 @@ await sleep(1800);
 
 ok((await ev("document.querySelectorAll('#homeList .country-card').length")) === 152, "首页渲染 152 个地区卡片");
 ok((await ev("document.querySelectorAll('#homeList .cont-sec').length")) === 6, "按 6 个大洲分组");
-ok((await ev("document.querySelector('.hero .stat b').textContent.trim()")) === "0/984", "初始 0/972");
+ok((await ev("document.querySelector('.hero .stat b').textContent.trim()")) === "0/1666", "初始 0/972");
 ok((await ev("!!document.querySelector('#contChips [data-cont=\"EU\"]')")) === true, "大洲分类 chips 存在");
 ok((await ev("document.querySelectorAll('link[href*=\"googleapis\"], link[href*=\"gstatic\"], script[src*=\"googleapis\"]').length")) === 0, "页面不依赖外部 Google 字体");
 ok((await ev("document.fonts.size > 0 && [...document.styleSheets].some(s => (s.href || '').indexOf('assets/fonts/fonts.css') >= 0)")) === true, "自托管字体样式表已加载");
@@ -69,7 +69,7 @@ await ev("document.querySelector('#statusChips [data-status=\"all\"]').click(); 
 
 // 老挝详情 + 快速收录
 await ev("location.hash = '#/c/LA'; 0"); await sleep(450);
-ok((await ev("document.querySelectorAll('.note-card.locked').length")) === 8, "老挝 8 个未收录面额");
+ok((await ev("document.querySelectorAll('.note-card.locked').length")) === 15, "老挝 15 个未收录面额");
 await ev("document.querySelector('.note-card.locked .quick-add').click(); 0"); await sleep(500);
 ok((await state()).owned?.["LA:500"]?.cond === "UNC", "快捷按钮收录 LA:500");
 ok((await ev("document.querySelectorAll('.note-card.owned').length")) === 1, "老挝已有 1 张卡");
@@ -114,13 +114,13 @@ ok((await ev("!!document.querySelector('.note-card.owned[data-note=\"1000\"] img
 await ev("document.querySelector('#cfSeg [data-cf=\"owned\"]').click(); 0"); await sleep(350);
 ok((await ev("document.querySelectorAll('.note-card').length")) === 2, "地区内『已有』筛选 2 张");
 await ev("document.querySelector('#cfSeg [data-cf=\"missing\"]').click(); 0"); await sleep(350);
-ok((await ev("document.querySelectorAll('.note-card').length")) === 6, "地区内『还缺』筛选 6 张");
+ok((await ev("document.querySelectorAll('.note-card').length")) === 13, "地区内『还缺』筛选 13 张");
 await ev("document.querySelector('#cfSeg [data-cf=\"all\"]').click(); 0"); await sleep(300);
 
 // 添加自定义面额
 await ev("document.getElementById('addNote').click(); 0"); await sleep(350);
 await ev("document.getElementById('aLabel').value='200,000'; document.getElementById('aSave').click(); 0"); await sleep(450);
-ok((await ev("document.querySelectorAll('.note-card').length")) === 9, "添加自定义面额后 9 张");
+ok((await ev("document.querySelectorAll('.note-card').length")) === 16, "添加自定义面额后 16 张");
 ok(((await state()).extraNotes?.LA || []).length === 1, "extraNotes 写入");
 
 // 添加自定义国家
@@ -141,6 +141,14 @@ ok((await ev("document.querySelectorAll('#homeList .country-card').length")) ===
 await ev("location.hash='#/settings'; 0"); await sleep(400);
 ok((await ev("!!document.getElementById('syncGo') && !!document.getElementById('expBtn')")) === true, "设置页同步与导出入口存在");
 ok((await ev("(function(){var t=document.querySelector('#view-settings .about-list').textContent;var cs=window.NOTEDEX_DATA.countries;var n=cs.reduce(function(a,c){return a+c.notes.length;},0);var p=cs.reduce(function(a,c){return a+c.notes.filter(function(x){return x.img;}).length;},0);return t.indexOf(n+' 个纸币面额')>=0 && t.indexOf(p+' 张真钞正面照片')>=0;})()")) === true, "关于图鉴的数字随数据实时统计");
+
+// 任一版集齐即算集齐（菲律宾纸钞版）
+await ev("location.hash='#/c/PH'; 0"); await sleep(500);
+for (let i = 0; i < 6; i++) { await ev("var b=document.querySelector('.note-card.locked .quick-add'); if(b) b.click(); 0"); await sleep(350); }
+ok((await ev("!!document.querySelector('.cd-hero .stamp-done')")) === true, "任一版集齐（菲律宾纸钞版）显示集齐印章");
+await ev("location.hash='#/'; 0"); await sleep(500);
+await ev("var c=document.querySelector('#contChips [data-cont=\"all\"]'); if(c) c.click(); 0"); await sleep(350);
+ok((await ev("(function(){var ph=[].slice.call(document.querySelectorAll('#homeList .country-card')).filter(function(c){return c.getAttribute('href')==='#/c/PH';})[0];return !!(ph && ph.querySelector('.cc-badge.done'));})()")) === true, "首页菲律宾显示⭐集齐（只收齐纸钞版）");
 
 ok(errors.length === 0, "无 JS 运行时错误" + (errors.length ? "：" + errors.join(" | ") : ""));
 ws.close();
