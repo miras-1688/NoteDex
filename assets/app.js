@@ -552,8 +552,9 @@
       if (n.legacy) {
         var lk = n.legacy + "|" + (n.issuer || "");
         var lg = legacyByLabel[lk];
-        if (!lg) { lg = legacyByLabel[lk] = { label: n.legacy, issuer: n.issuer || "", items: [], total: 0, owned: 0, vset: false }; legacyGroups.push(lg); }
+        if (!lg) { lg = legacyByLabel[lk] = { label: n.legacy, issuer: n.issuer || "", items: [], total: 0, owned: 0, vset: false, eras: [] }; legacyGroups.push(lg); }
         if (n.vset) lg.vset = true;
+        if (n.era) lg.eras.push(String(n.era));
         var lj = lg.total;
         lg.total++;
         if (owned) lg.owned++;
@@ -619,9 +620,17 @@
         : (legacyShown.length && countryFilter !== "all" ? ""
           : '<div class="empty"><span class="empty-emoji">🗂️</span>' + (countryFilter === "owned" ? "这个地区还没有收录的纸币" : countryFilter === "missing" ? "太棒了，这个地区已经集齐！" : "这个地区还没有面额，点下面添加吧") + "</div>")) +
       (legacyShown.length ? legacyShown.map(function (g) {
+          var yrs = [];
+          (g.eras || []).forEach(function (t) { (String(t).match(/\d{4}/g) || []).forEach(function (y) { yrs.push(+y); }); });
+          var ytxt = "";
+          if (yrs.length) { var ya = Math.min.apply(null, yrs), yb = Math.max.apply(null, yrs); ytxt = ya === yb ? String(ya) : ya + "–" + yb; }
+          else if (g.eras && g.eras.length) ytxt = g.eras[0];
           return '<div class="legacy-sec">' +
-            '<div class="legacy-head"><span class="legacy-title">⟲ ' + esc(g.label) + (g.issuer ? " · " + esc(IT[g.issuer] || g.issuer) : "") + "</span>" +
-            '<span class="legacy-sub">' + (g.vset ? "往期版本 · 集齐此版即算集齐" : "往期补遗 · 计入总张数") + " · 已收 " + g.owned + "/" + g.total + "</span></div>" +
+            '<div class="legacy-head"><span class="legacy-pill">' +
+              '<span class="lp-name">⟲ ' + esc(g.label) + (g.issuer ? " · " + esc(IT[g.issuer] || g.issuer) : "") + "</span>" +
+              (ytxt ? '<span class="lp-years">' + esc(ytxt) + "</span>" : "") +
+              '<span class="lp-prog">已收 ' + g.owned + "/" + g.total + "</span>" +
+            "</span></div>" +
             '<div class="notes-grid">' + g.items.join("") + "</div>" +
           "</div>";
         }).join("") : "") +
