@@ -285,7 +285,8 @@
   "img": "assets/img/notes/MY-50.webp",
   "credit": "马来西亚 50 纸币正面 · 来源网页 coinsbolhov.ru",
   "source": "https://coinsbolhov.ru/catalog/banknoty/inostrannye-banknoty/banknoty-azii/11_87466_50_ringgit_2019_goda_malayziya/",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "第四版 Distinctively Malaysia（2012）"
  },
  "MY:100": {
   "img": "assets/img/notes/MY-100.webp",
@@ -404,7 +405,7 @@
   "credit": "新加坡 1000 纸币正面 · 来源网页 leftovercurrency.com",
   "source": "https://www.leftovercurrency.com/exchange/singapore-dollars/current-singapore-dollar-banknotes/1000-singapore-dollars-banknote-president-encik-yusof-bin-ishak/",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
-  "series": "肖像系列（第四版）"
+  "series": "肖像系列 Portrait Series（第三版）"
  },
  "BN:1": {
   "img": "assets/img/notes/BN-1.webp",
@@ -3292,9 +3293,9 @@
  "EG:10": {
   "img": "assets/img/notes/EG-10.webp",
   "credit": "埃及 10 纸币正面 · 来源网页 abanknote.com",
-  "source": "https://www.abanknote.com/banknote/egypt/10/pounds/2013-2026/7440",
+  "source": "https://www.abanknote.com/banknote/egypt/10/pounds/2022-2024/7444",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
-  "series": "2015–2022 新版"
+  "series": "2022 聚合物新版"
  },
  "EG:50": {
   "img": "assets/img/notes/EG-50.webp",
@@ -6578,5 +6579,45 @@
   "source": "https://www.abanknote.com/banknote/philippines/500/piso/2024-2025/13852",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "塑料钞（现行）"
+ },
+ "US:5-old": {
+  "img": "assets/img/notes/US-5-old.webp",
+  "file": "US $5 Series 2006 obverse.jpg",
+  "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:US_$5_Series_2006_obverse.jpg",
+  "license": "Public domain",
+  "series": "上一版（Series 2006）"
+ },
+ "US:10-old": {
+  "img": "assets/img/notes/US-10-old.webp",
+  "file": "US $10 Series 2003 obverse.jpg",
+  "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:US_$10_Series_2003_obverse.jpg",
+  "license": "Public domain",
+  "series": "上一版（Series 2003）"
+ },
+ "US:20-old": {
+  "img": "assets/img/notes/US-20-old.webp",
+  "file": "US $20 Series 1996 Obverse.jpg",
+  "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:US_$20_Series_1996_Obverse.jpg",
+  "license": "Public domain",
+  "series": "上一版（Series 1996）"
+ },
+ "US:50-old": {
+  "img": "assets/img/notes/US-50-old.webp",
+  "file": "US $50 Series 1996 Obverse.jpg",
+  "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:US_$50_Series_1996_Obverse.jpg",
+  "license": "Public domain",
+  "series": "上一版（Series 1996）"
+ },
+ "US:100-old": {
+  "img": "assets/img/notes/US-100-old.webp",
+  "file": "Usdollar100front.jpg",
+  "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Usdollar100front.jpg",
+  "license": "Public domain",
+  "series": "上一版（Series 2006）"
  }
 }

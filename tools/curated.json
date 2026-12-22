@@ -392,7 +392,7 @@
   "code": "MYR",
   "symbol": "RM",
   "tint": "#d9a84a",
-  "note": "6 面额 · 内置真实照片（正面）· 现行系列为聚合物钞",
+  "note": "6 面额 · 第四版「Distinctively Malaysia」（2012 起）· 1 / 5 元为聚合物钞，10 / 20 / 50 / 100 元为纸钞 · 内置真实照片（正面）",
   "notes": [
    {
     "id": "1",
@@ -412,28 +412,28 @@
     "id": "10",
     "value": 10,
     "label": "10",
-    "mat": "聚合物",
+    "mat": "纸",
     "color": "#b85a5a"
    },
    {
     "id": "20",
     "value": 20,
     "label": "20",
-    "mat": "聚合物",
+    "mat": "纸",
     "color": "#c08a3a"
    },
    {
     "id": "50",
     "value": 50,
     "label": "50",
-    "mat": "聚合物",
+    "mat": "纸",
     "color": "#4a9a8a"
    },
    {
     "id": "100",
     "value": 100,
     "label": "100",
-    "mat": "聚合物",
+    "mat": "纸",
     "color": "#8a5aa0"
    }
   ]
@@ -1037,7 +1037,7 @@
   "code": "USD",
   "symbol": "$",
   "tint": "#4f9cff",
-  "note": "8 张（1/2/5/10/20/50/100 美元 + 金箔 2 美元纪念版）· 内置真实照片（正面）",
+  "note": "13 张（现行 7 面额 + 上一版 5 / 10 / 20 / 50 / 100 美元 + 金箔 2 美元纪念版；1 / 2 美元现行设计未变）· 内置真实照片（正面）",
   "notes": [
    {
     "id": "1",
@@ -1095,6 +1095,56 @@
     "mat": "纸",
     "color": "#4f8fd9",
     "img": "assets/img/notes/US-100.webp"
+   },
+   {
+    "id": "5-old",
+    "value": 5.5,
+    "label": "5",
+    "mat": "纸",
+    "color": "#8f7a9a",
+    "img": "assets/img/notes/US-5-old.webp",
+    "legacy": "上一版",
+    "era": "2006 版"
+   },
+   {
+    "id": "10-old",
+    "value": 10.5,
+    "label": "10",
+    "mat": "纸",
+    "color": "#d9a441",
+    "img": "assets/img/notes/US-10-old.webp",
+    "legacy": "上一版",
+    "era": "2003 版"
+   },
+   {
+    "id": "20-old",
+    "value": 20.5,
+    "label": "20",
+    "mat": "纸",
+    "color": "#4f9c8a",
+    "img": "assets/img/notes/US-20-old.webp",
+    "legacy": "上一版",
+    "era": "1996 版"
+   },
+   {
+    "id": "50-old",
+    "value": 50.5,
+    "label": "50",
+    "mat": "纸",
+    "color": "#d9649a",
+    "img": "assets/img/notes/US-50-old.webp",
+    "legacy": "上一版",
+    "era": "1996 版"
+   },
+   {
+    "id": "100-old",
+    "value": 100.5,
+    "label": "100",
+    "mat": "纸",
+    "color": "#4f8fd9",
+    "img": "assets/img/notes/US-100-old.webp",
+    "legacy": "上一版",
+    "era": "2006 版"
    },
    {
     "id": "2-gold",
@@ -1546,7 +1596,7 @@
     "id": "20",
     "value": 20,
     "label": "20",
-    "mat": "纸",
+    "mat": "聚合物",
     "color": "#b08a5a"
    },
    {
