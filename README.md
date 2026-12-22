@@ -6,14 +6,14 @@
 
 ### 把全世界的流通纸币，一张一张收进卡册。
 
-**152 个国家和地区 · 1666 个面额 · 1666 张真钞照片**
+**152 个国家和地区 · 1691 个面额 · 1691 张真钞照片**
 
 [💴 **立即打开在线图鉴**](https://miras-1688.github.io/NoteDex/)　·　[🖼️ 照片规范](#照片规范)　·　[☁️ 云同步](#云同步可选)
 
 <p align="center">
   <img src="docs/cartoon/regions.svg" height="60" alt="€ 152 个国家 / 地区">
-  <img src="docs/cartoon/denominations.svg" height="60" alt="$ 1666 个纸币面额">
-  <img src="docs/cartoon/photos.svg" height="60" alt="¥ 1666 张真钞照片">
+  <img src="docs/cartoon/denominations.svg" height="60" alt="$ 1691 个纸币面额">
+  <img src="docs/cartoon/photos.svg" height="60" alt="¥ 1691 张真钞照片">
   <img src="docs/cartoon/current.svg" height="60" alt="₩ 941 个现行流通面额"><br>
   <img src="docs/cartoon/covered.svg" height="60" alt="₹ 152 个地区有真钞照片">
   <img src="docs/cartoon/pwa.svg" height="60" alt="£ PWA 离线可用">
@@ -53,11 +53,11 @@
 
 <p align="center"><sub>九大货币真钞正面：美元 · 欧元 · 英镑 · 日元 · 人民币 · 瑞士法郎 · 澳元 · 加元 · 港币 —— 纯白底、摆正平视、统一 640×320</sub></p>
 
-> 内置 **1666 张**真钞正面照片，覆盖 **152 个国家 / 地区**（全部地区 100% 配图），全部走同一套处理管线（见[照片规范](#照片规范)）。
+> 内置 **1691 张**真钞正面照片，覆盖 **152 个国家 / 地区**（全部地区 100% 配图），全部走同一套处理管线（见[照片规范](#照片规范)）。
 
 ## 核心体验
 
-- **按大洲逛全世界**：152 个国家和地区、1666 个面额（现行流通 941 + 往期版别 725，全部计入收藏张数；每个地区分现行版与各上一版，任意一版集齐即算该地区集齐）；可按大洲 / 状态筛选，搜索国家、英文名或货币代码
+- **按大洲逛全世界**：152 个国家和地区、1691 个面额（现行流通 941 + 往期版别 750，全部计入收藏张数；每个地区分现行版与各上一版，任意一版集齐即算该地区集齐）；可按大洲 / 状态筛选，搜索国家、英文名或货币代码
 - **记录每张钞**：品相（UNC / AUNC / XF / VF / F）、到手价、到手日期、入手渠道、备注、心愿单；同一面额可加多张副本分开记
 - **自由增删**：任意地区可添加自定义面额、新建自定义地区；隐藏预设面额后一键恢复
 - **照片三件套**：📷 换照片（自动统一成 640×320）、🔗 图片链接（随云同步）、📷 批量加照片（按文件名里的面额数字自动匹配）；本机照片存在 IndexedDB，不上传
@@ -75,15 +75,15 @@
 
 | 大洲 | 地区 | 面额 | 已内置照片 |
 | --- | ---: | ---: | --- |
-| 亚洲 | 49 | 579 | 579 张（49 个地区） |
+| 亚洲 | 49 | 604 | 604 张（49 个地区） |
 | 欧洲 | 20 | 206 | 206 张（20 个地区） |
 | 非洲 | 42 | 413 | 413 张（42 个地区） |
 | 北美洲 | 20 | 238 | 238 张（20 个地区） |
 | 南美洲 | 12 | 138 | 138 张（12 个地区） |
 | 大洋洲 | 9 | 92 | 92 张（9 个地区） |
-| **合计** | **152** | **1666** | **1666 张 / 152 个地区** |
+| **合计** | **152** | **1691** | **1691 张 / 152 个地区** |
 
-> 全部 1666 个内置面额均已配有真钞正面照片；自定义新增的面额未收录时显示「?」占位卡，可在地区页用「批量加照片」自己补。
+> 全部 1691 个内置面额均已配有真钞正面照片；自定义新增的面额未收录时显示「?」占位卡，可在地区页用「批量加照片」自己补。
 
 ## 照片规范
 
@@ -121,10 +121,10 @@ NoteDex/
 ├── index.html / sw.js / manifest.webmanifest   入口与离线壳
 ├── assets/
 │   ├── app.css / app.js    样式与全部交互（零依赖）
-│   ├── data.js             152 地区 / 1666 面额（build_world.py 生成）
+│   ├── data.js             152 地区 / 1691 面额（build_world.py 生成）
 │   ├── fonts/              自托管 Baloo 2 + ZCOOL KuaiLe（OFL，按需分片）
 │   ├── flags/              147 面国旗 SVG（MIT）
-│   └── img/notes/          1666 张 640×320 WebP + CREDITS.json
+│   └── img/notes/          1691 张 640×320 WebP + CREDITS.json
 ├── desktop/                Windows 应用窗口启动器
 ├── worker/                 云同步 Worker（Cloudflare KV）
 ├── tools/                  build_world / fetch_photos / make_icons / make_cartoon / smoke / shot
@@ -146,6 +146,6 @@ NoteDex/
 
 ## English
 
-**NoteDex** is a lightweight anime card-binder style world banknote collection dex — a pure static, zero-dependency PWA covering **152 countries/regions, 1666 denominations and 1666 real banknote photos** (pure white background, rectified, uniform 640×320). Track condition, price, date, source and notes; wishlist; custom notes/regions; batch photo import; JSON backup; optional Cloudflare Worker sync. Code MIT licensed; see `CREDITS.json` for photo credits.
+**NoteDex** is a lightweight anime card-binder style world banknote collection dex — a pure static, zero-dependency PWA covering **152 countries/regions, 1691 denominations and 1691 real banknote photos** (pure white background, rectified, uniform 640×320). Track condition, price, date, source and notes; wishlist; custom notes/regions; batch photo import; JSON backup; optional Cloudflare Worker sync. Code MIT licensed; see `CREDITS.json` for photo credits.
 
 <sub>Keywords: world banknote collection · paper money · banknotes · foreign currency · numismatics · currency collector · world currencies · collection tracker · money collection app · offline PWA · 世界纸币图鉴 · 纸币收藏 · 外币收藏 · 钱币收藏 · 纸币图鉴 · 集钞 · 世界货币 · 收藏管理 · 离线应用</sub>

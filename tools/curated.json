@@ -742,7 +742,7 @@
   "code": "HKD",
   "symbol": "HK$",
   "tint": "#b57ae0",
-  "note": "18 张 · 三家发钞银行（汇丰 / 中银 / 渣打）各 5 面额 + 政府 10 元 · 往期：上一版汇丰 20 / 100 元 · 内置真实照片（正面）",
+  "note": "33 张 · 现行：三家发钞银行（汇丰 / 中银 / 渣打）各 5 面额 + 政府 10 元 · 往期：上一版 16 张（三家银行各 5 + 政府 10 元）+ 汇丰 20 元 2002 旧版 1 张 · 内置真实照片（正面）",
   "notes": [
    {
     "id": "10-gov",
@@ -862,20 +862,203 @@
     "value": 20.5,
     "label": "20",
     "mat": "纸",
-    "color": "#5a7fd9",
+    "color": "#b85a5a",
     "issuer": "汇丰银行",
     "legacy": "上一版",
-    "era": "2002"
+    "era": "2010–2016",
+    "vset": true,
+    "img": "assets/img/notes/HK-20-hsbc-old.webp"
+   },
+   {
+    "id": "50-hsbc-old",
+    "value": 50.5,
+    "label": "50",
+    "mat": "纸",
+    "color": "#5aa06a",
+    "issuer": "汇丰银行",
+    "legacy": "上一版",
+    "era": "2010–2016",
+    "vset": true,
+    "img": "assets/img/notes/HK-50-hsbc-old.webp"
    },
    {
     "id": "100-hsbc-old",
     "value": 100.5,
     "label": "100",
     "mat": "纸",
-    "color": "#d9649a",
+    "color": "#b85a6a",
     "issuer": "汇丰银行",
     "legacy": "上一版",
-    "era": "2010"
+    "era": "2010–2016",
+    "vset": true,
+    "img": "assets/img/notes/HK-100-hsbc-old.webp"
+   },
+   {
+    "id": "500-hsbc-old",
+    "value": 500.5,
+    "label": "500",
+    "mat": "纸",
+    "color": "#8a6a4a",
+    "issuer": "汇丰银行",
+    "legacy": "上一版",
+    "era": "2010–2016",
+    "vset": true,
+    "img": "assets/img/notes/HK-500-hsbc-old.webp"
+   },
+   {
+    "id": "1000-hsbc-old",
+    "value": 1000.5,
+    "label": "1,000",
+    "mat": "纸",
+    "color": "#c08a3a",
+    "issuer": "汇丰银行",
+    "legacy": "上一版",
+    "era": "2010–2016",
+    "vset": true,
+    "img": "assets/img/notes/HK-1000-hsbc-old.webp"
+   },
+   {
+    "id": "20-boc-old",
+    "value": 20.5,
+    "label": "20",
+    "mat": "纸",
+    "color": "#b85a5a",
+    "issuer": "中国银行",
+    "legacy": "上一版",
+    "era": "2010–2015",
+    "vset": true,
+    "img": "assets/img/notes/HK-20-boc-old.webp"
+   },
+   {
+    "id": "50-boc-old",
+    "value": 50.5,
+    "label": "50",
+    "mat": "纸",
+    "color": "#4a9a8a",
+    "issuer": "中国银行",
+    "legacy": "上一版",
+    "era": "2010–2015",
+    "vset": true,
+    "img": "assets/img/notes/HK-50-boc-old.webp"
+   },
+   {
+    "id": "100-boc-old",
+    "value": 100.5,
+    "label": "100",
+    "mat": "纸",
+    "color": "#b06a4a",
+    "issuer": "中国银行",
+    "legacy": "上一版",
+    "era": "2010–2015",
+    "vset": true,
+    "img": "assets/img/notes/HK-100-boc-old.webp"
+   },
+   {
+    "id": "500-boc-old",
+    "value": 500.5,
+    "label": "500",
+    "mat": "纸",
+    "color": "#8a6a4a",
+    "issuer": "中国银行",
+    "legacy": "上一版",
+    "era": "2010–2015",
+    "vset": true,
+    "img": "assets/img/notes/HK-500-boc-old.webp"
+   },
+   {
+    "id": "1000-boc-old",
+    "value": 1000.5,
+    "label": "1,000",
+    "mat": "纸",
+    "color": "#c08a3a",
+    "issuer": "中国银行",
+    "legacy": "上一版",
+    "era": "2010–2015",
+    "vset": true,
+    "img": "assets/img/notes/HK-1000-boc-old.webp"
+   },
+   {
+    "id": "20-sc-old",
+    "value": 20.5,
+    "label": "20",
+    "mat": "纸",
+    "color": "#8a5a9a",
+    "issuer": "渣打银行",
+    "legacy": "上一版",
+    "era": "2010–2016",
+    "vset": true,
+    "img": "assets/img/notes/HK-20-sc-old.webp"
+   },
+   {
+    "id": "50-sc-old",
+    "value": 50.5,
+    "label": "50",
+    "mat": "纸",
+    "color": "#4a8a8a",
+    "issuer": "渣打银行",
+    "legacy": "上一版",
+    "era": "2010–2016",
+    "vset": true,
+    "img": "assets/img/notes/HK-50-sc-old.webp"
+   },
+   {
+    "id": "100-sc-old",
+    "value": 100.5,
+    "label": "100",
+    "mat": "纸",
+    "color": "#8a5a6a",
+    "issuer": "渣打银行",
+    "legacy": "上一版",
+    "era": "2010–2016",
+    "vset": true,
+    "img": "assets/img/notes/HK-100-sc-old.webp"
+   },
+   {
+    "id": "500-sc-old",
+    "value": 500.5,
+    "label": "500",
+    "mat": "纸",
+    "color": "#a87a4a",
+    "issuer": "渣打银行",
+    "legacy": "上一版",
+    "era": "2010–2014",
+    "vset": true,
+    "img": "assets/img/notes/HK-500-sc-old.webp"
+   },
+   {
+    "id": "1000-sc-old",
+    "value": 1000.5,
+    "label": "1,000",
+    "mat": "纸",
+    "color": "#b89a4a",
+    "issuer": "渣打银行",
+    "legacy": "上一版",
+    "era": "2010–2016",
+    "vset": true,
+    "img": "assets/img/notes/HK-1000-sc-old.webp"
+   },
+   {
+    "id": "10-gov-old",
+    "value": 10.5,
+    "label": "10",
+    "mat": "纸",
+    "color": "#8a5ab0",
+    "issuer": "政府",
+    "legacy": "上一版",
+    "era": "2002–2005",
+    "vset": true,
+    "img": "assets/img/notes/HK-10-gov-old.webp"
+   },
+   {
+    "id": "20-hsbc-2002",
+    "value": 20.6,
+    "label": "20",
+    "mat": "纸",
+    "color": "#b85a5a",
+    "img": "assets/img/notes/HK-20-hsbc-2002.webp",
+    "issuer": "汇丰银行",
+    "legacy": "旧版 2002",
+    "era": "2002"
    }
   ]
  },
@@ -887,7 +1070,7 @@
   "code": "MOP",
   "symbol": "MOP$",
   "tint": "#4fc0a0",
-  "note": "14 张 · 内置真实照片（正面）· 大西洋银行 / 中国银行各 6 面额 · 往期：上一版中银 10 元、大西洋 50 元",
+  "note": "24 张 · 现行：大西洋银行 / 中国银行各 6 面额 · 往期：上一版 12 张（两家银行各 6 面额）· 内置真实照片（正面）",
   "notes": [
    {
     "id": "10-bnu",
@@ -974,14 +1157,28 @@
     "color": "#b08a4a"
    },
    {
-    "id": "10-boc-old",
+    "id": "10-bnu-old",
     "value": 10.5,
     "label": "10",
     "mat": "纸",
-    "color": "#d9649a",
-    "issuer": "中国银行",
+    "color": "#8a6a8a",
+    "issuer": "大西洋银行",
     "legacy": "上一版",
-    "era": "2013"
+    "era": "2005–2013",
+    "vset": true,
+    "img": "assets/img/notes/MO-10-bnu-old.webp"
+   },
+   {
+    "id": "20-bnu-old",
+    "value": 20.5,
+    "label": "20",
+    "mat": "纸",
+    "color": "#b06a5a",
+    "issuer": "大西洋银行",
+    "legacy": "上一版",
+    "era": "2005–2017",
+    "vset": true,
+    "img": "assets/img/notes/MO-20-bnu-old.webp"
    },
    {
     "id": "50-bnu-old",
@@ -991,7 +1188,115 @@
     "color": "#5a8a6a",
     "issuer": "大西洋银行",
     "legacy": "上一版",
-    "era": "2017"
+    "era": "2009–2017",
+    "vset": true
+   },
+   {
+    "id": "100-bnu-old",
+    "value": 100.5,
+    "label": "100",
+    "mat": "纸",
+    "color": "#5a8aa8",
+    "issuer": "大西洋银行",
+    "legacy": "上一版",
+    "era": "2005–2013",
+    "vset": true,
+    "img": "assets/img/notes/MO-100-bnu-old.webp"
+   },
+   {
+    "id": "500-bnu-old",
+    "value": 500.5,
+    "label": "500",
+    "mat": "纸",
+    "color": "#8a7a4a",
+    "issuer": "大西洋银行",
+    "legacy": "上一版",
+    "era": "2005–2013",
+    "vset": true,
+    "img": "assets/img/notes/MO-500-bnu-old.webp"
+   },
+   {
+    "id": "1000-bnu-old",
+    "value": 1000.5,
+    "label": "1,000",
+    "mat": "纸",
+    "color": "#b08a4a",
+    "issuer": "大西洋银行",
+    "legacy": "上一版",
+    "era": "2005–2017",
+    "vset": true,
+    "img": "assets/img/notes/MO-1000-bnu-old.webp"
+   },
+   {
+    "id": "10-boc-old",
+    "value": 10.5,
+    "label": "10",
+    "mat": "纸",
+    "color": "#d9649a",
+    "issuer": "中国银行",
+    "legacy": "上一版",
+    "era": "2008–2013",
+    "vset": true
+   },
+   {
+    "id": "20-boc-old",
+    "value": 20.5,
+    "label": "20",
+    "mat": "纸",
+    "color": "#b06a5a",
+    "issuer": "中国银行",
+    "legacy": "上一版",
+    "era": "2008–2017",
+    "vset": true,
+    "img": "assets/img/notes/MO-20-boc-old.webp"
+   },
+   {
+    "id": "50-boc-old",
+    "value": 50.5,
+    "label": "50",
+    "mat": "纸",
+    "color": "#5a8a6a",
+    "issuer": "中国银行",
+    "legacy": "上一版",
+    "era": "2008–2017",
+    "vset": true,
+    "img": "assets/img/notes/MO-50-boc-old.webp"
+   },
+   {
+    "id": "100-boc-old",
+    "value": 100.5,
+    "label": "100",
+    "mat": "纸",
+    "color": "#5a8aa8",
+    "issuer": "中国银行",
+    "legacy": "上一版",
+    "era": "2008–2017",
+    "vset": true,
+    "img": "assets/img/notes/MO-100-boc-old.webp"
+   },
+   {
+    "id": "500-boc-old",
+    "value": 500.5,
+    "label": "500",
+    "mat": "纸",
+    "color": "#8a7a4a",
+    "issuer": "中国银行",
+    "legacy": "上一版",
+    "era": "2008–2013",
+    "vset": true,
+    "img": "assets/img/notes/MO-500-boc-old.webp"
+   },
+   {
+    "id": "1000-boc-old",
+    "value": 1000.5,
+    "label": "1,000",
+    "mat": "纸",
+    "color": "#b08a4a",
+    "issuer": "中国银行",
+    "legacy": "上一版",
+    "era": "2008–2017",
+    "vset": true,
+    "img": "assets/img/notes/MO-1000-boc-old.webp"
    }
   ]
  },

@@ -4088,13 +4088,13 @@
       "verified": "2026-12-20"
     },
     "HK:100-hsbc-old": {
-      "url": "",
-      "credit": "香港 汇丰银行 100 港元（上一版 2010 系列）纸币正面 · 作者自摄",
-      "source": "",
-      "license": "作者自摄",
-      "series": "2010 系列（上一版）",
+      "url": "https://www.abanknote.com/storage/images/hong-kong/100_dollars_2010-2016-21525-obverse.jpg",
+      "credit": "香港 汇丰银行 100 港元（上一版）纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/hong-kong/100/dollars/2010-2016/21525",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "上一版（2010-2016）",
       "side": "obverse",
-      "verified": "2026-12-21"
+      "verified": "2026-12-22"
     },
     "VN:100-ky-niem": {
       "url": "",
@@ -8075,11 +8075,11 @@
       "verified": "2026-12-21"
     },
     "HK:20-hsbc-old": {
-      "url": "https://www.abanknote.com/storage/images/hong-kong/20_dollars_1993-2002-21472-obverse.jpg",
+      "url": "https://www.abanknote.com/storage/images/hong-kong/20_dollars_2010-2016-21480-obverse.jpg",
       "credit": "香港 汇丰银行 20 港元（上一版）纸币正面 · 来源网页 abanknote.com",
-      "source": "https://www.abanknote.com/banknote/hong-kong/20/dollars/1993-2002/21472",
+      "source": "https://www.abanknote.com/banknote/hong-kong/20/dollars/2010-2016/21480",
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
-      "series": "上一版",
+      "series": "上一版（2010-2016）",
       "side": "obverse",
       "verified": "2026-12-22"
     },
@@ -8088,7 +8088,7 @@
       "credit": "澳门 中国银行 10 澳门元（上一版）纸币正面 · 来源网页 abanknote.com",
       "source": "https://www.abanknote.com/banknote/macau/10/patacas/2008-2013/21337",
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
-      "series": "上一版",
+      "series": "上一版（2008-2013）",
       "side": "obverse",
       "verified": "2026-12-22"
     },
@@ -8097,7 +8097,7 @@
       "credit": "澳门 大西洋银行 50 澳门元（上一版）纸币正面 · 来源网页 abanknote.com",
       "source": "https://www.abanknote.com/banknote/macau/50/patacas/2009-2017/21385",
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
-      "series": "上一版",
+      "series": "上一版（2009-2017）",
       "side": "obverse",
       "verified": "2026-12-22"
     },
@@ -14407,6 +14407,231 @@
       "source": "https://www.abanknote.com/banknote/philippines/1000/piso/2001-2012/13800",
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "上一版（2001-2012）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "HK:20-hsbc-2002": {
+      "url": "https://www.abanknote.com/storage/images/hong-kong/20_dollars_1993-2002-21472-obverse.jpg",
+      "credit": "香港 汇丰银行 20 港元（上一版）纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/hong-kong/20/dollars/1993-2002/21472",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "上一版",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "HK:50-hsbc-old": {
+      "url": "https://www.abanknote.com/storage/images/hong-kong/50_dollars_2010-2016-21501-obverse.jpg",
+      "credit": "香港 汇丰银行 50 港元（上一版）纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/hong-kong/50/dollars/2010-2016/21501",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "上一版（2010-2016）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "HK:500-hsbc-old": {
+      "url": "https://www.abanknote.com/storage/images/hong-kong/500_dollars_2010-2016-21550-obverse.jpg",
+      "credit": "香港 汇丰银行 500 港元（上一版）纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/hong-kong/500/dollars/2010-2016/21550",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "上一版（2010-2016）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "HK:1000-hsbc-old": {
+      "url": "https://www.abanknote.com/storage/images/hong-kong/1000_dollars_2010-2016-21566-obverse.jpg",
+      "credit": "香港 汇丰银行 1,000 港元（上一版）纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/hong-kong/1000/dollars/2010-2016/21566",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "上一版（2010-2016）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "HK:20-boc-old": {
+      "url": "https://www.abanknote.com/storage/images/hong-kong/20_dollars_2010-2015-21479-obverse.jpg",
+      "credit": "香港 中国银行 20 港元（上一版）纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/hong-kong/20/dollars/2010-2015/21479",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "上一版（2010-2015）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "HK:50-boc-old": {
+      "url": "https://www.abanknote.com/storage/images/hong-kong/50_dollars_2010-2015-21500-obverse.jpg",
+      "credit": "香港 中国银行 50 港元（上一版）纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/hong-kong/50/dollars/2010-2015/21500",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "上一版（2010-2015）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "HK:100-boc-old": {
+      "url": "https://www.abanknote.com/storage/images/hong-kong/100_dollars_2010-2015-21524-obverse.jpg",
+      "credit": "香港 中国银行 100 港元（上一版）纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/hong-kong/100/dollars/2010-2015/21524",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "上一版（2010-2015）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "HK:500-boc-old": {
+      "url": "https://www.abanknote.com/storage/images/hong-kong/500_dollars_2010-2015-21549-obverse.jpg",
+      "credit": "香港 中国银行 500 港元（上一版）纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/hong-kong/500/dollars/2010-2015/21549",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "上一版（2010-2015）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "HK:1000-boc-old": {
+      "url": "https://www.abanknote.com/storage/images/hong-kong/1000_dollars_2010-2015-21565-obverse.jpg",
+      "credit": "香港 中国银行 1,000 港元（上一版）纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/hong-kong/1000/dollars/2010-2015/21565",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "上一版（2010-2015）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "HK:20-sc-old": {
+      "url": "https://www.abanknote.com/storage/images/hong-kong/20_dollars_2010-2016-21481-obverse.jpg",
+      "credit": "香港 渣打银行 20 港元（上一版）纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/hong-kong/20/dollars/2010-2016/21481",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "上一版（2010-2016）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "HK:50-sc-old": {
+      "url": "https://www.abanknote.com/storage/images/hong-kong/50_dollars_2010-2016-21502-obverse.jpg",
+      "credit": "香港 渣打银行 50 港元（上一版）纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/hong-kong/50/dollars/2010-2016/21502",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "上一版（2010-2016）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "HK:100-sc-old": {
+      "url": "https://www.abanknote.com/storage/images/hong-kong/100_dollars_2010-2016-21526-obverse.jpg",
+      "credit": "香港 渣打银行 100 港元（上一版）纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/hong-kong/100/dollars/2010-2016/21526",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "上一版（2010-2016）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "HK:500-sc-old": {
+      "url": "https://www.abanknote.com/storage/images/hong-kong/500_dollars_2010-2014-21548-obverse.jpg",
+      "credit": "香港 渣打银行 500 港元（上一版）纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/hong-kong/500/dollars/2010-2014/21548",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "上一版（2010-2014）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "HK:1000-sc-old": {
+      "url": "https://www.abanknote.com/storage/images/hong-kong/1000_dollars_2010-2016-21567-obverse.jpg",
+      "credit": "香港 渣打银行 1,000 港元（上一版）纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/hong-kong/1000/dollars/2010-2016/21567",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "上一版（2010-2016）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "HK:10-gov-old": {
+      "url": "https://www.abanknote.com/storage/images/hong-kong/10_dollars_2002-2005-21467-obverse.jpg",
+      "credit": "香港 政府 10 港元（上一版）纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/hong-kong/10/dollars/2002-2005/21467",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "上一版（2002-2005）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "MO:10-bnu-old": {
+      "url": "https://www.abanknote.com/storage/images/macau/10_patacas_2005-2013-21336-obverse.jpg",
+      "credit": "澳门 大西洋银行 10 澳门元（上一版）纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/macau/10/patacas/2005-2013/21336",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "上一版（2005-2013）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "MO:20-bnu-old": {
+      "url": "https://www.abanknote.com/storage/images/macau/20_patacas_2005-2017-21367-obverse.jpg",
+      "credit": "澳门 大西洋银行 20 澳门元（上一版）纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/macau/20/patacas/2005-2017/21367",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "上一版（2005-2017）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "MO:100-bnu-old": {
+      "url": "https://www.abanknote.com/storage/images/macau/100_patacas_2005-2013-21400-obverse.jpg",
+      "credit": "澳门 大西洋银行 100 澳门元（上一版）纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/macau/100/patacas/2005-2013/21400",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "上一版（2005-2013）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "MO:500-bnu-old": {
+      "url": "https://www.abanknote.com/storage/images/macau/500_patacas_2005-2013-21414-obverse.jpg",
+      "credit": "澳门 大西洋银行 500 澳门元（上一版）纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/macau/500/patacas/2005-2013/21414",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "上一版（2005-2013）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "MO:1000-bnu-old": {
+      "url": "https://www.abanknote.com/storage/images/macau/1000_patacas_2005-2017-21419-obverse.jpg",
+      "credit": "澳门 大西洋银行 1,000 澳门元（上一版）纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/macau/1000/patacas/2005-2017/21419",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "上一版（2005-2017）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "MO:20-boc-old": {
+      "url": "https://www.abanknote.com/storage/images/macau/20_patacas_2008-2017-21369-obverse.jpg",
+      "credit": "澳门 中国银行 20 澳门元（上一版）纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/macau/20/patacas/2008-2017/21369",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "上一版（2008-2017）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "MO:50-boc-old": {
+      "url": "https://www.abanknote.com/storage/images/macau/50_patacas_2008-2017-21384-obverse.jpg",
+      "credit": "澳门 中国银行 50 澳门元（上一版）纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/macau/50/patacas/2008-2017/21384",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "上一版（2008-2017）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "MO:100-boc-old": {
+      "url": "https://www.abanknote.com/storage/images/macau/100_patacas_2008-2017-21401-obverse.jpg",
+      "credit": "澳门 中国银行 100 澳门元（上一版）纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/macau/100/patacas/2008-2017/21401",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "上一版（2008-2017）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "MO:500-boc-old": {
+      "url": "https://www.abanknote.com/storage/images/macau/500_patacas_2008-2013-21415-obverse.jpg",
+      "credit": "澳门 中国银行 500 澳门元（上一版）纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/macau/500/patacas/2008-2013/21415",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "上一版（2008-2013）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "MO:1000-boc-old": {
+      "url": "https://www.abanknote.com/storage/images/macau/1000_patacas_2008-2017-21420-obverse.jpg",
+      "credit": "澳门 中国银行 1,000 澳门元（上一版）纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/macau/1000/patacas/2008-2017/21420",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "上一版（2008-2017）",
       "side": "obverse",
       "verified": "2026-12-22"
     }
