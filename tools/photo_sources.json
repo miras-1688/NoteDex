@@ -357,37 +357,22 @@
       "url": "https://numizmat.ru/upload/iblock/c6a/3y3lyetgzstirmw3vpod5yshipioqfjm.jpg",
       "credit": "菲律宾 20 纸币正面 · 来源网页 numizmat.ru",
       "source": "https://numizmat.ru/archive/banknoty-azii/bw_00166_20_peso_2022_goda_filippiny/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "纸钞（现行）"
     },
     "PH:50": {
       "url": "https://numizmat.ru/upload/resize_cache/iblock/14f/1000_1000_1/sjfs85inxnoh6yzqz30shvnywxbwbwcy.jpg",
       "credit": "菲律宾 50 纸币正面 · 来源网页 numizmat.ru",
       "source": "https://numizmat.ru/catalog/banknoty-azii/bw_1280_50_peso_2024_goda_filippiny/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
-    },
-    "PH:100": {
-      "url": "https://www.abanknote.com/storage/images/philippines/100_piso_2024-13851-obverse.jpg",
-      "credit": "菲律宾 100 纸币正面 · 来源网页 abanknote.com",
-      "source": "https://www.abanknote.com/banknote/philippines/100/piso/2024-2026/13851",
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
-      "series": "现行流通版",
-      "side": "obverse",
-      "verified": "2026-12-21"
+      "series": "纸钞（现行）"
     },
     "PH:500": {
       "url": "https://numizmat.ru/upload/iblock/c77/y2y950guxnth9h6ms7ls509x21u4ksqf.jpg",
       "credit": "菲律宾 500 纸币正面 · 来源网页 numizmat.ru",
       "source": "https://numizmat.ru/catalog/banknoty-azii/bw_1277_500_peso_2025_goda_filippiny/",
-      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
-    },
-    "PH:1000": {
-      "url": "https://www.abanknote.com/storage/images/philippines/1000_piso_2022-2024-13847-obverse.jpg",
-      "credit": "菲律宾 1,000 纸币正面 · 来源网页 abanknote.com",
-      "source": "https://www.abanknote.com/banknote/philippines/1000/piso/2022-2025/13847",
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
-      "series": "现行流通版",
-      "side": "obverse",
-      "verified": "2026-12-21"
+      "series": "纸钞（现行）"
     },
     "SG:2": {
       "url": "",
@@ -7969,6 +7954,69 @@
       "source": "https://www.abanknote.com/banknote/macau/50/patacas/2009-2017/21385",
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
       "series": "上一版",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "PH:100-poly": {
+      "url": "https://www.abanknote.com/storage/images/philippines/100_piso_2024-13851-obverse.jpg",
+      "credit": "菲律宾 100 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/philippines/100/piso/2024-2026/13851",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "塑料钞（现行）",
+      "side": "obverse",
+      "verified": "2026-12-21"
+    },
+    "PH:1000-poly": {
+      "url": "https://www.abanknote.com/storage/images/philippines/1000_piso_2022-2024-13847-obverse.jpg",
+      "credit": "菲律宾 1,000 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/philippines/1000/piso/2022-2025/13847",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "塑料钞（现行）",
+      "side": "obverse",
+      "verified": "2026-12-21"
+    },
+    "PH:100": {
+      "url": "https://www.abanknote.com/storage/images/philippines/100_piso_2023-2026-13850-obverse.jpg",
+      "credit": "菲律宾 100 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/philippines/100/piso/2023-2026/13850",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "纸钞（现行）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "PH:1000": {
+      "url": "https://www.abanknote.com/storage/images/philippines/1000_piso_2022-2024-13846-obverse.jpg",
+      "credit": "菲律宾 1,000 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/philippines/1000/piso/2022-2024/13846",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "纸钞（现行）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "PH:200": {
+      "url": "https://www.abanknote.com/storage/images/philippines/200_piso_2019-2020-13835-obverse.jpg",
+      "credit": "菲律宾 200 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/philippines/200/piso/2019-2020/13835",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "纸钞（现行）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "PH:50-poly": {
+      "url": "https://www.abanknote.com/storage/images/philippines/50_piso_2024-2025-13854-obverse.jpg",
+      "credit": "菲律宾 50 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/philippines/50/piso/2024-2025/13854",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "塑料钞（现行）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "PH:500-poly": {
+      "url": "https://www.abanknote.com/storage/images/philippines/500_piso_2024-2025-13852-obverse.jpg",
+      "credit": "菲律宾 500 纸币正面 · 来源网页 abanknote.com",
+      "source": "https://www.abanknote.com/banknote/philippines/500/piso/2024-2025/13852",
+      "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+      "series": "塑料钞（现行）",
       "side": "obverse",
       "verified": "2026-12-22"
     }

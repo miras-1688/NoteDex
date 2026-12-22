@@ -500,37 +500,77 @@
   "code": "PHP",
   "symbol": "₱",
   "tint": "#4f8fe0",
-  "note": "5 面额 · 内置真实照片（正面）· 部分面额纸钞与聚合物钞并行，只按面额算",
+  "note": "10 张 · 两套并行流通：纸钞 6 面额（20 / 50 / 100 / 200 / 500 / 1,000）+ 塑料钞 4 面额（50 / 100 / 500 / 1,000）· 内置真实照片（正面）",
   "notes": [
    {
     "id": "20",
     "value": 20,
     "label": "20",
-    "color": "#c08a3a"
+    "color": "#c08a3a",
+    "issuer": "纸钞"
    },
    {
     "id": "50",
     "value": 50,
     "label": "50",
-    "color": "#b06a4a"
+    "color": "#b06a4a",
+    "issuer": "纸钞"
    },
    {
     "id": "100",
     "value": 100,
     "label": "100",
-    "color": "#7a5aa8"
+    "color": "#7a5aa8",
+    "issuer": "纸钞"
+   },
+   {
+    "id": "200",
+    "value": 200,
+    "label": "200",
+    "color": "#3a9a6a",
+    "issuer": "纸钞"
    },
    {
     "id": "500",
     "value": 500,
     "label": "500",
-    "color": "#3a8a8a"
+    "color": "#3a8a8a",
+    "issuer": "纸钞"
    },
    {
     "id": "1000",
     "value": 1000,
     "label": "1,000",
-    "color": "#4a7ab0"
+    "color": "#4a7ab0",
+    "issuer": "纸钞"
+   },
+   {
+    "id": "50-poly",
+    "value": 50,
+    "label": "50",
+    "color": "#d97a8a",
+    "issuer": "塑料钞"
+   },
+   {
+    "id": "100-poly",
+    "value": 100,
+    "label": "100",
+    "color": "#7a5ac8",
+    "issuer": "塑料钞"
+   },
+   {
+    "id": "500-poly",
+    "value": 500,
+    "label": "500",
+    "color": "#c9a23a",
+    "issuer": "塑料钞"
+   },
+   {
+    "id": "1000-poly",
+    "value": 1000,
+    "label": "1,000",
+    "color": "#4a9ac8",
+    "issuer": "塑料钞"
    }
   ]
  },
