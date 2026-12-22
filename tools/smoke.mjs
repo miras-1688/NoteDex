@@ -45,7 +45,7 @@ await sleep(1800);
 
 ok((await ev("document.querySelectorAll('#homeList .country-card').length")) === 152, "首页渲染 152 个地区卡片");
 ok((await ev("document.querySelectorAll('#homeList .cont-sec').length")) === 6, "按 6 个大洲分组");
-ok((await ev("document.querySelector('.hero .stat b').textContent.trim()")) === "0/1784", "初始 0/972");
+ok((await ev("document.querySelector('.hero .stat b').textContent.trim()")) === "0/1811", "初始 0/972");
 ok((await ev("!!document.querySelector('#contChips [data-cont=\"EU\"]')")) === true, "大洲分类 chips 存在");
 ok((await ev("document.querySelectorAll('link[href*=\"googleapis\"], link[href*=\"gstatic\"], script[src*=\"googleapis\"]').length")) === 0, "页面不依赖外部 Google 字体");
 ok((await ev("document.fonts.size > 0 && [...document.styleSheets].some(s => (s.href || '').indexOf('assets/fonts/fonts.css') >= 0)")) === true, "自托管字体样式表已加载");

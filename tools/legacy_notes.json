@@ -850,6 +850,17 @@
  ],
  "IR": [
   {
+   "id": "1000000-old",
+   "value": 1000000.5,
+   "label": "1,000,000",
+   "mat": "纸",
+   "color": "#d9649a",
+   "img": "assets/img/notes/IR-1000000-old.webp",
+   "legacy": "上一版",
+   "era": "2008 版",
+   "vset": true
+  },
+  {
    "id": "500000-old",
    "value": 500000.5,
    "label": "500,000",
@@ -858,7 +869,7 @@
    "img": "assets/img/notes/IR-500000-old.webp",
    "legacy": "上一版",
    "era": "2008–2013 版",
-   "vset": false
+   "vset": true
   }
  ],
  "IQ": [
@@ -3374,26 +3385,81 @@
  ],
  "RO": [
   {
+   "id": "1-old",
+   "value": 1.5,
+   "label": "1",
+   "mat": "聚合物",
+   "color": "#6a8ac0",
+   "img": "assets/img/notes/RO-1-old.webp",
+   "legacy": "上一版",
+   "era": "2005–2017 版",
+   "vset": true
+  },
+  {
+   "id": "5-old",
+   "value": 5.5,
+   "label": "5",
+   "mat": "聚合物",
+   "color": "#b85a8a",
+   "img": "assets/img/notes/RO-5-old.webp",
+   "legacy": "上一版",
+   "era": "2005–2017 版",
+   "vset": true
+  },
+  {
+   "id": "10-old",
+   "value": 10.5,
+   "label": "10",
+   "mat": "聚合物",
+   "color": "#e06c5a",
+   "img": "assets/img/notes/RO-10-old.webp",
+   "legacy": "上一版",
+   "era": "2008–2013 版",
+   "vset": true
+  },
+  {
+   "id": "50-old",
+   "value": 50.5,
+   "label": "50",
+   "mat": "聚合物",
+   "color": "#3fa87a",
+   "img": "assets/img/notes/RO-50-old.webp",
+   "legacy": "上一版",
+   "era": "2005–2017 版",
+   "vset": true
+  },
+  {
+   "id": "100-old",
+   "value": 100.5,
+   "label": "100",
+   "mat": "聚合物",
+   "color": "#d9a441",
+   "img": "assets/img/notes/RO-100-old.webp",
+   "legacy": "上一版",
+   "era": "2005–2017 版",
+   "vset": true
+  },
+  {
    "id": "200-old",
    "value": 200.5,
    "label": "200",
-   "mat": "纸",
+   "mat": "聚合物",
    "color": "#8d6ad9",
    "img": "assets/img/notes/RO-200-old.webp",
    "legacy": "上一版",
-   "era": "1992 版",
-   "vset": false
+   "era": "2006–2016 版",
+   "vset": true
   },
   {
    "id": "500-old",
    "value": 500.5,
    "label": "500",
-   "mat": "纸",
+   "mat": "聚合物",
    "color": "#d9649a",
    "img": "assets/img/notes/RO-500-old.webp",
    "legacy": "上一版",
-   "era": "1992 版",
-   "vset": false
+   "era": "2005–2009 版",
+   "vset": true
   }
  ],
  "RU": [
@@ -4193,7 +4259,7 @@
    "img": "assets/img/notes/CD-50-old.webp",
    "legacy": "上一版",
    "era": "2000 版",
-   "vset": false
+   "vset": true
   },
   {
    "id": "100-old",
@@ -4204,7 +4270,7 @@
    "img": "assets/img/notes/CD-100-old.webp",
    "legacy": "上一版",
    "era": "2000 版",
-   "vset": false
+   "vset": true
   },
   {
    "id": "200-old",
@@ -4215,7 +4281,7 @@
    "img": "assets/img/notes/CD-200-old.webp",
    "legacy": "上一版",
    "era": "2000 版",
-   "vset": false
+   "vset": true
   }
  ],
  "EG": [
@@ -5618,7 +5684,7 @@
    "img": "assets/img/notes/SS-10-old.webp",
    "legacy": "上一版",
    "era": "2011 版",
-   "vset": false
+   "vset": true
   },
   {
    "id": "500-old",
@@ -5629,7 +5695,7 @@
    "img": "assets/img/notes/SS-500-old.webp",
    "legacy": "上一版",
    "era": "2018–2023 版",
-   "vset": false
+   "vset": true
   },
   {
    "id": "1000-old",
@@ -5640,7 +5706,7 @@
    "img": "assets/img/notes/SS-1000-old.webp",
    "legacy": "上一版",
    "era": "2020–2023 版",
-   "vset": false
+   "vset": true
   }
  ],
  "SD": [
@@ -8496,8 +8562,8 @@
    "color": "#4a7ab0",
    "img": "assets/img/notes/BA-10-old.webp",
    "legacy": "上一版",
-   "era": "1992 版",
-   "vset": false
+   "era": "1998 版",
+   "vset": true
   },
   {
    "id": "50-old",
@@ -8507,8 +8573,214 @@
    "color": "#6a8ac0",
    "img": "assets/img/notes/BA-50-old.webp",
    "legacy": "上一版",
+   "era": "1998 版",
+   "vset": true
+  }
+ ],
+ "AW": [
+  {
+   "id": "10-old",
+   "value": 10.5,
+   "label": "10",
+   "mat": "纸",
+   "color": "#c05a6a",
+   "img": "assets/img/notes/AW-10-old.webp",
+   "legacy": "上一版",
+   "era": "2003–2012 版",
+   "vset": true
+  },
+  {
+   "id": "25-old",
+   "value": 25.5,
+   "label": "25",
+   "mat": "纸",
+   "color": "#4a7ab0",
+   "img": "assets/img/notes/AW-25-old.webp",
+   "legacy": "上一版",
+   "era": "2003–2012 版",
+   "vset": true
+  },
+  {
+   "id": "50-old",
+   "value": 50.5,
+   "label": "50",
+   "mat": "纸",
+   "color": "#a07a4a",
+   "img": "assets/img/notes/AW-50-old.webp",
+   "legacy": "上一版",
+   "era": "2003–2012 版",
+   "vset": true
+  },
+  {
+   "id": "100-old",
+   "value": 100.5,
+   "label": "100",
+   "mat": "纸",
+   "color": "#6a8ac0",
+   "img": "assets/img/notes/AW-100-old.webp",
+   "legacy": "上一版",
+   "era": "2003–2012 版",
+   "vset": true
+  }
+ ],
+ "XCG": [
+  {
+   "id": "10-old",
+   "value": 10.5,
+   "label": "10",
+   "mat": "纸",
+   "color": "#8d6ad9",
+   "img": "assets/img/notes/XCG-10-old.webp",
+   "legacy": "上一版",
+   "era": "1998–2016 版",
+   "vset": true
+  },
+  {
+   "id": "25-old",
+   "value": 25.5,
+   "label": "25",
+   "mat": "纸",
+   "color": "#c08a3a",
+   "img": "assets/img/notes/XCG-25-old.webp",
+   "legacy": "上一版",
+   "era": "1998–2016 版",
+   "vset": true
+  },
+  {
+   "id": "50-old",
+   "value": 50.5,
+   "label": "50",
+   "mat": "纸",
+   "color": "#3fa8a8",
+   "img": "assets/img/notes/XCG-50-old.webp",
+   "legacy": "上一版",
+   "era": "1998–2016 版",
+   "vset": true
+  },
+  {
+   "id": "100-old",
+   "value": 100.5,
+   "label": "100",
+   "mat": "纸",
+   "color": "#b06a4a",
+   "img": "assets/img/notes/XCG-100-old.webp",
+   "legacy": "上一版",
+   "era": "1998–2016 版",
+   "vset": true
+  }
+ ],
+ "KW": [
+  {
+   "id": "1-old",
+   "value": 1.5,
+   "label": "1",
+   "mat": "纸",
+   "color": "#b06a4a",
+   "img": "assets/img/notes/KW-1-old.webp",
+   "legacy": "上一版",
+   "era": "1968 版",
+   "vset": true
+  },
+  {
+   "id": "5-old",
+   "value": 5.5,
+   "label": "5",
+   "mat": "纸",
+   "color": "#7a9a4a",
+   "img": "assets/img/notes/KW-5-old.webp",
+   "legacy": "上一版",
+   "era": "1968 版",
+   "vset": true
+  },
+  {
+   "id": "10-old",
+   "value": 10.5,
+   "label": "10",
+   "mat": "纸",
+   "color": "#c05a6a",
+   "img": "assets/img/notes/KW-10-old.webp",
+   "legacy": "上一版",
+   "era": "1968 版",
+   "vset": true
+  },
+  {
+   "id": "20-old",
+   "value": 20.5,
+   "label": "20",
+   "mat": "纸",
+   "color": "#4a7ab0",
+   "img": "assets/img/notes/KW-20-old.webp",
+   "legacy": "上一版",
+   "era": "1968 版",
+   "vset": true
+  }
+ ],
+ "MD": [
+  {
+   "id": "20-old",
+   "value": 20.5,
+   "label": "20",
+   "mat": "纸",
+   "color": "#b06a4a",
+   "img": "assets/img/notes/MD-20-old.webp",
+   "legacy": "上一版",
    "era": "1992 版",
-   "vset": false
+   "vset": true
+  },
+  {
+   "id": "50-old",
+   "value": 50.5,
+   "label": "50",
+   "mat": "纸",
+   "color": "#7a9a4a",
+   "img": "assets/img/notes/MD-50-old.webp",
+   "legacy": "上一版",
+   "era": "1992 版",
+   "vset": true
+  },
+  {
+   "id": "100-old",
+   "value": 100.5,
+   "label": "100",
+   "mat": "纸",
+   "color": "#c05a6a",
+   "img": "assets/img/notes/MD-100-old.webp",
+   "legacy": "上一版",
+   "era": "1992 版",
+   "vset": true
+  },
+  {
+   "id": "200-old",
+   "value": 200.5,
+   "label": "200",
+   "mat": "纸",
+   "color": "#4a7ab0",
+   "img": "assets/img/notes/MD-200-old.webp",
+   "legacy": "上一版",
+   "era": "1992 版",
+   "vset": true
+  },
+  {
+   "id": "500-old",
+   "value": 500.5,
+   "label": "500",
+   "mat": "纸",
+   "color": "#a07a4a",
+   "img": "assets/img/notes/MD-500-old.webp",
+   "legacy": "上一版",
+   "era": "1992 版",
+   "vset": true
+  },
+  {
+   "id": "1000-old",
+   "value": 1000.5,
+   "label": "1,000",
+   "mat": "纸",
+   "color": "#6a8ac0",
+   "img": "assets/img/notes/MD-1000-old.webp",
+   "legacy": "上一版",
+   "era": "1992 版",
+   "vset": true
   }
  ]
 }

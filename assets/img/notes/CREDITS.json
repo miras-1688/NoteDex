@@ -2152,9 +2152,10 @@
  },
  "BA:10": {
   "img": "assets/img/notes/BA-10.webp",
-  "credit": "波斯尼亚和黑塞哥维那 10 纸币正面 · 来源网页 bonist-shop.ru",
-  "source": "https://bonist-shop.ru/banknoty-evropy/bosniya-i-gercegovina-10-milliardov-dinar-1993-g-bosnia-and-herzegovina-1-000-000-000-dinara-1993-p147-unc",
-  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）"
+  "credit": "纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/bosnia-and-herzegovina/10/konvertibilnih/1998/1213",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "现行版（1998）"
  },
  "BA:20": {
   "img": "assets/img/notes/BA-20.webp",
@@ -10294,17 +10295,17 @@
  },
  "RO:200-old": {
   "img": "assets/img/notes/RO-200-old.webp",
-  "credit": "纸币正面 · 来源网页 abanknote.com",
-  "source": "https://www.abanknote.com/banknote/romania/200/lei/1992/139",
+  "credit": "罗马尼亚 200 列伊（上一版）纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/romania/200/lei/2006-2016/163",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
-  "series": "上一版（1992）"
+  "series": "上一版（2006-2016）"
  },
  "RO:500-old": {
   "img": "assets/img/notes/RO-500-old.webp",
-  "credit": "纸币正面 · 来源网页 abanknote.com",
-  "source": "https://www.abanknote.com/banknote/romania/500/lei/1992/140",
+  "credit": "罗马尼亚 500 列伊（上一版）纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/romania/500/lei/2005-2009/158",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
-  "series": "上一版（1992）"
+  "series": "上一版（2005-2009）"
  },
  "RU:50-old": {
   "img": "assets/img/notes/RU-50-old.webp",
@@ -12379,18 +12380,18 @@
   "img": "assets/img/notes/PH-1000-old.webp"
  },
  "BA:10-old": {
-  "credit": "纸币正面 · 来源网页 abanknote.com",
-  "source": "https://www.abanknote.com/banknote/bosnia-and-herzegovina/10/dinara/1992/1160",
+  "img": "assets/img/notes/BA-10-old.webp",
+  "credit": "波黑 10 可兑换马克（上一版）纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/bosnia-and-herzegovina/10/konvertibilnih/1998/1214",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
-  "series": "上一版（1992）",
-  "img": "assets/img/notes/BA-10-old.webp"
+  "series": "上一版（1998）"
  },
  "BA:50-old": {
-  "credit": "纸币正面 · 来源网页 abanknote.com",
-  "source": "https://www.abanknote.com/banknote/bosnia-and-herzegovina/50/dinara/1992/1164",
+  "img": "assets/img/notes/BA-50-old.webp",
+  "credit": "波黑 50 可兑换马克（上一版）纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/bosnia-and-herzegovina/50/konvertibilnih/1998/1208",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
-  "series": "上一版（1992）",
-  "img": "assets/img/notes/BA-50-old.webp"
+  "series": "上一版（1998）"
  },
  "MO:10-bnu-old2": {
   "img": "assets/img/notes/MO-10-bnu-old2.webp",
@@ -12475,5 +12476,194 @@
   "source": "https://www.abanknote.com/banknote/macau/1000/patacas/2003/21418",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "旧版（2003）"
+ },
+ "VN:20000-old": {
+  "img": "assets/img/notes/VN-20000-old.webp",
+  "credit": "越南 20,000 盾（旧版纸钞）纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/vietnam/20000/dong/1991/17059",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "旧版纸钞（1991）"
+ },
+ "VN:50000-old": {
+  "img": "assets/img/notes/VN-50000-old.webp",
+  "credit": "越南 50,000 盾（旧版纸钞）纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/vietnam/50000/dong/1994/17062",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "旧版纸钞（1994）"
+ },
+ "VN:100000-old": {
+  "img": "assets/img/notes/VN-100000-old.webp",
+  "credit": "越南 100,000 盾（旧版纸钞）纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/vietnam/100000/dong/1994/17064",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "旧版纸钞（1994）"
+ },
+ "RO:1-old": {
+  "img": "assets/img/notes/RO-1-old.webp",
+  "credit": "罗马尼亚 1 列伊（上一版）纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/romania/1/lei/2005-2017/159",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "上一版（2005-2017）"
+ },
+ "RO:5-old": {
+  "img": "assets/img/notes/RO-5-old.webp",
+  "credit": "罗马尼亚 5 列伊（上一版）纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/romania/5/lei/2005-2017/160",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "上一版（2005-2017）"
+ },
+ "RO:10-old": {
+  "img": "assets/img/notes/RO-10-old.webp",
+  "credit": "罗马尼亚 10 列伊（上一版）纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/romania/10/lei/2008-2013/164",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "上一版（2008-2013）"
+ },
+ "RO:50-old": {
+  "img": "assets/img/notes/RO-50-old.webp",
+  "credit": "罗马尼亚 50 列伊（上一版）纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/romania/50/lei/2005-2017/161",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "上一版（2005-2017）"
+ },
+ "RO:100-old": {
+  "img": "assets/img/notes/RO-100-old.webp",
+  "credit": "罗马尼亚 100 列伊（上一版）纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/romania/100/lei/2005-2017/162",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "上一版（2005-2017）"
+ },
+ "AW:10-old": {
+  "img": "assets/img/notes/AW-10-old.webp",
+  "credit": "阿鲁巴 10 弗罗林（上一版）纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/dutch-caribbean/10/florin/2003-2012/17325",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "上一版（2003-2012）"
+ },
+ "AW:25-old": {
+  "img": "assets/img/notes/AW-25-old.webp",
+  "credit": "阿鲁巴 25 弗罗林（上一版）纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/dutch-caribbean/25/florin/2003-2012/17330",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "上一版（2003-2012）"
+ },
+ "AW:50-old": {
+  "img": "assets/img/notes/AW-50-old.webp",
+  "credit": "阿鲁巴 50 弗罗林（上一版）纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/dutch-caribbean/50/florin/2003-2012/17335",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "上一版（2003-2012）"
+ },
+ "AW:100-old": {
+  "img": "assets/img/notes/AW-100-old.webp",
+  "credit": "阿鲁巴 100 弗罗林（上一版）纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/dutch-caribbean/100/florin/2003-2012/17340",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "上一版（2003-2012）"
+ },
+ "XCG:10-old": {
+  "img": "assets/img/notes/XCG-10-old.webp",
+  "credit": "加勒比盾区 10 盾（上一版）纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/dutch-caribbean/10/gulden/1998-2016/17419",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "上一版（1998-2016）"
+ },
+ "XCG:25-old": {
+  "img": "assets/img/notes/XCG-25-old.webp",
+  "credit": "加勒比盾区 25 盾（上一版）纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/dutch-caribbean/25/gulden/1998-2016/17424",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "上一版（1998-2016）"
+ },
+ "XCG:50-old": {
+  "img": "assets/img/notes/XCG-50-old.webp",
+  "credit": "加勒比盾区 50 盾（上一版）纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/dutch-caribbean/50/gulden/1998-2016/17429",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "上一版（1998-2016）"
+ },
+ "XCG:100-old": {
+  "img": "assets/img/notes/XCG-100-old.webp",
+  "credit": "加勒比盾区 100 盾（上一版）纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/dutch-caribbean/100/gulden/1998-2016/17434",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "上一版（1998-2016）"
+ },
+ "KW:1-old": {
+  "img": "assets/img/notes/KW-1-old.webp",
+  "credit": "科威特 1 第纳尔（上一版）纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/kuwait/1/dinars/1968/11274",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "上一版（1968）"
+ },
+ "KW:5-old": {
+  "img": "assets/img/notes/KW-5-old.webp",
+  "credit": "科威特 5 第纳尔（上一版）纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/kuwait/5/dinars/1968/11275",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "上一版（1968）"
+ },
+ "KW:10-old": {
+  "img": "assets/img/notes/KW-10-old.webp",
+  "credit": "科威特 10 第纳尔（上一版）纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/kuwait/10/dinars/1968/11276",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "上一版（1968）"
+ },
+ "KW:20-old": {
+  "img": "assets/img/notes/KW-20-old.webp",
+  "credit": "科威特 20 第纳尔（上一版）纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/kuwait/20/dinars/1968/11277",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "上一版（1968）"
+ },
+ "MD:20-old": {
+  "img": "assets/img/notes/MD-20-old.webp",
+  "credit": "摩尔多瓦 20 列伊（上一版）纸币正面 · Wikimedia Commons · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:MD_20_lei_av.jpg",
+  "license": "Public domain",
+  "series": "上一版（1992）"
+ },
+ "MD:50-old": {
+  "img": "assets/img/notes/MD-50-old.webp",
+  "credit": "摩尔多瓦 50 列伊（上一版）纸币正面 · Wikimedia Commons · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:MD_50_lei_av.jpg",
+  "license": "Public domain",
+  "series": "上一版（1992）"
+ },
+ "MD:100-old": {
+  "img": "assets/img/notes/MD-100-old.webp",
+  "credit": "摩尔多瓦 100 列伊（上一版）纸币正面 · Wikimedia Commons · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:MD_100_lei_av.jpg",
+  "license": "Public domain",
+  "series": "上一版（1992）"
+ },
+ "MD:200-old": {
+  "img": "assets/img/notes/MD-200-old.webp",
+  "credit": "摩尔多瓦 200 列伊（上一版）纸币正面 · Wikimedia Commons · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:MD_200_lei_av.jpg",
+  "license": "Public domain",
+  "series": "上一版（1992）"
+ },
+ "MD:500-old": {
+  "img": "assets/img/notes/MD-500-old.webp",
+  "credit": "摩尔多瓦 500 列伊（上一版）纸币正面 · Wikimedia Commons · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:MD_500_lei_av.jpg",
+  "license": "Public domain",
+  "series": "上一版（1992）"
+ },
+ "MD:1000-old": {
+  "img": "assets/img/notes/MD-1000-old.webp",
+  "credit": "摩尔多瓦 1,000 列伊（上一版）纸币正面 · Wikimedia Commons · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:MD_1000_lei_av.jpg",
+  "license": "Public domain",
+  "series": "上一版（1992）"
+ },
+ "IR:1000000-old": {
+  "img": "assets/img/notes/IR-1000000-old.webp",
+  "credit": "伊朗 1,000,000 里亚尔（上一版）纸币正面 · 来源网页 abanknote.com",
+  "source": "https://www.abanknote.com/banknote/iran/1000000/rials/2008/7851",
+  "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
+  "series": "上一版（2008）"
  }
 }
