@@ -8022,11 +8022,11 @@
       "verified": "2026-12-22"
     },
     "US:5-old": {
-      "file": "US $5 Series 2006 obverse.jpg",
+      "file": "US $5 series 2003A obverse.jpg",
       "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons · Public domain",
-      "source": "https://commons.wikimedia.org/wiki/File:US_$5_Series_2006_obverse.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:US_$5_series_2003A_obverse.jpg",
       "license": "Public domain",
-      "series": "上一版（Series 2006）",
+      "series": "上一版（Series 2003A）",
       "side": "obverse",
       "verified": "2026-12-22"
     },
@@ -8063,6 +8063,69 @@
       "source": "https://commons.wikimedia.org/wiki/File:Usdollar100front.jpg",
       "license": "Public domain",
       "series": "上一版（Series 2006）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "US:1-small": {
+      "file": "US-$1-SC-1957-Fr.1619.jpg",
+      "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:US-$1-SC-1957-Fr.1619.jpg",
+      "license": "Public domain",
+      "series": "小头版（Series 1957 银元券）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "US:2-small": {
+      "file": "US $2 bill series 1963A.jpg",
+      "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:US_$2_bill_series_1963A.jpg",
+      "license": "Public domain",
+      "series": "小头版（Series 1963A）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "US:5-small": {
+      "file": "US-$5-FRN-1928B-Fr-1952-J.jpg",
+      "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:US-$5-FRN-1928B-Fr-1952-J.jpg",
+      "license": "Public domain",
+      "series": "小头版（Series 1928B）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "US:10-small": {
+      "file": "10 Dollar Bill Series 1990 Front.png",
+      "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:10_Dollar_Bill_Series_1990_Front.png",
+      "license": "Public domain",
+      "series": "小头版（Series 1990）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "US:20-small": {
+      "file": "US-Series-1995-$20-Obverse.jpg",
+      "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:US-Series-1995-$20-Obverse.jpg",
+      "license": "Public domain",
+      "series": "小头版（Series 1995）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "US:50-small": {
+      "file": "$50 Dollar Bill Series 1969C Front.jpg",
+      "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:$50_Dollar_Bill_Series_1969C_Front.jpg",
+      "license": "Public domain",
+      "series": "小头版（Series 1969C）",
+      "side": "obverse",
+      "verified": "2026-12-22"
+    },
+    "US:100-small": {
+      "file": "US $100 1990 Federal Reserve Note Obverse.jpg",
+      "credit": "U.S. Bureau of Engraving and Printing / Wikimedia Commons · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:US_$100_1990_Federal_Reserve_Note_Obverse.jpg",
+      "license": "Public domain",
+      "series": "小头版（Series 1990）",
       "side": "obverse",
       "verified": "2026-12-22"
     }
