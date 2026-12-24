@@ -58,10 +58,10 @@
 ## 核心体验
 
 - **按大洲逛全世界**：152 个国家和地区、1811 个面额（现行流通 941 + 往期版别 870，全部计入收藏张数；每个地区分现行版与各上一版，任意一版集齐即算该地区集齐）；可按大洲 / 状态筛选，搜索国家、英文名或货币代码
-- **记录每张钞**：品相（UNC / AUNC / XF / VF / F）、到手价、到手日期、入手渠道、备注、心愿单；同一面额可加多张副本分开记
+- **记录每张钞**：品相（UNC / AUNC / XF / VF / F）、到手价、到手日期、入手渠道、备注、心愿单；同一面额可加多张副本分开记，点卡片上的数字标可一次看全部品相，并可把任意副本设为封面
 - **自由增删**：任意地区可添加自定义面额、新建自定义地区；隐藏预设面额后一键恢复
 - **照片三件套**：📷 换照片（自动统一成 640×320）、🔗 图片链接（随云同步）、📷 批量加照片（按文件名里的面额数字自动匹配）；本机照片存在 IndexedDB，不上传
-- **统计**：总完成度、累计花费、平均每张、分大洲进度、最近入手、心愿单
+- **统计**：总完成度、累计花费、平均每张（按实物张数，含副本）、分大洲进度、最近入手、心愿单
 - **PWA + 本地优先**：可安装到主屏、离线可用；数据存在 `localStorage`，支持 JSON 导出 / 导入，可选 Cloudflare Worker 云同步
 
 ## 怎么用
@@ -91,6 +91,8 @@
 
 前端再按每张钞的主色生成动漫风卡框（色块渐变描边 + 墨线内框 + 小星星 + 反光）。
 
+每张照片还会由 `tools/make_thumbs.py` 生成一张 400×200 的 `-400.webp` 缩略图：列表卡片用 `<img srcset>` 在 400w / 640w 之间按屏幕选择，详情页和大图仍用 640w 原图，省流量又不牺牲放大清晰度。
+
 **图片来源与版权**（详见 [CREDITS.json](assets/img/notes/CREDITS.json)）：
 
 - 美元 7 张：美国印钞局作品，公共领域（另 1 张 2 美元金箔特别版为作者自摄）
@@ -109,9 +111,10 @@ npx wrangler kv namespace create NOTES   # 把返回的 id 填进 wrangler.toml
 npx wrangler deploy
 ```
 
-再把地址填到 `assets/app.js` 顶部的 `SYNC_API`。设置页 → 云同步 → 输入至少 4 位的空间密码 → 连接云端。
+再把地址填到 `assets/app.js` 顶部的 `SYNC_API`；如果自建 Worker 设置了 `SHARED_KEY`，把同一个值再填到 `SYNC_KEY`（前端会随请求发送 `X-Key`）。设置页 → 云同步 → 输入至少 8 位的空间口令 → 连接云端。
 
-- 密码只在本机用于 `SHA-256("notedex|" + 密码)` 派生空间 ID，不上传；**忘了找不回**
+- 口令只在本机用于 `SHA-256("notedex|" + 口令)` 派生空间 ID，不上传；**忘了找不回**
+- 同步数据在云端 KV 中是明文存储，不是端到端加密；请使用足够长的口令，不要用生日、手机号等易猜数字
 - 整份状态「最后修改者胜出」；本机上传的照片不同步，图片链接随状态同步
 
 ## 目录结构
@@ -127,16 +130,16 @@ NoteDex/
 │   └── img/notes/          1811 张 640×320 WebP + CREDITS.json
 ├── desktop/                Windows 应用窗口启动器
 ├── worker/                 云同步 Worker（Cloudflare KV）
-├── tools/                  build_world / fetch_photos / make_icons / make_cartoon / smoke / shot
+├── tools/                  build_world / fetch_photos / make_thumbs / make_icons / make_cartoon / check / smoke / shot
 └── docs/                   README 截图 + cartoon/ 钞票风标签（make_cartoon.py 生成）
 ```
 
 ## 开发说明
 
-- 数据：`python tools/build_world.py`；照片：`python tools/fetch_photos.py [--force]`，再跑 `build_world.py`
-- 改了 `assets/*` 或 `data.js` 后，同步更新 `sw.js` 的 `CACHE_NAME` 与 `index.html` 的 `?v=`
-- `tools/smoke.mjs`：42 项交互测试（CDP 驱动 headless Edge，需本地 `python -m http.server 8899`）
-- `desktop/launcher.vbs` 每次启动读取 `sw.js` 的 `CACHE_NAME`，自动以最新版本号打开
+- 数据：`python tools/build_world.py`；照片：`python tools/fetch_photos.py [--force]`，缩略图：`python tools/make_thumbs.py`，再跑 `build_world.py`
+- 改了 `assets/*` 或 `data.js` 后，同步更新 `sw.js` 的 `SHELL_VERSION` 与 `index.html` 的 `?v=`；`node tools/check.mjs` 会校验版本号、数据、照片与缩略图（CI 也会跑）
+- `tools/smoke.mjs`：56 项交互测试（CDP 驱动 headless Edge，需本地 `python -m http.server 8899`）
+- `desktop/launcher.vbs` 每次启动读取 `sw.js` 的 `SHELL_VERSION`，自动以最新版本号打开
 
 ## 数据来源 & License
 

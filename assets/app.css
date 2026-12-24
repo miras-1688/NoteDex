@@ -613,7 +613,19 @@ img.flag-img { object-fit: cover; background: #fff; display: block; }
 .legacy-head::after { content: ""; flex: 1 1 100%; height: 0; border-top: 2.5px dashed #c9b39a; margin-top: 4px; }
 
 /* ── 同面额副本（紧凑卡片） ── */
-.nc-cnt { display:inline-block; margin-left:5px; min-width:17px; height:17px; line-height:15px; text-align:center; font-family: var(--font-num); font-size:10px; font-weight:900; color:#fff; background:#4a7bd9; border:1.5px solid var(--ink); border-radius:999px; padding:0 4px; vertical-align:1.5px; }
+.nc-cnt { display:inline-block; margin-left:5px; min-width:17px; height:17px; line-height:15px; text-align:center; font-family: var(--font-num); font-size:10px; font-weight:900; color:#fff; background:#4a7bd9; border:1.5px solid var(--ink); border-radius:999px; padding:0 4px; vertical-align:1.5px; cursor:pointer; -webkit-appearance:none; appearance:none; }
+.nc-cnt:active { transform: translateY(1px); }
+
+/* ── 同面额品相总览 ── */
+.nd-cnt { display:inline-block; margin-left:4px; padding:1px 8px; border:1.5px solid #4a7bd9; border-radius:999px; background:#e8ecff; color:#2f5fbf; font-family:var(--font-num); font-size:12px; font-weight:900; line-height:1.5; cursor:pointer; -webkit-appearance:none; appearance:none; }
+.nd-cnt:active { transform: translateY(1px); }
+.copies-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(140px, 1fr)); gap:12px; align-items:start; margin-top:10px; }
+.copy-card { cursor:pointer; }
+.copy-role { display:inline-block; padding:0 7px; border-radius:999px; background:#e8ecff; border:1.5px solid #c8cef5; color:var(--ink-soft); font-size:10px; font-weight:900; line-height:1.6; white-space:nowrap; }
+.copy-role.cover { background:var(--sun); border-color:var(--sun-d); color:var(--ink); }
+.copy-grade { font-size:11px; padding:1px 8px; }
+.copy-cover-btn { align-self:flex-start; margin-top:6px; border:2px solid var(--ink); border-radius:999px; background:#fff; color:var(--ink); font-weight:800; font-size:11px; line-height:1.4; padding:3px 9px; box-shadow:0 2px 0 var(--ink); cursor:pointer; }
+.copy-cover-btn:active { transform:translateY(2px); box-shadow:none; }
 .copy-item { display:flex; flex-wrap:wrap; align-items:center; border:2px solid #dfe3f8; border-radius:12px; padding:5px 8px; margin:6px 0; background:#f8f9ff; }
 .copy-sum { flex:1; min-width:0; display:flex; align-items:center; gap:8px; border:none; background:transparent; cursor:pointer; text-align:left; padding:3px 0; }
 .copy-no { font-weight:800; font-size:12px; color:var(--ink); white-space:nowrap; background:#e8ecff; border-radius:999px; padding:1px 8px; }

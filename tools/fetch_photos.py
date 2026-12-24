@@ -4,7 +4,7 @@
 NoteDex · 内置照片下载与归一化
 读取 tools/photo_sources.json 里登记的 Wikimedia Commons 文件（公共领域 / CC），
 下载原图并统一处理为 640x320 的 WebP（居中、等比缩放、留暖白边），输出到 assets/img/notes/。
-同时生成 assets/img/notes/CREDITS.json 供署名。
+同时生成 400x200 的卡片缩略图（*-400.webp）与 assets/img/notes/CREDITS.json 供署名。
 
 用法：python tools/fetch_photos.py [--force]
 """
@@ -22,6 +22,8 @@ os.makedirs(CACHE, exist_ok=True)
 
 UA = {"User-Agent": "NoteDexBuilder/1.0 (personal open-source project; github miras-1688)"}
 W, H = 640, 320
+THUMB_W, THUMB_H = 400, 200
+THUMB_QUALITY = 78
 BG = (255, 255, 255, 255)
 PAD_X, PAD_Y = 22, 22
 
@@ -265,6 +267,25 @@ def _fallback_bbox(bgr):
     return box.copy() if box.size else None
 
 
+def thumb_path(out_path):
+    return out_path[:-5] + "-400.webp"
+
+
+def save_note(img, out_path):
+    img.save(out_path, "WEBP", quality=86, method=6)
+    img.resize((THUMB_W, THUMB_H), Image.LANCZOS).save(thumb_path(out_path), "WEBP", quality=THUMB_QUALITY, method=4)
+
+
+def ensure_thumb(out_path):
+    """原图已存在时补建/更新缩略图（缩略图比原图旧才重建）。"""
+    if not os.path.exists(out_path):
+        return
+    dst = thumb_path(out_path)
+    if os.path.exists(dst) and os.path.getmtime(dst) >= os.path.getmtime(out_path):
+        return
+    Image.open(out_path).convert("RGB").resize((THUMB_W, THUMB_H), Image.LANCZOS).save(dst, "WEBP", quality=THUMB_QUALITY, method=4)
+
+
 def normalize(img, do_crop=True):
     """对外保留旧函数名：统一走“摆正 + 纯白底 640x320”管线；失败时退回白底居中缩放。"""
     out = rectify_note(img, do_crop=do_crop)
@@ -308,6 +329,7 @@ def main(force=False):
         out_name = f"{cc}-{nid}.webp"
         out_path = os.path.join(OUT, out_name)
         if src[k].get("manual"):
+            ensure_thumb(out_path)
             credits[k] = {
                 "img": "assets/img/notes/" + out_name,
                 "credit": src[k].get("credit", ""),
@@ -325,9 +347,10 @@ def main(force=False):
             img = Image.open(io.BytesIO(raw))
             if src[k].get("crop"):
                 img = img.crop(tuple(src[k]["crop"]))
-            normalize(img).save(out_path, "WEBP", quality=86, method=6)
+            save_note(normalize(img), out_path)
             print("OK  ", k, "->", out_name, os.path.getsize(out_path) // 1024, "KB")
             time.sleep(0.8)
+        ensure_thumb(out_path)
         lic = src[k].get("license", "")
         if not lic and info:
             lic = (info.get("extmetadata", {}).get("LicenseShortName", {}) or {}).get("value", "")

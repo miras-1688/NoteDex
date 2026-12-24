@@ -13,3 +13,8 @@ _*.html
 
 # 数据构建脚本缓存
 tools/.cache/
+
+# Python 缓存
+__pycache__/
+*.pyc
+.pytest_cache/

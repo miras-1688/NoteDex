@@ -1,14 +1,19 @@
 // 冒烟测试：用 CDP 驱动 headless Edge 验证核心交互（开发用）
 // 需要：headless Edge --remote-debugging-port=9223，本地静态服务 8899
 import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
 const BASE = process.env.CDP_PORT ? "http://127.0.0.1:" + process.env.CDP_PORT : "http://127.0.0.1:9223";
 const SITE = process.env.SITE_URL || "http://127.0.0.1:8899/";
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-// 测试用照片（800x400 渐变图）
-const testImg = "C:/Users/chx/AppData/Local/Temp/notedex-test-photo.png";
+// 测试用照片：2:1 的纯色 PNG，写入系统临时目录，不依赖本机绝对路径 / Python
+const testImg = path.join(os.tmpdir(), "notedex-test-photo.png");
 if (!fs.existsSync(testImg)) {
-  // 用一个极小的合法 PNG 生成：交给页面 canvas 处理前必须能被 Image 加载，这里用 Python 生成
+  fs.writeFileSync(testImg, Buffer.from(
+    "iVBORw0KGgoAAAANSUhEUgAAAAgAAAAECAIAAAA8r+mnAAAAFElEQVR4nGOMmnaJARtgwipKlgQArcAByoUEMCQAAAAASUVORK5CYII=",
+    "base64"
+  ));
 }
 
 const tab = await (await fetch(BASE + "/json/new?" + encodeURIComponent("about:blank"), { method: "PUT" })).json();
@@ -45,7 +50,7 @@ await sleep(1800);
 
 ok((await ev("document.querySelectorAll('#homeList .country-card').length")) === 152, "首页渲染 152 个地区卡片");
 ok((await ev("document.querySelectorAll('#homeList .cont-sec').length")) === 6, "按 6 个大洲分组");
-ok((await ev("document.querySelector('.hero .stat b').textContent.trim()")) === "0/1811", "初始 0/972");
+ok((await ev("document.querySelector('.hero .stat b').textContent.trim()")) === "0/1811", "初始 0/1811");
 ok((await ev("!!document.querySelector('#contChips [data-cont=\"EU\"]')")) === true, "大洲分类 chips 存在");
 ok((await ev("document.querySelectorAll('link[href*=\"googleapis\"], link[href*=\"gstatic\"], script[src*=\"googleapis\"]').length")) === 0, "页面不依赖外部 Google 字体");
 ok((await ev("document.fonts.size > 0 && [...document.styleSheets].some(s => (s.href || '').indexOf('assets/fonts/fonts.css') >= 0)")) === true, "自托管字体样式表已加载");
@@ -74,6 +79,8 @@ await ev("document.querySelector('.note-card.locked .quick-add').click(); 0"); a
 ok((await state()).owned?.["LA:500"]?.cond === "UNC", "快捷按钮收录 LA:500");
 ok((await ev("document.querySelectorAll('.note-card.owned').length")) === 1, "老挝已有 1 张卡");
 ok((await ev("!document.getElementById('sheetWrap').hidden")) === false, "快捷收录不弹层");
+await ev("var qb2=document.querySelector('.note-card.locked .quick-add'); qb2.dispatchEvent(new KeyboardEvent('keydown',{key:'Enter',bubbles:true})); 0"); await sleep(300);
+ok((await ev("document.getElementById('sheetWrap').hidden")) === true, "快捷按钮按 Enter 不误开详情层");
 
 // 打开已收录卡片编辑
 await ev("document.querySelector('.note-card.owned').click(); 0"); await sleep(400);
@@ -83,9 +90,29 @@ ok((await state()).owned["LA:500"].price === 15, "到手价写入 state");
 await ev("document.querySelector('[data-cond=\"XF\"]').click(); 0"); await sleep(200);
 ok((await state()).owned["LA:500"].cond === "XF", "品相切换为 XF");
 ok((await ev("!!document.getElementById('fPhoto') && !!document.getElementById('btnUrl')")) === true, "已收录后有照片工具");
+ok((await ev("!document.getElementById('btnPhotoDel')")) === true, "内置照片不显示删照片按钮");
 await ev("document.querySelector('#sheet .js-close').click(); 0"); await sleep(350);
 ok((await ev("document.querySelector('.note-card.owned[data-note=\"500\"] .nc-price')?.textContent")) === "¥15", "关闭弹层后卡片同步显示新价格");
 ok((await ev("document.querySelector('.note-card.owned[data-note=\"500\"] .nc-rank')?.textContent")) === "XF", "关闭弹层后卡片同步显示新品相");
+
+// 同面额副本：数字标 + 品相总览
+await ev("document.querySelector('.note-card.owned[data-note=\"500\"]').click(); 0"); await sleep(400);
+await ev("document.getElementById('addCopyBtn').click(); 0"); await sleep(400);
+await ev("document.getElementById('addCopyBtn').click(); 0"); await sleep(400);
+ok((await state()).owned["LA:500"].extras.length === 2, "可添加两张同面额副本");
+ok((await ev("!!document.getElementById('ndCopies')")) === true, "详情页共 N 张可点击");
+await ev("document.getElementById('ndCopies').click(); 0"); await sleep(350);
+ok((await ev("document.querySelectorAll('.copies-grid .copy-card').length")) === 3, "详情页数字标显示 3 张品相卡");
+ok((await ev("document.querySelectorAll('.copies-grid .copy-card .note-photo').length")) === 3, "品相卡共用原钞票图片");
+await ev("document.querySelector('.copies-grid [data-set-cover]').click(); 0"); await sleep(400);
+ok((await state()).owned["LA:500"].cond === "UNC" && (await state()).owned["LA:500"].extras[0].cond === "XF", "设为封面会交换主卡与副本");
+await ev("document.querySelector('.copy-card[data-copy-index=\"1\"]').click(); 0"); await sleep(450);
+ok((await ev("!!document.querySelector('#copiesList .copy-item[data-ci=\"0\"].open')")) === true, "点品相卡打开对应副本编辑");
+await ev("document.querySelector('#sheet .js-close').click(); 0"); await sleep(350);
+ok((await ev("document.querySelector('.note-card.owned[data-note=\"500\"] .nc-cnt')?.textContent")) === "3", "卡片数字标显示 3 张");
+await ev("document.querySelector('.note-card.owned[data-note=\"500\"] .nc-cnt').click(); 0"); await sleep(350);
+ok((await ev("document.querySelectorAll('.copies-grid .copy-card').length")) === 3, "卡片数字标也能打开品相总览");
+await ev("document.querySelector('#sheet .js-close').click(); 0"); await sleep(350);
 
 // 心愿单 + 收录（未收录卡片）
 await ev("document.querySelector('.note-card.locked').click(); 0"); await sleep(400); // LA:1000
@@ -149,6 +176,12 @@ ok((await ev("!!document.querySelector('.cd-hero .stamp-done')")) === true, "任
 await ev("location.hash='#/'; 0"); await sleep(500);
 await ev("var c=document.querySelector('#contChips [data-cont=\"all\"]'); if(c) c.click(); 0"); await sleep(350);
 ok((await ev("(function(){var ph=[].slice.call(document.querySelectorAll('#homeList .country-card')).filter(function(c){return c.getAttribute('href')==='#/c/PH';})[0];return !!(ph && ph.querySelector('.cc-badge.done'));})()")) === true, "首页菲律宾显示⭐集齐（只收齐纸钞版）");
+
+// 刷新后本地数据仍在（回归：normalizeState 依赖的常量必须在 loadState 之前初始化）
+await send("Page.reload", { ignoreCache: false }); await sleep(1800);
+ok((await ev("document.querySelectorAll('#homeList .country-card').length")) === 153, "刷新后自定义地区仍在");
+await ev("location.hash='#/c/LA'; 0"); await sleep(500);
+ok((await ev("document.querySelectorAll('.note-card.owned').length")) === 2 && (await ev("document.querySelector('.note-card.owned[data-note=\"500\"] .nc-cnt')?.textContent")) === "3", "刷新后收藏与副本仍在");
 
 ok(errors.length === 0, "无 JS 运行时错误" + (errors.length ? "：" + errors.join(" | ") : ""));
 ws.close();
