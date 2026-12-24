@@ -58,7 +58,7 @@
 ## 核心体验
 
 - **按大洲逛全世界**：152 个国家和地区、1811 个面额（现行流通 941 + 往期版别 870，全部计入收藏张数；每个地区分现行版与各上一版，任意一版集齐即算该地区集齐）；可按大洲 / 状态筛选，搜索国家、英文名或货币代码
-- **记录每张钞**：品相（UNC / AUNC / XF / VF / F）、到手价、到手日期、入手渠道、备注、心愿单；同一面额可加多张副本分开记，点卡片上的数字标可一次看全部品相，并可把任意副本设为封面
+- **记录每张钞**：品相（UNC / AUNC / XF / VF / F）、到手价、到手日期、入手渠道、备注、心愿单；同一面额可加多张副本分开记，点卡片上的数字标可一次看全部品相，默认自动把更好品相设为封面；手动指定后以你的选择为准，可随时恢复自动
 - **自由增删**：任意地区可添加自定义面额、新建自定义地区；隐藏预设面额后一键恢复
 - **照片三件套**：📷 换照片（自动统一成 640×320）、🔗 图片链接（随云同步）、📷 批量加照片（按文件名里的面额数字自动匹配）；本机照片存在 IndexedDB，不上传
 - **统计**：总完成度、累计花费、平均每张（按实物张数，含副本）、分大洲进度、最近入手、心愿单
@@ -137,8 +137,8 @@ NoteDex/
 ## 开发说明
 
 - 数据：`python tools/build_world.py`；照片：`python tools/fetch_photos.py [--force]`，缩略图：`python tools/make_thumbs.py`，再跑 `build_world.py`
-- 改了 `assets/*` 或 `data.js` 后，同步更新 `sw.js` 的 `SHELL_VERSION` 与 `index.html` 的 `?v=`；`node tools/check.mjs` 会校验版本号、数据、照片与缩略图（CI 也会跑）
-- `tools/smoke.mjs`：56 项交互测试（CDP 驱动 headless Edge，需本地 `python -m http.server 8899`）
+- 改了 `assets/*` 或 `data.js` 后，同步更新 `sw.js` 的 `SHELL_VERSION` 与 `index.html` 的 `?v=`；`node tools/check.mjs` 会校验版本号、数据、照片与缩略图
+- `tools/smoke.mjs`：59 项交互测试（CDP 驱动 headless Edge，需本地 `python -m http.server 8899`）
 - `desktop/launcher.vbs` 每次启动读取 `sw.js` 的 `SHELL_VERSION`，自动以最新版本号打开
 
 ## 数据来源 & License

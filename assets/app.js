@@ -132,7 +132,31 @@
       }
       if (extras.length) out.extras = extras;
     }
+    if (out.extras && out.extras.length && o.coverManual) out.coverManual = true;
     return out;
+  }
+  function condRank(c) {
+    var i = CONDS.indexOf(c);
+    return i < 0 ? CONDS.length : i;
+  }
+  // 默认让更好品相的副本当封面；手动指定过封面（coverManual）后不再自动替换
+  function autoCover(o) {
+    if (!o || !o.extras || !o.extras.length || o.coverManual) return false;
+    var best = -1, rank = condRank(o.cond);
+    for (var i = 0; i < o.extras.length; i++) {
+      var r = condRank(o.extras[i].cond);
+      if (r < rank) { rank = r; best = i; }
+    }
+    if (best < 0) return false;
+    var chosen = o.extras[best];
+    var old = { cond: o.cond, price: o.price, date: o.date, source: o.source, memo: o.memo };
+    o.cond = chosen.cond;
+    o.price = chosen.price;
+    o.date = chosen.date;
+    o.source = chosen.source;
+    o.memo = chosen.memo;
+    o.extras[best] = old;
+    return true;
   }
   function cleanNote(raw) {
     if (!raw || typeof raw !== "object" || Array.isArray(raw)) return null;
@@ -163,7 +187,7 @@
       var ownedKeys = Object.keys(raw.owned);
       for (i = 0; i < ownedKeys.length && i < 20000; i++) {
         k = ownedKeys[i];
-        if (validKey(k)) s.owned[k] = cleanOwned(raw.owned[k]);
+        if (validKey(k)) { s.owned[k] = cleanOwned(raw.owned[k]); autoCover(s.owned[k]); }
       }
     }
     if (Array.isArray(raw.hidden)) s.hidden = raw.hidden.filter(function (x) { return typeof x === "string" && x.length <= 120; }).slice(0, 5000);
@@ -1055,8 +1079,9 @@
           if (!state.owned[key]) { toast("先收进图鉴，再加副本"); return; }
           var ex = state.owned[key].extras || (state.owned[key].extras = []);
           ex.push({ cond: "UNC", price: "", date: today(), source: "", memo: "" });
+          var auto = autoCover(state.owned[key]);
           save(); openNoteSheet(countryId, noteId); refreshUnderlying();
-          toast("已添加副本 " + (ex.length + 1));
+          toast("已添加副本 " + (ex.length + 1) + (auto ? "，" + state.owned[key].cond + " 自动成为封面" : ""));
         });
         var box = $("#copiesList");
         if (box) box.addEventListener("click", function (ev) {
@@ -1072,16 +1097,27 @@
           if (del) {
             var i = +del.getAttribute("data-cdel");
             if (!confirm("删除副本 " + (i + 2) + "？")) return;
-            o2.extras.splice(i, 1); if (!o2.extras.length) delete o2.extras;
+            o2.extras.splice(i, 1);
+            if (!o2.extras.length) { delete o2.extras; delete o2.coverManual; }
+            autoCover(o2);
             save(); openNoteSheet(countryId, noteId); refreshUnderlying(); return;
           }
           var cb = ev.target.closest("[data-copy-cond]");
           if (cb) {
             var row = cb.closest(".copy-item"); var idx = +row.getAttribute("data-ci");
-            o2.extras[idx].cond = cb.getAttribute("data-copy-cond"); save();
+            var newCond = cb.getAttribute("data-copy-cond");
+            o2.extras[idx].cond = newCond;
+            var auto = autoCover(o2);
+            save();
+            if (auto) {
+              toast(newCond + " · " + (COND_DESC[newCond] || "") + "，自动成为封面");
+              openNoteSheet(countryId, noteId);
+              refreshUnderlying();
+              return;
+            }
             $all(".chip", row).forEach(function (x) { x.classList.toggle("on", x === cb); });
             row.querySelector(".copy-meta").textContent = [o2.extras[idx].cond || "UNC", num(o2.extras[idx].price) ? money(o2.extras[idx].price) : "", o2.extras[idx].date || "", o2.extras[idx].source || ""].filter(Boolean).join(" · ");
-            toast(cb.getAttribute("data-copy-cond") + " · " + (COND_DESC[cb.getAttribute("data-copy-cond")] || ""));
+            toast(newCond + " · " + (COND_DESC[newCond] || ""));
           }
         });
         if (box) box.addEventListener("input", function (ev) {
@@ -1097,16 +1133,24 @@
       if (chips) chips.addEventListener("click", function (ev) {
         var b = ev.target.closest("[data-cond]");
         if (!b || !state.owned[key]) return;
-        state.owned[key].cond = b.getAttribute("data-cond");
+        var newCond = b.getAttribute("data-cond");
+        var rec = state.owned[key];
+        rec.cond = newCond;
+        var auto = autoCover(rec);
         save();
+        if (auto) {
+          toast(newCond + " · " + (COND_DESC[newCond] || "") + "，封面已自动换成 " + rec.cond);
+          openNoteSheet(countryId, noteId);
+          refreshUnderlying();
+          return;
+        }
         $all(".chip", chips).forEach(function (x) { x.classList.toggle("on", x === b); });
         var ndStateEl = $("#ndState");
         if (ndStateEl) {
-          var cur = state.owned[key];
-          ndStateEl.innerHTML = "已收录 · " + esc(cur.cond || "UNC") + ((cur.extras && cur.extras.length) ? ' <button type="button" class="nd-cnt" id="ndCopies">共 ' + (1 + cur.extras.length) + " 张</button>" : "");
+          ndStateEl.innerHTML = "已收录 · " + esc(rec.cond || "UNC") + ((rec.extras && rec.extras.length) ? ' <button type="button" class="nd-cnt" id="ndCopies">共 ' + (1 + rec.extras.length) + " 张</button>" : "");
           bindCopiesBtn();
         }
-        toast(state.owned[key].cond + " · " + (COND_DESC[state.owned[key].cond] || ""));
+        toast(rec.cond + " · " + (COND_DESC[rec.cond] || ""));
       });
 
       function bindField(sel, field, numeric) {
@@ -1207,6 +1251,7 @@
     if (!o) { toast("这张还没有收录"); return; }
     var extras = o.extras || [];
     var count = 1 + extras.length;
+    var manual = !!o.coverManual;
     var photo = hasPhoto(n, o);
     var artSizes = "(max-width: 520px) 30vw, 160px";
     var list = [{ cond: o.cond || "UNC", price: o.price, date: o.date, source: o.source, memo: o.memo, cover: true }];
@@ -1218,18 +1263,34 @@
       if (num(x.price)) meta += '<span class="nc-price">' + money(x.price) + "</span>";
       if (x.date) meta += '<span class="nc-date">' + esc(String(x.date).slice(5)) + "</span>";
       var setBtn = x.cover ? "" : '<button type="button" class="copy-cover-btn" data-set-cover="' + x.extraIndex + '">设为封面</button>';
+      var roleTitle = x.cover && manual ? ' title="你手动指定的封面，不会被自动替换"' : "";
       return '<div class="note-card copy-card owned' + (photo ? " has-photo" : "") + (n.legacy ? " legacy" : "") + '" role="button" tabindex="0" data-copy-index="' + i + '" style="--art:' + esc(n.color || "#6f8fa8") + '">' +
-        '<div class="nc-top"><span class="copy-role' + (x.cover ? " cover" : "") + '">' + (x.cover ? "封面" : "副本 " + (i + 1)) + '</span><span class="nc-rank copy-grade">' + esc(x.cond) + "</span></div>" +
+        '<div class="nc-top"><span class="copy-role' + (x.cover ? " cover" : "") + '"' + roleTitle + '>' + (x.cover ? "封面" : "副本 " + (i + 1)) + '</span><span class="nc-rank copy-grade">' + esc(x.cond) + "</span></div>" +
         '<div class="nc-art' + (photo ? " has-photo" : "") + '">' + artHtml(c, n, o, artSizes) + "</div>" +
         '<div class="nc-foot"><span class="nc-name">' + esc(n.label) + " " + esc(c.symbol || "") + "</span>" +
         '<span class="nc-sub">' + (meta || '<span class="nc-hint">未记价格</span>') + "</span>" + setBtn + "</div></div>";
     }).join("");
+    var intro = manual
+      ? "同一张钞票的不同品相；封面会显示在图鉴卡片上。你已手动指定封面，之后新增副本或修改品相不会自动替换。"
+      : "同一张钞票的不同品相；封面会显示在图鉴卡片上。默认按品相自动选最好的一张当封面。";
     var html = '<div class="sheet-head"><div class="sh-title">' + esc(c.name) + " " + esc(n.label) + " " + esc(c.symbol || "") +
       ' <span class="sh-sub">共 ' + count + " 张 · 点卡片编辑品相</span></div>" +
       '<button class="icon-btn js-close" aria-label="关闭">✕</button></div>' +
-      '<p class="hint tiny">同一张钞票的不同品相；封面会显示在图鉴卡片上，可把任意一张设为封面。</p>' +
+      '<div class="copies-intro"><p class="hint tiny">' + intro + '</p>' +
+      (manual ? '<button type="button" class="copy-auto-btn" data-auto-cover="1">恢复自动选封面</button>' : "") + "</div>" +
       '<div class="copies-grid">' + cards + "</div>";
     openSheet(html, function () {
+      var autoBtn = $("[data-auto-cover]", $("#sheet"));
+      if (autoBtn) autoBtn.addEventListener("click", function () {
+        var oo = state.owned[n.key];
+        if (!oo) return;
+        delete oo.coverManual;
+        var auto = autoCover(oo);
+        save();
+        refreshUnderlying();
+        toast(auto ? "已恢复自动选封面：" + (oo.cond || "UNC") : "已恢复自动选封面");
+        openCopiesSheet(countryId, noteId);
+      });
       var grid = $(".copies-grid", $("#sheet"));
       if (!grid) return;
       grid.addEventListener("click", function (ev) {
@@ -1247,9 +1308,10 @@
           oo.source = chosen.source || "";
           oo.memo = chosen.memo || "";
           oo.extras[idx] = old;
+          oo.coverManual = true;
           save();
           refreshUnderlying();
-          toast("已把 " + (oo.cond || "UNC") + " 设为封面");
+          toast("已手动把 " + (oo.cond || "UNC") + " 设为封面");
           openCopiesSheet(countryId, noteId);
           return;
         }

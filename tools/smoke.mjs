@@ -95,9 +95,10 @@ await ev("document.querySelector('#sheet .js-close').click(); 0"); await sleep(3
 ok((await ev("document.querySelector('.note-card.owned[data-note=\"500\"] .nc-price')?.textContent")) === "¥15", "关闭弹层后卡片同步显示新价格");
 ok((await ev("document.querySelector('.note-card.owned[data-note=\"500\"] .nc-rank')?.textContent")) === "XF", "关闭弹层后卡片同步显示新品相");
 
-// 同面额副本：数字标 + 品相总览
+// 同面额副本：数字标 + 品相总览 + 自动封面
 await ev("document.querySelector('.note-card.owned[data-note=\"500\"]').click(); 0"); await sleep(400);
 await ev("document.getElementById('addCopyBtn').click(); 0"); await sleep(400);
+ok((await state()).owned["LA:500"].cond === "UNC" && (await state()).owned["LA:500"].extras.length === 1 && (await state()).owned["LA:500"].extras[0].cond === "XF" && !(await state()).owned["LA:500"].coverManual, "新增更好品相副本会自动成为封面");
 await ev("document.getElementById('addCopyBtn').click(); 0"); await sleep(400);
 ok((await state()).owned["LA:500"].extras.length === 2, "可添加两张同面额副本");
 ok((await ev("!!document.getElementById('ndCopies')")) === true, "详情页共 N 张可点击");
@@ -105,9 +106,13 @@ await ev("document.getElementById('ndCopies').click(); 0"); await sleep(350);
 ok((await ev("document.querySelectorAll('.copies-grid .copy-card').length")) === 3, "详情页数字标显示 3 张品相卡");
 ok((await ev("document.querySelectorAll('.copies-grid .copy-card .note-photo').length")) === 3, "品相卡共用原钞票图片");
 await ev("document.querySelector('.copies-grid [data-set-cover]').click(); 0"); await sleep(400);
-ok((await state()).owned["LA:500"].cond === "UNC" && (await state()).owned["LA:500"].extras[0].cond === "XF", "设为封面会交换主卡与副本");
+ok((await state()).owned["LA:500"].cond === "XF" && (await state()).owned["LA:500"].extras[0].cond === "UNC" && (await state()).owned["LA:500"].coverManual === true, "手动设为封面后保留，不被自动替换");
+await ev("document.querySelector('[data-auto-cover]').click(); 0"); await sleep(400);
+ok((await state()).owned["LA:500"].cond === "UNC" && (await state()).owned["LA:500"].extras[0].cond === "XF" && !(await state()).owned["LA:500"].coverManual, "恢复自动后按品相选回 UNC 封面");
 await ev("document.querySelector('.copy-card[data-copy-index=\"1\"]').click(); 0"); await sleep(450);
 ok((await ev("!!document.querySelector('#copiesList .copy-item[data-ci=\"0\"].open')")) === true, "点品相卡打开对应副本编辑");
+await ev("document.querySelector('#condChips [data-cond=\"VF\"]').click(); 0"); await sleep(450);
+ok((await state()).owned["LA:500"].cond === "UNC" && (await state()).owned["LA:500"].extras[1].cond === "VF", "修改封面品相后，更好副本自动成为封面");
 await ev("document.querySelector('#sheet .js-close').click(); 0"); await sleep(350);
 ok((await ev("document.querySelector('.note-card.owned[data-note=\"500\"] .nc-cnt')?.textContent")) === "3", "卡片数字标显示 3 张");
 await ev("document.querySelector('.note-card.owned[data-note=\"500\"] .nc-cnt').click(); 0"); await sleep(350);

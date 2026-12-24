@@ -626,6 +626,10 @@ img.flag-img { object-fit: cover; background: #fff; display: block; }
 .copy-grade { font-size:11px; padding:1px 8px; }
 .copy-cover-btn { align-self:flex-start; margin-top:6px; border:2px solid var(--ink); border-radius:999px; background:#fff; color:var(--ink); font-weight:800; font-size:11px; line-height:1.4; padding:3px 9px; box-shadow:0 2px 0 var(--ink); cursor:pointer; }
 .copy-cover-btn:active { transform:translateY(2px); box-shadow:none; }
+.copies-intro { display:flex; align-items:flex-start; justify-content:space-between; gap:8px 12px; flex-wrap:wrap; margin-top:2px; }
+.copies-intro .hint { margin:0; flex:1 1 220px; }
+.copy-auto-btn { flex:0 0 auto; border:2px solid var(--ink); border-radius:999px; background:#fff; color:var(--ink); font-weight:800; font-size:11px; line-height:1.4; padding:4px 10px; box-shadow:0 2px 0 var(--ink); cursor:pointer; white-space:nowrap; }
+.copy-auto-btn:active { transform:translateY(2px); box-shadow:none; }
 .copy-item { display:flex; flex-wrap:wrap; align-items:center; border:2px solid #dfe3f8; border-radius:12px; padding:5px 8px; margin:6px 0; background:#f8f9ff; }
 .copy-sum { flex:1; min-width:0; display:flex; align-items:center; gap:8px; border:none; background:transparent; cursor:pointer; text-align:left; padding:3px 0; }
 .copy-no { font-weight:800; font-size:12px; color:var(--ink); white-space:nowrap; background:#e8ecff; border-radius:999px; padding:1px 8px; }
