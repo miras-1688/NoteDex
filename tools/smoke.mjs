@@ -114,6 +114,13 @@ ok((await ev("!!document.querySelector('#copiesList .copy-item[data-ci=\"0\"].op
 await ev("document.querySelector('#condChips [data-cond=\"VF\"]').click(); 0"); await sleep(450);
 ok((await state()).owned["LA:500"].cond === "UNC" && (await state()).owned["LA:500"].extras[1].cond === "VF", "修改封面品相后，更好副本自动成为封面");
 await ev("document.querySelector('#sheet .js-close').click(); 0"); await sleep(350);
+ok((await ev("document.querySelector('#dupChip')?.textContent.trim()")) === "重复多出 2", "地区页显示重复多出数量");
+await ev("document.querySelector('#dupChip').click(); 0"); await sleep(350);
+ok((await ev("document.querySelectorAll('.note-card.dup-card').length")) === 2 && (await ev("JSON.stringify([...document.querySelectorAll('.note-card.dup-card .nc-rank')].map(x=>x.textContent))")) === '["XF","VF"]' && (await ev("document.querySelectorAll('.note-card.dup-card .nc-dup').length")) === 2, "重复多出视图只显示非封面副本");
+await ev("document.querySelector('.note-card.dup-card').click(); 0"); await sleep(450);
+ok((await ev("!!document.querySelector('#copiesList .copy-item[data-ci=\"0\"].open')")) === true, "重复多出卡片可打开对应副本");
+await ev("document.querySelector('#sheet .js-close').click(); 0"); await sleep(350);
+await ev("document.querySelector('#cfSeg [data-cf=\"all\"]').click(); 0"); await sleep(350);
 ok((await ev("document.querySelector('.note-card.owned[data-note=\"500\"] .nc-cnt')?.textContent")) === "3", "卡片数字标显示 3 张");
 await ev("document.querySelector('.note-card.owned[data-note=\"500\"] .nc-cnt').click(); 0"); await sleep(350);
 ok((await ev("document.querySelectorAll('.copies-grid .copy-card').length")) === 3, "卡片数字标也能打开品相总览");
@@ -177,6 +184,10 @@ ok((await ev("(function(){var t=document.querySelector('#view-settings .about-li
 // 任一版集齐即算集齐（菲律宾纸钞版）
 await ev("location.hash='#/c/PH'; 0"); await sleep(500);
 for (let i = 0; i < 6; i++) { await ev("var b=document.querySelector('.note-card.locked .quick-add'); if(b) b.click(); 0"); await sleep(350); }
+await ev("document.querySelector('.note-card.owned').click(); 0"); await sleep(400);
+await ev("document.getElementById('addCopyBtn').click(); 0"); await sleep(400);
+await ev("document.querySelector('#sheet .js-close').click(); 0"); await sleep(400);
+ok((await ev("document.querySelector('#dupChip')?.textContent.trim()")) === "重复多出 1", "其他国家的多出副本也会自动出现");
 ok((await ev("!!document.querySelector('.cd-hero .stamp-done')")) === true, "任一版集齐（菲律宾纸钞版）显示集齐印章");
 await ev("location.hash='#/'; 0"); await sleep(500);
 await ev("var c=document.querySelector('#contChips [data-cont=\"all\"]'); if(c) c.click(); 0"); await sleep(350);

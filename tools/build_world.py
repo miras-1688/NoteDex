@@ -48,11 +48,6 @@ CONT_OF_CURATED = {"VN": "AS", "LA": "AS", "KH": "AS", "MM": "AS", "TH": "AS", "
                    "PH": "AS", "SG": "AS", "BN": "AS", "CN": "AS", "HK": "AS", "MO": "AS", "TW": "AS",
                    "JP": "AS", "US": "NA", "VE": "SA", "NZ": "OC", "ZA": "AF", "EG": "AF", "MA": "AF", "KE": "AF"}
 
-# 自动生成地区的说明文字覆盖（口径说明）
-NOTE_OVERRIDE = {
-    "EU": "6 个面额 · 含少见面额 · 现行第二版 Europa 系列（€1 / €2 为硬币、无纸币；€500 首版已停发）",
-}
-
 # 多国/地区共用的货币：合并成一张「货币区」卡片
 GROUP = {
     "EUR": ("EU",  "欧元区",       "EUROZONE",              "EU", "🇪🇺"),
@@ -321,9 +316,19 @@ if dups:
     seen = set()
     countries = [c for c in countries if not (c["id"] in seen or seen.add(c["id"]))]
 
+# 统一生成简短介绍：N 张（现行 X + 往期 Y），有少见面额时补一句
 for c in countries:
-    if c["id"] in NOTE_OVERRIDE:
-        c["note"] = NOTE_OVERRIDE[c["id"]]
+    curN = sum(1 for n in c["notes"] if not n.get("legacy"))
+    legN = len(c["notes"]) - curN
+    if curN and legN:
+        note = f"{len(c['notes'])} 张（现行 {curN} + 往期 {legN}）"
+    elif curN:
+        note = f"{len(c['notes'])} 张（现行 {curN}）"
+    else:
+        note = f"{len(c['notes'])} 张（往期 {legN}）"
+    if any(n.get("rare") for n in c["notes"]):
+        note += " · 含少见面额"
+    c["note"] = note
 
 # 排序：大洲顺序 → 英文名
 countries.sort(key=lambda c: (CONT_ORDER.index(c["continent"]) if c["continent"] in CONT_ORDER else 99,

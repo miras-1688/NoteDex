@@ -410,7 +410,7 @@
     dataContinents().forEach(function (ct) { byCont[ct.id] = { countries: 0, total: 0, owned: 0, completed: 0 }; });
     cat.forEach(function (c, ci) {
       c._idx = ci;
-      var o = 0, s = 0, req = 0;
+      var o = 0, s = 0, req = 0, dups = 0;
       var vers = {}, order = [];
       c.notes.forEach(function (n) {
         var ow = state.owned[n.key];
@@ -418,6 +418,7 @@
           var ex = (ow.extras && ow.extras.length) ? ow.extras : [];
           s += num(ow.price) + ex.reduce(function (a, x) { return a + num(x.price); }, 0);
           copies += 1 + ex.length;
+          dups += ex.length;
         }
         req++; // 往期版别按「特殊面额」计入总张数
         total++;
@@ -435,7 +436,7 @@
       var done = false;
       order.forEach(function (vk) { var v = vers[vk]; v.done = v.total > 0 && v.owned === v.total; if (v.done) done = true; });
       spent += s;
-      c._owned = o; c._spent = s; c._req = req;
+      c._owned = o; c._spent = s; c._req = req; c._dups = dups;
       c._vers = order.map(function (vk) { return vers[vk]; });
       c._done = done;
       if (done) completed++;
@@ -683,6 +684,26 @@
 
   /* ───────── 地区详情 ───────── */
   function eraText(n) { return n.era || n.legacy || ""; }
+  function copyFoot(x) {
+    return '<span class="nc-rank">' + esc(x.cond || "UNC") + "</span>" +
+      (num(x.price) ? '<span class="nc-price">' + money(x.price) + "</span>" : "") +
+      (x.date ? '<span class="nc-date">' + esc(String(x.date).slice(5)) + "</span>" : "");
+  }
+  function extraCard(c, n, j, ex, exIdx) {
+    var o = state.owned[n.key];
+    var photo = hasPhoto(n, o);
+    var tags = "";
+    if (n.mat) tags += "<i>" + esc(n.mat) + "</i>";
+    if (n.rare) tags += '<i class="rare">少见</i>';
+    return '<div class="note-card owned' + (photo ? " has-photo" : "") + (n.legacy ? " legacy" : "") + ' dup-card" role="button" tabindex="0" data-key="' + esc(n.key) + '" data-note="' + esc(n.id) + '" data-focus="' + (exIdx + 1) + '" style="--art:' + esc(n.color || "#6f8fa8") + '">' +
+      '<div class="nc-top"><span class="nc-no">No.' + pad2(j + 1) + ' <em class="nc-dup">副本 ' + (exIdx + 2) + '</em></span><span class="nc-tags">' + tags + "</span></div>" +
+      '<div class="nc-art' + (photo ? " has-photo" : "") + '">' + artHtml(c, n, o, "(max-width: 520px) 45vw, (max-width: 760px) 31vw, 220px") + '<span class="nc-stamp">✓</span></div>' +
+      '<div class="nc-foot">' +
+        '<span class="nc-name">' + esc(n.label) + " " + esc(c.symbol || "") + (n.issuer ? ' <em>· ' + esc(n.issuer) + "</em>" : "") + "</span>" +
+        '<span class="nc-sub">' + copyFoot(ex) + "</span>" +
+      "</div>" +
+    "</div>";
+  }
   function noteCard(c, n, j) {
     var o = state.owned[n.key];
     var wanted = !o && state.want && state.want[n.key];
@@ -693,9 +714,7 @@
     if (n.rare) tags += '<i class="rare">少见</i>';
     var foot;
     if (o) {
-      foot = '<span class="nc-rank">' + esc(o.cond || "UNC") + "</span>" +
-        (num(o.price) ? '<span class="nc-price">' + money(o.price) + "</span>" : "") +
-        (o.date ? '<span class="nc-date">' + esc(String(o.date).slice(5)) + "</span>" : "");
+      foot = copyFoot(o);
     } else {
       foot = '<span class="nc-hint">' + (wanted ? "♥ 在心愿单" : "点击查看") + "</span>";
     }
@@ -726,6 +745,7 @@
     var isDone = !!c._done;
     var pct = isDone ? 100 : (total ? Math.round(o / total * 100) : 0);
     var rows = [], mainItems = [], legacyGroups = [], legacyByLabel = {};
+    var dupMode = countryFilter === "dups";
     var IT = { "汇丰": "汇丰银行", "中银": "中国银行（香港）", "渣打": "渣打银行", "政府": "香港政府", "汇丰银行": "汇丰银行", "中国银行": "中国银行", "大西洋银行": "大西洋银行" };
     var curIdx = 0;
     c.notes.forEach(function (n) {
@@ -739,6 +759,11 @@
         var lj = lg.total;
         lg.total++;
         if (owned) lg.owned++;
+        if (dupMode) {
+          var lex = (owned && state.owned[n.key].extras) || [];
+          for (var li = 0; li < lex.length; li++) lg.items.push(extraCard(c, n, lj, lex[li], li));
+          return;
+        }
         if (countryFilter === "owned" && !owned) return;
         if (countryFilter === "missing" && owned) return;
         lg.items.push(noteCard(c, n, lj));
@@ -746,6 +771,15 @@
       }
       var j = curIdx;
       curIdx++;
+      if (dupMode) {
+        var cex = (owned && state.owned[n.key].extras) || [];
+        for (var ci = 0; ci < cex.length; ci++) {
+          var dupHtml = extraCard(c, n, j, cex[ci], ci);
+          rows.push(dupHtml);
+          mainItems.push({ issuer: n.issuer || "", html: dupHtml });
+        }
+        return;
+      }
       if (countryFilter === "owned" && !owned) return;
       if (countryFilter === "missing" && owned) return;
       var cardHtml = noteCard(c, n, j); rows.push(cardHtml); mainItems.push({ issuer: n.issuer || "", html: cardHtml });
@@ -754,9 +788,14 @@
     var curN = c.notes.filter(function (x) { return !x.legacy; }).length;
     var legN = c.notes.length - curN;
     var denomTxt = total + " 个面额" + (legN ? "（现行 " + curN + " + 往期 " + legN + "）" : "");
-    var versHtml = (c._vers && c._vers.length > 1) ? '<div class="cd-vers">' + c._vers.map(function (v) {
+    var dupN = c._dups || 0;
+    var versItems = (c._vers && c._vers.length > 1) ? c._vers.map(function (v) {
           return '<span class="ver-chip' + (v.done ? " on" : "") + '">' + (v.done ? "✓ " : "") + esc(v.label) + " " + v.owned + "/" + v.total + "</span>";
-        }).join("") + "</div>" : "";
+        }).join("") : "";
+    if (dupN) {
+      versItems += '<button type="button" class="ver-chip dup' + (countryFilter === "dups" ? " on" : "") + '" id="dupChip" aria-pressed="' + (countryFilter === "dups") + '" title="查看多出的重复钞票">重复多出 ' + dupN + "</button>";
+    }
+    var versHtml = versItems ? '<div class="cd-vers">' + versItems + "</div>" : "";
     var tint = esc(c.tint || "#5ab8ff");
     var html =
       '<div class="page-head">' +
@@ -768,8 +807,8 @@
         '<div class="cd-emb">' + flagHtml(c, "cd-flag") + '<span class="cd-sym">' + esc(c.symbol || "¤") + "</span></div>" +
         '<div class="cd-info">' +
           '<div class="cd-name">' + esc(c.name) + "</div>" +
-          '<div class="cd-cur">' + esc(c.cur || "货币") + " · " + esc(c.code || "") + " · " + denomTxt + "</div>" +
-          (c.note ? '<div class="cd-note">' + esc(c.note) + "</div>" : "") +
+          '<div class="cd-cur">' + esc(c.cur || "货币") + " · " + esc(c.code || "") + "</div>" +
+          '<div class="cd-note">' + esc(c.note || denomTxt) + "</div>" +
           '<div class="cd-prog"><div class="pbar"><i style="width:' + pct + '%"></i></div><span class="cd-prog-txt">' + (isDone ? "已集齐 ✓" : o + "/" + total) + "</span></div>" +
           versHtml +
         "</div>" +
@@ -794,12 +833,12 @@
             byI[k].items.push(x.html);
           });
           return secs.map(function (sec) {
-            return '<div class="issuer-head"><span class="issuer-title">' + esc(IT[sec.issuer] || sec.issuer) + '</span><span class="issuer-sub">现行流通 · ' + sec.items.length + " 张</span></div>" +
+            return '<div class="issuer-head"><span class="issuer-title">' + esc(IT[sec.issuer] || sec.issuer) + '</span><span class="issuer-sub">现行流通 · ' + (dupMode ? "多出 " : "") + sec.items.length + " 张</span></div>" +
               '<div class="notes-grid issuer-grid">' + sec.items.join("") + "</div>";
           }).join("");
         })()
         : (legacyShown.length && countryFilter !== "all" ? ""
-          : '<div class="empty"><span class="empty-emoji">🗂️</span>' + (countryFilter === "owned" ? "这个地区还没有收录的纸币" : countryFilter === "missing" ? "太棒了，这个地区已经集齐！" : "这个地区还没有面额，点下面添加吧") + "</div>")) +
+          : '<div class="empty"><span class="empty-emoji">🗂️</span>' + (countryFilter === "dups" ? "这个地区没有多出的重复钞票" : countryFilter === "owned" ? "这个地区还没有收录的纸币" : countryFilter === "missing" ? "太棒了，这个地区已经集齐！" : "这个地区还没有面额，点下面添加吧") + "</div>")) +
       (legacyShown.length ? legacyShown.map(function (g) {
           var yrs = [];
           (g.eras || []).forEach(function (t) { (String(t).match(/\d{4}/g) || []).forEach(function (y) { yrs.push(+y); }); });
@@ -810,7 +849,7 @@
             '<div class="legacy-head"><span class="legacy-pill">' +
               '<span class="lp-name">⟲ ' + esc(g.label) + (g.issuer ? " · " + esc(IT[g.issuer] || g.issuer) : "") + "</span>" +
               (ytxt ? '<span class="lp-years">' + esc(ytxt) + "</span>" : "") +
-              '<span class="lp-prog">已收 ' + g.owned + "/" + g.total + "</span>" +
+              '<span class="lp-prog">' + (dupMode ? "多出 " + g.items.length + " 张" : "已收 " + g.owned + "/" + g.total) + "</span>" +
             "</span></div>" +
             '<div class="notes-grid">' + g.items.join("") + "</div>" +
           "</div>";
@@ -828,6 +867,12 @@
       var b = ev.target.closest("[data-cf]");
       if (!b) return;
       countryFilter = b.getAttribute("data-cf");
+      renderCountry(id);
+      hydratePhotos(el);
+    });
+    var dupChip = $("#dupChip");
+    if (dupChip) dupChip.addEventListener("click", function () {
+      countryFilter = countryFilter === "dups" ? "all" : "dups";
       renderCountry(id);
       hydratePhotos(el);
     });
@@ -849,13 +894,13 @@
           return;
         }
         var card = ev.target.closest(".note-card");
-        if (card) openNoteSheet(c.id, card.getAttribute("data-note"));
+        if (card) openNoteSheet(c.id, card.getAttribute("data-note"), +card.getAttribute("data-focus") || 0);
       });
       grid.addEventListener("keydown", function (ev) {
         if (ev.key !== "Enter" && ev.key !== " ") return;
         if (ev.target.closest("button, a, input, select, textarea")) return;
         var card = ev.target.closest(".note-card");
-        if (card) { ev.preventDefault(); openNoteSheet(c.id, card.getAttribute("data-note")); }
+        if (card) { ev.preventDefault(); openNoteSheet(c.id, card.getAttribute("data-note"), +card.getAttribute("data-focus") || 0); }
       });
     });
     var addBtn = $("#addNote");
@@ -1271,8 +1316,8 @@
         '<span class="nc-sub">' + (meta || '<span class="nc-hint">未记价格</span>') + "</span>" + setBtn + "</div></div>";
     }).join("");
     var intro = manual
-      ? "同一张钞票的不同品相；封面会显示在图鉴卡片上。你已手动指定封面，之后新增副本或修改品相不会自动替换。"
-      : "同一张钞票的不同品相；封面会显示在图鉴卡片上。默认按品相自动选最好的一张当封面。";
+      ? "已手动指定封面，之后不会自动替换。"
+      : "点卡片看品相；默认自动选最好品相当封面。";
     var html = '<div class="sheet-head"><div class="sh-title">' + esc(c.name) + " " + esc(n.label) + " " + esc(c.symbol || "") +
       ' <span class="sh-sub">共 ' + count + " 张 · 点卡片编辑品相</span></div>" +
       '<button class="icon-btn js-close" aria-label="关闭">✕</button></div>' +
