@@ -147,6 +147,11 @@ NoteDex/
 - 代码与文档：[MIT](LICENSE)
 - 内置照片：见上方「图片来源与版权」
 
+## 贡献者
+
+- **[@miras-1688](https://github.com/miras-1688)** — 设计、数据整理与校对、照片采集与拍摄、测试
+- **DeepSeek** — 代码实现
+
 ## English
 
 **NoteDex** is a lightweight anime card-binder style world banknote collection dex — a pure static, zero-dependency PWA covering **152 countries/regions, 1811 denominations and 1811 real banknote photos** (pure white background, rectified, uniform 640×320). Track condition, price, date, source and notes; wishlist; custom notes/regions; batch photo import; JSON backup; optional Cloudflare Worker sync. Code MIT licensed; see `CREDITS.json` for photo credits.
