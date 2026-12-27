@@ -3,17 +3,18 @@
  * 图片 / 国旗 / 字体：独立长期缓存（7 天内直接命中，过期后台更新），不随程序版本清理
  * 个人数据在 localStorage / 同步 API，本机照片在 IndexedDB，均不进 Cache Storage
  */
-const SHELL_VERSION = "notedex-shell-v99";
+const SHELL_VERSION = "notedex-shell-v100";
 const ASSET_CACHE = "notedex-assets-v1";
 const ASSET_TTL = 7 * 24 * 60 * 60 * 1000;
 const SHELL = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
-  "./assets/app.css?v=99",
-  "./assets/app.js?v=99",
-  "./assets/data.js?v=99",
-  "./assets/fonts/fonts.css?v=99",
+  "./assets/app.css?v=100",
+  "./assets/collection-theme.css?v=100",
+  "./assets/app.js?v=100",
+  "./assets/data.js?v=100",
+  "./assets/fonts/fonts.css?v=100",
   "./assets/app.ico",
   "./assets/apple-touch-icon.png",
   "./assets/icon-192.png",

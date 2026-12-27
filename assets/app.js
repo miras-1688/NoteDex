@@ -171,7 +171,9 @@
       rare: !!raw.rare,
       color: safeColor(raw.color, "#6f8fa8")
     };
-    if (typeof raw.img === "string" && raw.img.length <= 200 && /^(assets\/|https?:\/\/|data:image\/)/i.test(raw.img)) out.img = raw.img;
+    if (typeof raw.img === "string" &&
+        ((raw.img.length <= 200 && /^(assets\/|https?:\/\/)/i.test(raw.img)) ||
+         (raw.img.length <= PHOTO_URL_MAX && /^data:image\/(webp|png|jpeg);base64,[a-z0-9+/=]+$/i.test(raw.img)))) out.img = raw.img;
     ["legacy", "era", "ver"].forEach(function (k) { var v = cleanStr(raw[k], 30); if (v) out[k] = v; });
     if (raw.vset) out.vset = true;
     return out;
@@ -500,6 +502,17 @@
       "</svg>" +
       '<span class="art-val' + (String(n.label).length >= 6 ? " sm" : "") + '">' + esc(n.label) + "</span>";
   }
+  // 部分发行系列采用竖版设计。保留源图，展示时恢复纸币的阅读方向。
+  function photoTurn(c, n) {
+    if (c.id === "AW" && ["10", "25", "50", "100"].indexOf(n.id) >= 0) return "natural";
+    if (c.id === "AW" && n.id === "200") return "ccw";
+    if (c.id === "VE") return "cw";
+    if (c.id === "BB" && ["2", "5", "10", "20", "50", "100"].indexOf(n.id) >= 0) return n.id === "5" ? "cw" : "ccw";
+    if (c.id === "CV" && ["500-old", "2000-old", "5000-old"].indexOf(n.id) >= 0) return "cw";
+    if (c.id === "IL" && /-old$/.test(n.id)) return "cw";
+    if (c.id === "CH" && ["10-old", "50-old"].indexOf(n.id) >= 0) return "half";
+    return "";
+  }
   function builtinPhotoHtml(c, n, sizes) {
     var alt = esc(c.name + " " + n.label);
     var attrs = 'src="' + esc(n.img) + '" alt="' + alt + '" loading="lazy" decoding="async"';
@@ -507,7 +520,9 @@
     if (m && !/-400$/.test(m[1])) {
       attrs += ' srcset="' + esc(m[1] + "-400.webp") + ' 400w, ' + esc(n.img) + ' 640w" sizes="' + esc(sizes || "220px") + '" data-fallback="' + esc(n.img) + '"';
     }
-    return '<img class="note-photo" ' + attrs + ">";
+    var turn = photoTurn(c, n);
+    var image = '<img class="note-photo" ' + attrs + (turn ? ' data-turn="' + turn + '"' : "") + ">";
+    return turn ? '<span class="portrait-frame turn-' + turn + '">' + image + "</span>" : image;
   }
   function artHtml(c, n, o, sizes) {
     if (o && localPhotos.has(n.key)) {
@@ -545,7 +560,7 @@
       renderHome();
       $("#view-home").classList.add("active");
     }
-    $all("#tabbar a").forEach(function (a) { a.classList.toggle("active", a.getAttribute("data-tab") === tab); });
+    $all("#tabbar a").forEach(function (a) { var active = a.getAttribute("data-tab") === tab; a.classList.toggle("active", active); if (active) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
     window.scrollTo(0, 0);
     hydratePhotos(document);
   }
@@ -603,8 +618,8 @@
       "</div>" +
       '<div class="controls">' +
         '<div class="searchbox"><span class="sb-ico">🔍</span><input id="q" type="search" placeholder="搜索国家 / 地区 / 货币代码，如 日本、JP、EUR" value="' + esc(homeQuery) + '" autocomplete="off" aria-label="搜索"><button class="sb-clear" id="qClear" hidden aria-label="清除">✕</button></div>' +
-        '<div class="chip-row" id="contChips">' + contChips + "</div>" +
-        '<div class="chip-row status-row" id="statusChips">' + statusChips + "</div>" +
+        '<div class="filter-line"><span class="filter-label" aria-hidden="true">地区</span><div class="chip-row" id="contChips" role="group" aria-label="按地区筛选">' + contChips + "</div></div>" +
+        '<div class="filter-line"><span class="filter-label" aria-hidden="true">状态</span><div class="chip-row status-row" id="statusChips" role="group" aria-label="按收录状态筛选">' + statusChips + "</div></div>" +
       "</div>" +
       '<div id="homeList"></div>' +
       '<button class="btn btn-ghost wide" id="addCountry">＋ 添加自定义地区</button>';
@@ -612,6 +627,7 @@
     var el = $("#view-home");
     el.innerHTML = html;
 
+    $all(".filter-line .chip", el).forEach(function (b) { b.setAttribute("aria-pressed", String(b.classList.contains("on"))); });
     var q = $("#q");
     q.addEventListener("input", function () {
       homeQuery = q.value;
@@ -623,14 +639,14 @@
       var b = ev.target.closest("[data-cont]");
       if (!b) return;
       homeCont = b.getAttribute("data-cont");
-      $all("#contChips .chip").forEach(function (x) { x.classList.toggle("on", x === b); });
+      $all("#contChips .chip").forEach(function (x) { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", String(x === b)); });
       renderHomeList();
     });
     $("#statusChips").addEventListener("click", function (ev) {
       var b = ev.target.closest("[data-status]");
       if (!b) return;
       homeStatus = b.getAttribute("data-status");
-      $all("#statusChips .chip").forEach(function (x) { x.classList.toggle("on", x === b); });
+      $all("#statusChips .chip").forEach(function (x) { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", String(x === b)); });
       renderHomeList();
     });
     $("#addCountry").addEventListener("click", openAddCountrySheet);
@@ -983,15 +999,43 @@
     setTimeout(function () { if (!sheetOpen) { wrap.hidden = true; $("#sheet").innerHTML = ""; } }, 220);
   }
 
-  function openLightbox(src, caption) {
+  var lightboxTicket = 0;
+  function openLightbox(src, caption, turn) {
     if (!src) return;
+    var ticket = ++lightboxTicket;
     $("#lbImg").src = src;
+    if (turn) {
+      var image = new Image();
+      image.onload = function () {
+        if (ticket !== lightboxTicket) return;
+        try {
+          var canvas = document.createElement("canvas");
+          var ctx = canvas.getContext("2d");
+          var w = image.naturalWidth, h = image.naturalHeight;
+          if (turn === "natural") {
+            canvas.width = Math.round(w * 180 / 640); canvas.height = h;
+            ctx.drawImage(image, Math.round(w * 230 / 640), 0, canvas.width, h, 0, 0, canvas.width, h);
+          } else if (turn === "half") {
+            canvas.width = w; canvas.height = h;
+            ctx.translate(w, h); ctx.rotate(Math.PI); ctx.drawImage(image, 0, 0);
+          } else {
+            canvas.width = h; canvas.height = w;
+            if (turn === "cw") { ctx.translate(h, 0); ctx.rotate(Math.PI / 2); }
+            else { ctx.translate(0, w); ctx.rotate(-Math.PI / 2); }
+            ctx.drawImage(image, 0, 0);
+          }
+          $("#lbImg").src = canvas.toDataURL("image/webp", .92);
+        } catch (e) { /* 保留原图 */ }
+      };
+      image.src = src;
+    }
     $("#lbCap").textContent = caption || "";
     $("#lightbox").hidden = false;
     document.body.classList.add("no-scroll");
     $("#lbClose").focus();
   }
   function closeLightbox() {
+    lightboxTicket++;
     $("#lightbox").hidden = true;
     if (!sheetOpen) document.body.classList.remove("no-scroll");
   }
@@ -1281,7 +1325,7 @@
       var art = $("#ndArt");
       if (art) art.addEventListener("click", function () {
         var img = art.querySelector("img.note-photo");
-        if (img && img.src) openLightbox(img.src, cap);
+        if (img && img.src) openLightbox(img.src, cap, img.getAttribute("data-turn"));
       });
 
       var rm = $("#ndRemove");
@@ -1857,6 +1901,7 @@
           '<button class="btn btn-ghost" id="impBtn">导入 JSON</button>' +
         "</div>" +
         '<input type="file" id="impFile" accept="application/json,.json" hidden>' +
+        '<p class="hint tiny">私人条目文件可在连接同步空间后导入，合并时保留现有收藏。</p>' +
         (hiddenCount ? '<div class="btn-row"><button class="btn btn-ghost" id="restoreHidden">恢复已隐藏的 ' + hiddenCount + " 个预设面额</button></div>" : "") +
         '<p class="hint tiny">数据保存在这台设备的浏览器里，换设备 / 清缓存前记得导出备份。完整 JSON 备份包含本机上传的照片。导入完整备份会替换本机照片。</p>' +
         '<div class="btn-row"><button class="btn-text danger" id="clearBtn">清空本机数据</button></div>' +
@@ -1868,7 +1913,7 @@
           "<li><b>怎么算集齐</b>：每个地区分「现行版」和各「上一版」；<b>任意一个版本收齐，该地区就算集齐</b>（例如只收齐现行版或只收齐上一版都算），往期补遗/纪念钞不计入版本。</li>" +
           "<li><b>只按面额算</b>：同一版别内不区分年份与签名；纪念钞、硬币与辅币不计入。</li>" +
           "<li><b>少见面额</b>：标有「少见」的面额仍计入全套，但会单独提示（如老挝 500 基普、美国 2 美元、台湾 200 / 2,000 元）。</li>" +
-          "<li><b>纸币照片</b>：内置 " + statPhotos + " 张真钞正面照片、覆盖 " + statPhotoRegions + " 个国家/地区（越南等 17 张为作者自摄，美元为公共领域，老挝部分为 CC BY-SA 4.0，其余为公开网页参考图；统一纯白底、摆正、640×320），出处见 <code>assets/img/notes/CREDITS.json</code>。收进图鉴后卡片会用对应纸币色块的动漫卡框展示照片；还没有内置照片的面额，未收录时显示「?」占位卡、收录后显示卡通卡面，可用面额详情页的 📷 换照片 / 🔗 图片链接，或地区页的「批量加照片」一次选多张（文件名带面额数字自动匹配），都会统一成 2:1（640×320）横版并只保存在本机。</li>" +
+          "<li><b>纸币照片</b>：内置 " + statPhotos + " 张参考照片，覆盖 " + statPhotoRegions + " 个国家/地区。来源与授权说明见 <code>assets/img/notes/CREDITS.json</code>。部分竖版纸币按阅读方向展示。也可在面额详情中添加本机照片或图片链接。</li>" +
           "<li><b>数据说明</b>：面额表整理自开源数据（mledoze/countries、iso4217-currencies-data）并人工校对部分地区，仅供参考；发现出入可在地区页自行增删面额。</li>" +
         "</ul>" +
         '<p class="hint tiny center">NoteDex · 开源动漫卡册风纸币图鉴 · MIT License</p>' +
@@ -2101,6 +2146,21 @@
     try {
       if (file.size > BACKUP_MAX) throw new Error("备份超过 64 MB");
       var raw = JSON.parse(await file.text()), full = raw && raw.format === "notedex-backup" && raw.version === 2;
+      if (raw && raw.format === "notedex-private-item" && raw.version === 1) {
+        if (!connected()) throw new Error("请先连接你的同步空间");
+        var cid = raw.countryId, note = cleanNote(raw.note);
+        if (!COUNTRY_ID_RE.test(cid || "") || !note ||
+            !(window.NOTEDEX_DATA.countries || []).some(function (c) { return c.id === cid; })) throw new Error("私人条目格式错误");
+        var list = state.extraNotes[cid] || [];
+        if (list.some(function (n) { return n.id === note.id; }) ||
+            window.NOTEDEX_DATA.countries.some(function (c) { return c.id === cid && c.notes.some(function (n) { return n.id === note.id; }); })) {
+          toast("该条目已存在，未覆盖"); return;
+        }
+        if (!confirm("将此私人条目加入当前同步空间？现有收藏会保留。")) return;
+        if (!state.extraNotes[cid]) state.extraNotes[cid] = [];
+        state.extraNotes[cid].push(note);
+        save(); route(); toast("私人条目已加入当前同步空间"); return;
+      }
       var incoming = full ? raw.state : raw;
       if (!incoming || incoming.v !== 1 || !incoming.owned || typeof incoming.owned !== "object" || Array.isArray(incoming.owned)) throw new Error("格式错误");
       var normalized = normalizeState(incoming), entries = full ? decodeBackupPhotos(raw.photos) : null;
