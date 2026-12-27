@@ -521,7 +521,7 @@
   "credit": "香港 10 纸币正面 · 来源网页 basemoney.ru",
   "source": "https://basemoney.ru/territory/?countries=32&id=66",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
-  "series": "政府 10 元塑料袋"
+  "series": "政府 10 元聚合物钞"
  },
  "HK:20-hsbc": {
   "img": "assets/img/notes/HK-20-hsbc.webp",
@@ -2721,7 +2721,8 @@
   "credit": "纸币正面 · 来源网页 abanknote.com",
   "source": "https://www.abanknote.com/banknote/oman/100/baisa/2020/8278",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
-  "series": "现行版（2020）"
+  "series": "现行版（2020）",
+  "verification": "https://www.abanknote.com/banknote/oman/100/baisa/2020/8278"
  },
  "AL:1000": {
   "img": "assets/img/notes/AL-1000.webp",
@@ -3622,14 +3623,8 @@
   "credit": "越南 100 盾纪念钞（国家银行成立 65 周年）正面 · 作者自摄",
   "source": "",
   "license": "作者自摄",
-  "series": "纪念钞 2016"
- },
- "US:2-gold": {
-  "img": "assets/img/notes/US-2-gold.webp",
-  "credit": "美国 2 美元金箔纪念版（非流通工艺品）正面 · 作者自摄",
-  "source": "",
-  "license": "作者自摄",
-  "series": "金箔纪念版（工艺纪念品）"
+  "series": "纪念钞 2016",
+  "verification": "https://en.nhandan.vn/state-bank-of-vietnam-issues-commemorative-banknote-to-mark-65th-anniversary-post40806.html"
  },
  "MX:20": {
   "img": "assets/img/notes/MX-20.webp",
@@ -4042,7 +4037,8 @@
   "credit": "苏里南 2.5 纸币正面 · 来源网页 abanknote.com",
   "source": "https://www.abanknote.com/banknote/suriname/2/dollars/2004/7190",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
-  "series": "现行流通版"
+  "series": "现行流通版",
+  "verification": "https://www.pmgnotes.com/priceguide/world-note-prices.aspx?deid=1804273&subcat=2004-issue"
  },
  "SR:5": {
   "img": "assets/img/notes/SR-5.webp",
@@ -12665,5 +12661,13 @@
   "source": "https://www.abanknote.com/banknote/iran/1000000/rials/2008/7851",
   "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
   "series": "上一版（2008）"
+ },
+ "JP:2000": {
+  "img": "assets/img/notes/JP-2000.webp",
+  "credit": "日本银行 / Wikimedia Commons · D 系列 2,000 日元正面",
+  "source": "https://commons.wikimedia.org/wiki/File:2000_yen_banknote_(Series_D),_obverse.png",
+  "license": "PD-Japan-exempt（日本；见来源页）",
+  "file": "2000 yen banknote (Series D), obverse.png",
+  "series": "D 系列（2000）"
  }
 }

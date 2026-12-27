@@ -11,6 +11,20 @@ const fail = (msg) => errors.push(msg);
 const read = (rel) => fs.readFileSync(path.join(ROOT, rel), "utf8");
 const exists = (rel) => fs.existsSync(path.join(ROOT, rel));
 
+function webpSize(rel) {
+  const b = fs.readFileSync(path.join(ROOT, rel));
+  if (b.length < 30 || b.toString("ascii", 0, 4) !== "RIFF" || b.toString("ascii", 8, 12) !== "WEBP") return null;
+  const type = b.toString("ascii", 12, 16);
+  if (type === "VP8X") return [1 + b.readUIntLE(24, 3), 1 + b.readUIntLE(27, 3)];
+  if (type === "VP8 " && b[23] === 0x9d && b[24] === 0x01 && b[25] === 0x2a)
+    return [b.readUInt16LE(26) & 0x3fff, b.readUInt16LE(28) & 0x3fff];
+  if (type === "VP8L" && b[20] === 0x2f) {
+    const bits = b.readUInt32LE(21);
+    return [1 + (bits & 0x3fff), 1 + ((bits >>> 14) & 0x3fff)];
+  }
+  return null;
+}
+
 // 1) 版本号：sw.js 的 SHELL_VERSION 必须与 index.html 的所有 ?v= 一致
 const sw = read("sw.js");
 const vm2 = sw.match(/notedex-shell-v(\d+)/);
@@ -35,6 +49,8 @@ const data = ctx.window.NOTEDEX_DATA;
 if (!data || !Array.isArray(data.countries)) {
   fail("window.NOTEDEX_DATA.countries 不存在");
 } else {
+  const credits = JSON.parse(read("assets/img/notes/CREDITS.json"));
+  const imagePaths = new Set();
   const keys = new Set();
   let notes = 0, withImg = 0, withThumb = 0;
   const missingImg = [], missingThumb = [], missingFlag = [], badIds = [], dupKeys = [];
@@ -49,12 +65,21 @@ if (!data || !Array.isArray(data.countries)) {
       if (keys.has(key)) dupKeys.push(key);
       keys.add(key);
       if (!n.img) { missingImg.push(key + "（无 img）"); continue; }
+      if (imagePaths.has(n.img)) fail("多个面额共用照片: " + n.img);
+      imagePaths.add(n.img);
+      const credit = credits[key];
+      if (!credit || credit.img !== n.img) fail("照片署名与面额不匹配: " + key);
+      else if (!credit.source && !/自摄/.test(credit.license || "")) fail("照片缺少来源: " + key);
       if (!exists(n.img)) { missingImg.push(n.img); continue; }
+      if (String(webpSize(n.img)) !== "640,320") fail("原图格式或尺寸异常: " + n.img);
       withImg++;
       const m = n.img.match(/^(assets\/img\/notes\/.+)\.webp$/);
       if (m) {
         const tp = m[1] + "-400.webp";
-        if (exists(tp)) withThumb++;
+        if (exists(tp)) {
+          withThumb++;
+          if (String(webpSize(tp)) !== "400,200") fail("缩略图格式或尺寸异常: " + tp);
+        }
         else missingThumb.push(tp);
       } else {
         missingThumb.push(n.img + "（不是 webp，无法生成 -400 缩略图）");
@@ -67,6 +92,17 @@ if (!data || !Array.isArray(data.countries)) {
   if (missingThumb.length) fail("缺少 400w 缩略图 (" + missingThumb.length + "): " + missingThumb.slice(0, 5).join(", ") + "；请运行 python tools/make_thumbs.py");
   if (missingFlag.length) fail("缺少国旗 (" + missingFlag.length + "): " + missingFlag.slice(0, 5).join(", "));
   if (data.continents && data.continents.length !== 6) fail("大洲数量不是 6: " + (data.continents ? data.continents.length : "无"));
+  for (const key of Object.keys(credits)) if (!keys.has(key)) fail("署名缺少对应面额: " + key);
+  // 根据发行机构资料维护的面额下限。来源见 docs/image-audit.md。
+  const required = {
+    US: ["1","2","5","10","20","50","100"],
+    JP: ["1000","2000","5000","10000"],
+    EU: ["5","10","20","50","100","200","500-old"],
+    AW: ["10","25","50","100","200"],
+    BB: ["2","5","10","20","50","100"]
+  };
+  for (const [id, ids] of Object.entries(required))
+    for (const nid of ids) if (!keys.has(id + ":" + nid)) fail("基准面额缺失: " + id + ":" + nid);
   console.log("数据: " + data.countries.length + " 个地区 / " + notes + " 个面额 / " + withImg + " 张照片 / " + withThumb + " 张 400w 缩略图");
 }
 

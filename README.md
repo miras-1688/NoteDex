@@ -1,159 +1,95 @@
 <div align="center">
 
-<img src="assets/icon-192.png" width="88" alt="NoteDex 图标：一张像素风味金框纸币">
+<img src="assets/icon-192.png" width="80" alt="NoteDex 图标">
 
 # NoteDex · 世界纸币图鉴
 
-### 把全世界的流通纸币，一张一张收进卡册。
+把世界纸币收进自己的数字卡册。
 
-**152 个国家和地区 · 1811 个面额 · 1811 张真钞照片**
+[**打开在线图鉴**](https://miras-1688.github.io/NoteDex/) · [功能介绍](#功能) · [本地运行](#本地运行) · [云同步部署](#云同步部署) · [图片来源](#数据与图片来源)
 
-[💴 **立即打开在线图鉴**](https://miras-1688.github.io/NoteDex/)　·　[🖼️ 照片规范](#照片规范)　·　[☁️ 云同步](#云同步可选)
+[![检查](https://github.com/miras-1688/NoteDex/actions/workflows/check.yml/badge.svg)](https://github.com/miras-1688/NoteDex/actions/workflows/check.yml) [![MIT](https://img.shields.io/badge/代码许可-MIT-blue)](LICENSE) ![PWA](https://img.shields.io/badge/PWA-本地优先-2b2d5b)
 
-<p align="center">
-  <img src="docs/cartoon/regions.svg" height="60" alt="€ 152 个国家 / 地区">
-  <img src="docs/cartoon/denominations.svg" height="60" alt="$ 1811 个纸币面额">
-  <img src="docs/cartoon/photos.svg" height="60" alt="¥ 1811 张真钞照片">
-  <img src="docs/cartoon/current.svg" height="60" alt="₩ 941 个现行流通面额"><br>
-  <img src="docs/cartoon/covered.svg" height="60" alt="₹ 152 个地区有真钞照片">
-  <img src="docs/cartoon/pwa.svg" height="60" alt="£ PWA 离线可用">
-  <img src="docs/cartoon/license.svg" height="60" alt="Fr MIT 开源许可">
-  <img src="docs/cartoon/deps.svg" height="60" alt="₫ 0 第三方依赖">
-</p>
+[![美国纸币卡册界面](docs/og-cover.jpg)](https://miras-1688.github.io/NoteDex/)
 
-<sub>纯静态 HTML / CSS / JavaScript · 零依赖 · 不用注册 · 本地优先 · 可选云同步 · MIT</sub>
-
-<a href="https://miras-1688.github.io/NoteDex/">
-  <img src="docs/us.png" width="920" alt="NoteDex 美国地区页：1 / 2 / 5 / 10 / 20 / 50 / 100 美元 + 金箔 2 美元纪念版">
-</a>
-
-<sub>打开网页就能用；手机 / 平板浏览器里「添加到主屏幕」，离线也能翻卡册。<br>觉得好用的话，点个 ⭐ Star 支持一下～</sub>
+<sub>152 个国家和地区 · 1811 个面额 · 纯静态网页 · 支持安装到主屏幕</sub>
 
 </div>
 
-## 展示界面｜九大货币
+## 功能
 
-<table>
-  <tr>
-    <td align="center"><strong>美元 · 100</strong><br><img src="assets/img/notes/US-100.webp" width="190" alt="美国 100 美元纸币正面"></td>
-    <td align="center"><strong>欧元 · 100</strong><br><img src="assets/img/notes/EU-100.webp" width="190" alt="欧元区 100 欧元纸币正面"></td>
-    <td align="center"><strong>英镑 · 50</strong><br><img src="assets/img/notes/GB-50.webp" width="190" alt="英国 50 英镑纸币正面"></td>
-  </tr>
-  <tr>
-    <td align="center"><strong>日元 · 10,000</strong><br><img src="assets/img/notes/JP-10000.webp" width="190" alt="日本 10,000 日元纸币正面"></td>
-    <td align="center"><strong>人民币 · 100</strong><br><img src="assets/img/notes/CN-100.webp" width="190" alt="中国 100 元人民币纸币正面"></td>
-    <td align="center"><strong>瑞士法郎 · 100</strong><br><img src="assets/img/notes/CH-100.webp" width="190" alt="瑞士 100 法郎纸币正面"></td>
-  </tr>
-  <tr>
-    <td align="center"><strong>澳元 · 100</strong><br><img src="assets/img/notes/AU-100.webp" width="190" alt="澳大利亚 100 澳元纸币正面"></td>
-    <td align="center"><strong>加元 · 100</strong><br><img src="assets/img/notes/CA-100.webp" width="190" alt="加拿大 100 加元纸币正面"></td>
-    <td align="center"><strong>港币 · 1,000</strong><br><img src="assets/img/notes/HK-1000-hsbc.webp" width="190" alt="香港 1,000 港元纸币正面"></td>
-  </tr>
-</table>
+- 按地区、货币代码和收藏状态查找纸币，浏览现行与往期版别。
+- 为同面额的多张纸币分别记录品相、价格、日期与备注，管理心愿单。
+- 添加自定义地区和面额，上传本机照片或填写图片链接。
+- 查看收藏进度与花费统计，导出包含本机照片的 JSON 备份。
+- 支持 PWA 和可选云同步。离线时可使用已缓存的内容，首次访问的图片和字体需要联网加载。
 
-<p align="center"><sub>九大货币真钞正面：美元 · 欧元 · 英镑 · 日元 · 人民币 · 瑞士法郎 · 澳元 · 加元 · 港币 —— 纯白底、摆正平视、统一 640×320</sub></p>
+<details>
+<summary>查看界面截图</summary>
 
-> 内置 **1811 张**真钞正面照片，覆盖 **152 个国家 / 地区**（全部地区 100% 配图），全部走同一套处理管线（见[照片规范](#照片规范)）。
+![图鉴首页](docs/hero.png)
 
-## 核心体验
+| 地区详情 | 手机界面 |
+| --- | --- |
+| ![美国地区页](docs/us.png) | ![手机首页](docs/m-home.png) |
 
-- **按大洲逛全世界**：152 个国家和地区、1811 个面额（现行流通 941 + 往期版别 870，全部计入收藏张数；每个地区分现行版与各上一版，任意一版集齐即算该地区集齐）；可按大洲 / 状态筛选，搜索国家、英文名或货币代码
-- **记录每张钞**：品相（UNC / AUNC / XF / VF / F）、到手价、到手日期、入手渠道、备注、心愿单；同一面额可加多张副本分开记，点卡片上的数字标可一次看全部品相，默认自动把更好品相设为封面；手动指定后以你的选择为准，可随时恢复自动；地区页的「重复多出」会汇总该国所有非封面副本，按面额顺序与主图鉴同款卡片展示
-- **自由增删**：任意地区可添加自定义面额、新建自定义地区；隐藏预设面额后一键恢复
-- **照片三件套**：📷 换照片（自动统一成 640×320）、🔗 图片链接（随云同步）、📷 批量加照片（按文件名里的面额数字自动匹配）；本机照片存在 IndexedDB，不上传
-- **统计**：总完成度、累计花费、平均每张（按实物张数，含副本）、分大洲进度、最近入手、心愿单
-- **PWA + 本地优先**：可安装到主屏、离线可用；数据存在 `localStorage`，支持 JSON 导出 / 导入，可选 Cloudflare Worker 云同步
+</details>
 
-## 怎么用
+## 本地运行
 
-1. 打开 [在线版](https://miras-1688.github.io/NoteDex/)，无需注册或安装
-2. 点进地区，点面额卡「收进图鉴」；卡片右下角绿色 **＋** 可一键快速收录
-3. 没收录的先加 ♡ 心愿单；统计页看完成度与花费
-4. 手机 / 平板浏览器菜单里「添加到主屏幕」，像 App 一样离线使用
-
-## 内置地区分布
-
-| 大洲 | 地区 | 面额 | 已内置照片 |
-| --- | ---: | ---: | --- |
-| 亚洲 | 49 | 653 | 653 张（49 个地区） |
-| 欧洲 | 20 | 233 | 233 张（20 个地区） |
-| 非洲 | 42 | 433 | 433 张（42 个地区） |
-| 北美洲 | 20 | 255 | 255 张（20 个地区） |
-| 南美洲 | 12 | 145 | 145 张（12 个地区） |
-| 大洋洲 | 9 | 92 | 92 张（9 个地区） |
-| **合计** | **152** | **1811** | **1811 张 / 152 个地区** |
-
-> 全部 1811 个内置面额均已配有真钞正面照片；自定义新增的面额未收录时显示「?」占位卡，可在地区页用「批量加照片」自己补。
-
-## 照片规范
-
-每张内置照片都由 `tools/fetch_photos.py` 的 `normalize()` 统一处理：OpenCV 找纸币四角 → 透视矫正摆平 → 去背景只留纯白底 → 等比放进 640×320 画布（596×276 内容框 + 22px 白边）。
-
-前端再按每张钞的主色生成动漫风卡框（色块渐变描边 + 墨线内框 + 小星星 + 反光）。
-
-每张照片还会由 `tools/make_thumbs.py` 生成一张 400×200 的 `-400.webp` 缩略图：列表卡片用 `<img srcset>` 在 400w / 640w 之间按屏幕选择，详情页和大图仍用 640w 原图，省流量又不牺牲放大清晰度。
-
-**图片来源与版权**（详见 [CREDITS.json](assets/img/notes/CREDITS.json)）：
-
-- 美元 7 张：美国印钞局作品，公共领域（另 1 张 2 美元金箔特别版为作者自摄）
-- 老挝 7 张：Wikimedia Commons，CC BY-SA 4.0（处理后图片同许可）
-- 越南 14 张及其他 3 张：作者自摄
-- 其余：公开网页上的清晰正面参考图 / 商品图，版权归原站点与发行方，仅作收藏识别参考；如需商用或介意版权，可在面额详情里「换照片」或替换 `assets/img/notes/<地区>-<面额>.webp`
-
-## 云同步（可选）
-
-不接也能离线用。前端已指向作者部署的 Worker；自建：
+项目无需构建步骤。使用任意静态 HTTP 服务从仓库根目录启动，例如
 
 ```bash
-cd worker
-cp wrangler.toml.example wrangler.toml
-npx wrangler kv namespace create NOTES   # 把返回的 id 填进 wrangler.toml
-npx wrangler deploy
+python -m http.server 8899
 ```
 
-再把地址填到 `assets/app.js` 顶部的 `SYNC_API`；如果自建 Worker 设置了 `SHARED_KEY`，把同一个值再填到 `SYNC_KEY`（前端会随请求发送 `X-Key`）。设置页 → 云同步 → 输入至少 8 位的空间口令 → 连接云端。
+打开 http://localhost:8899/ 。Service Worker 和云同步需要安全上下文，开发时可使用 localhost。
 
-- 口令只在本机用于 `SHA-256("notedex|" + 口令)` 派生空间 ID，不上传；**忘了找不回**
-- 同步数据在云端 KV 中是明文存储，不是端到端加密；请使用足够长的口令，不要用生日、手机号等易猜数字
-- 整份状态「最后修改者胜出」；本机上传的照片不同步，图片链接随状态同步
+## 开发与检查
 
-## 目录结构
+Node.js 22 或更新版本可运行无第三方依赖的检查。
 
-```
-NoteDex/
-├── index.html / sw.js / manifest.webmanifest   入口与离线壳
-├── assets/
-│   ├── app.css / app.js    样式与全部交互（零依赖）
-│   ├── data.js             152 地区 / 1811 面额（build_world.py 生成）
-│   ├── fonts/              自托管 Baloo 2 + ZCOOL KuaiLe（OFL，按需分片）
-│   ├── flags/              147 面国旗 SVG（MIT）
-│   └── img/notes/          1811 张 640×320 WebP + CREDITS.json
-├── desktop/                Windows 应用窗口启动器
-├── worker/                 云同步 Worker（Cloudflare KV）
-├── tools/                  build_world / fetch_photos / make_thumbs / make_icons / make_cartoon / check / smoke / shot
-└── docs/                   README 截图 + cartoon/ 钞票风标签（make_cartoon.py 生成）
+```bash
+npm run check
+npm test
 ```
 
-## 开发说明
+检查包括版本一致性、图片尺寸、署名映射和关键面额，以及同步冲突、凭证验证和请求限制的模拟测试。图片核对范围和待确认事项见[图片审核记录](docs/image-audit.md)。浏览器交互测试见 `tools/smoke.mjs`，需要单独启动带调试端口的隔离浏览器和本地静态服务。
 
-- 数据：`python tools/build_world.py`；照片：`python tools/fetch_photos.py [--force]`，缩略图：`python tools/make_thumbs.py`，再跑 `build_world.py`
-- 改了 `assets/*` 或 `data.js` 后，同步更新 `sw.js` 的 `SHELL_VERSION` 与 `index.html` 的 `?v=`；`node tools/check.mjs` 会校验版本号、数据、照片与缩略图
-- `tools/smoke.mjs`：63 项交互测试（CDP 驱动 headless Edge，需本地 `python -m http.server 8899`）
-- `desktop/launcher.vbs` 每次启动读取 `sw.js` 的 `SHELL_VERSION`，自动以最新版本号打开
+发布静态资源时同步递增 `sw.js` 的 `SHELL_VERSION` 与 `index.html` 的 `?v=`，并更新 `sw.js` 中的预缓存资源版本。图片与字体按需缓存。
 
-## 数据来源 & License
+## 云同步部署
 
-- 国家 / 货币：mledoze/countries、iso4217-currencies-data（ODbL）；国旗：lipis/flag-icons（MIT）；字体：Baloo 2、ZCOOL KuaiLe（OFL 1.1，见 `assets/fonts/OFL-*.txt`）
-- 代码与文档：[MIT](LICENSE)
-- 内置照片：见上方「图片来源与版权」
+默认前端指向项目维护者的 Worker。自建服务需要 Cloudflare Workers、SQLite Durable Objects 和 Rate Limiting 绑定，使用 Wrangler 4.36.0 或更新版本。
 
-## 贡献者
+1. 新部署可将 `worker/wrangler.toml.example` 复制为 `worker/wrangler.toml`。已有配置时请合并 Durable Objects、迁移和限流绑定，保留原有 KV ID。检查 Worker 名称和账户内唯一的限流 `namespace_id`。
+2. 在 `worker` 目录运行 `npx wrangler deploy`，把部署地址填入 `assets/app.js` 的 `SYNC_API`。
+3. 在设置页输入较长的随机空间口令连接。多设备使用相同口令。
 
-- **[@miras-1688](https://github.com/miras-1688)** — 设计、数据整理与校对、照片采集与拍摄、测试
-- **DeepSeek** — 代码实现
+口令在本机通过 PBKDF2 派生凭证。凭证保存在浏览器本地存储中，持有凭证即可访问空间。云端状态为明文，未提供端到端加密。同步使用服务端版本检查，冲突时需要手动选择保留哪一份。
+
+### 从旧版迁移
+
+**升级前先在每台设备导出备份。** 新版 Worker 与旧版客户端的接口不兼容。先部署 Worker，再更新网页客户端。
+
+如需从旧 KV 空间迁移，在新 Worker 配置中保留原 `NOTES` KV 绑定，并临时设置 `ALLOW_LEGACY_SYNC = "true"`。使用原口令连接，新空间为空时可选择载入旧数据。确认迁移成功后关闭该开关。旧 KV 数据不会由迁移流程删除。无法访问旧 KV 时，可通过本机备份恢复。
+
+## 数据与图片来源
+
+- 国家与货币数据来自 mledoze/countries 和 iso4217-currencies-data。国旗来自 lipis/flag-icons，字体许可见 `assets/fonts/`。
+- 每张图片的来源记录见 [CREDITS.json](assets/img/notes/CREDITS.json)。部分图片只有公开网页来源记录，使用前需核实相应授权。代码的 MIT 许可不涵盖第三方图片。
+- 代码与文档使用 [MIT 许可](LICENSE)。
+
+## 项目结构
+
+```text
+assets/      页面样式、交互、数据与图片
+desktop/     Windows 启动器
+worker/      云同步服务与部署示例
+tools/       数据构建、完整性检查与测试
+docs/        界面截图
+```
 
 ## English
 
-**NoteDex** is a lightweight anime card-binder style world banknote collection dex — a pure static, zero-dependency PWA covering **152 countries/regions, 1811 denominations and 1811 real banknote photos** (pure white background, rectified, uniform 640×320). Track condition, price, date, source and notes; wishlist; custom notes/regions; batch photo import; JSON backup; optional Cloudflare Worker sync. Code MIT licensed; see `CREDITS.json` for photo credits.
-
-<sub>Keywords: world banknote collection · paper money · banknotes · foreign currency · numismatics · currency collector · world currencies · collection tracker · money collection app · offline PWA · 世界纸币图鉴 · 纸币收藏 · 外币收藏 · 钱币收藏 · 纸币图鉴 · 集钞 · 世界货币 · 收藏管理 · 离线应用</sub>
+NoteDex is a static, local-first banknote collection PWA. Browse 152 regions and 1,811 denominations, track individual copies and conditions, and back up collections with local photos. [Open NoteDex](https://miras-1688.github.io/NoteDex/). Optional Cloudflare sync requires the Worker configuration described above.
