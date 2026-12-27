@@ -7,10 +7,9 @@
 
   /* ───────── 配置 ───────── */
   var SYNC_API = "https://notedex-api.saobi203086.workers.dev";
-  var SYNC_KEY = "";              // 自建 Worker 设置了 SHARED_KEY 时填同一个值；留空则不发送 X-Key
   var LS_STATE = "notedex-state-v1";
   var LS_SYNC = "notedex-sync-v1";
-  var APP_SALT = "notedex|";
+  var APP_SALT = "notedex:v2:";
   var PHOTO_URL_MAX = 200000;     // 图片链接最大长度，防止 data: URL 撑爆 localStorage / 512KB 云同步上限
   var SYNC_PW_MIN = 8;            // 新建云同步空间的最小密码长度（已有连接不受影响）
   var CONDS = ["UNC", "AUNC", "XF", "VF", "F"];
@@ -78,7 +77,7 @@
   /* ───────── 状态 ───────── */
   var state = loadState();
   var sync = loadSync();          // { uid, last }
-  var pushing = false, dirty = false;
+  var pushing = false, dirty = false, syncConflict = false;
   var homeCont = "all", homeStatus = "all", homeQuery = "";
   var countryFilter = "all";
   var currentView = "home", currentCountryId = null;
@@ -239,10 +238,19 @@
     catch (e) { return newState(); }
   }
   function loadSync() {
-    try { var o = JSON.parse(localStorage.getItem(LS_SYNC) || "null") || {}; return { uid: o.uid || "", last: o.last || 0 }; }
-    catch (e) { return { uid: "", last: 0 }; }
+    try {
+      var o = JSON.parse(localStorage.getItem(LS_SYNC) || "null") || {};
+      return {
+        uid: typeof o.uid === "string" ? o.uid : "",
+        token: typeof o.token === "string" ? o.token : "",
+        rev: Number.isSafeInteger(o.rev) && o.rev >= 0 ? o.rev : null,
+        syncedAt: Number.isFinite(o.syncedAt) ? o.syncedAt : null,
+        last: Number.isFinite(o.last) ? o.last : 0
+      };
+    } catch (e) { return { uid: "", token: "", rev: null, syncedAt: null, last: 0 }; }
   }
-  function saveSync() { try { localStorage.setItem(LS_SYNC, JSON.stringify(sync)); } catch (e) {} }
+  function connected() { return /^[a-f0-9]{64}$/.test(sync.uid) && /^[a-f0-9]{64}$/.test(sync.token); }
+  function saveSync() { try { localStorage.setItem(LS_SYNC, JSON.stringify(sync)); } catch (e) { storageFailed(e); } }
   var lastStorageWarn = 0;
   function storageFailed(e) {
     // 不能静默失败：用户在界面上以为保存成功，但刷新后数据就没了
@@ -523,7 +531,12 @@
     else if (hash.indexOf("#/settings") === 0) { currentView = "settings"; renderSettings(); $("#view-settings").classList.add("active"); tab = "settings"; }
     else if (m) {
       currentView = "country";
-      var cid = decodeURIComponent(m[1]);
+      var cid;
+      try { cid = decodeURIComponent(m[1]); }
+      catch (e) {
+        currentView = "home"; currentCountryId = null; renderHome();
+        $("#view-home").classList.add("active"); location.hash = "#/"; return;
+      }
       if (currentCountryId !== cid) { countryFilter = "all"; currentCountryId = cid; }
       renderCountry(cid);
       $("#view-country").classList.add("active");
@@ -1789,24 +1802,31 @@
   }
 
   /* ───────── 设置 & 云同步 ───────── */
-  function uidFromPassword(pw) { return crypto.subtle.digest("SHA-256", new TextEncoder().encode(APP_SALT + pw)); }
   function hex(buf) { return Array.from(new Uint8Array(buf)).map(function (b) { return b.toString(16).padStart(2, "0"); }).join(""); }
-
+  async function credentials(pw) {
+    var enc = new TextEncoder();
+    var key = await crypto.subtle.importKey("raw", enc.encode(pw), "PBKDF2", false, ["deriveBits"]);
+    var bits = await crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt: enc.encode(APP_SALT), iterations: 600000 }, key, 256);
+    var token = hex(bits);
+    var uid = hex(await crypto.subtle.digest("SHA-256", enc.encode(token)));
+    var legacy = hex(await crypto.subtle.digest("SHA-256", enc.encode("notedex|" + pw))).slice(0, 40);
+    return { uid: uid, token: token, legacy: legacy };
+  }
   function renderSettings() {
-    var logged = !!sync.uid;
+    var logged = connected();
     var syncHtml;
     if (!SYNC_API) {
       syncHtml = '<p class="hint">尚未配置同步服务地址。部署 <code>worker/</code> 后，把地址填到 <code>assets/app.js</code> 顶部的 <code>SYNC_API</code>。</p>';
     } else if (!logged) {
       syncHtml =
-        '<p class="hint">输入一个空间口令（至少 8 位）即可在多设备之间同步同一份收藏。口令只在本机用来算出空间 ID，不会上传；<b>忘了找不回</b>。同步数据未做端到端加密，请使用只有你知道的长口令。</p>' +
+        '<p class="hint">' + (sync.uid ? '检测到旧版连接。请用原口令重新连接，或先导出本机备份。' : '') + '输入至少 8 位的空间口令，建议使用较长的随机口令。口令仅在本机派生凭证，无法找回。云端数据未做端到端加密。</p>' +
         '<div class="sync-form"><input id="syncPw" type="password" autocomplete="new-password" placeholder="空间口令（至少 8 位）" maxlength="64">' +
         '<button class="btn btn-sun" id="syncGo">连接云端</button></div>' +
         '<p class="hint tiny">不需要云同步也完全可以离线用，数据只存在这台设备上。</p>';
     } else {
       syncHtml =
-        '<div class="sync-status"><i class="led ' + (dirty ? "warn" : "ok") + '"></i>' +
-        "<div><b>" + (dirty ? "有待同步的改动" : "已连接云同步") + "</b><small>空间 " + esc(sync.uid.slice(0, 8)) + "… · 上次同步 " + fmtTime(sync.last) + "</small></div></div>" +
+        '<div class="sync-status"><i class="led ' + (dirty || syncConflict ? "warn" : "ok") + '"></i>' +
+        "<div><b>" + (syncConflict ? "同步冲突，需手动处理" : dirty ? "有待同步的改动" : "已连接云同步") + "</b><small>空间 " + esc(sync.uid.slice(0, 8)) + "… · 上次同步 " + fmtTime(sync.last) + "</small></div></div>" +
         '<div class="btn-row"><button class="btn btn-ghost" id="syncNow">立即同步</button><button class="btn btn-ghost danger" id="syncOff">断开连接</button></div>' +
         '<p class="hint tiny">换设备时输入同一个密码即可恢复。断开后本机数据保留。图片链接随收藏同步；本机上传的照片不同步。</p>';
     }
@@ -1838,7 +1858,7 @@
         "</div>" +
         '<input type="file" id="impFile" accept="application/json,.json" hidden>' +
         (hiddenCount ? '<div class="btn-row"><button class="btn btn-ghost" id="restoreHidden">恢复已隐藏的 ' + hiddenCount + " 个预设面额</button></div>" : "") +
-        '<p class="hint tiny">数据保存在这台设备的浏览器里，换设备 / 清缓存前记得导出备份。本机上传的照片存在浏览器 IndexedDB 中，不包含在 JSON 备份里。</p>' +
+        '<p class="hint tiny">数据保存在这台设备的浏览器里，换设备 / 清缓存前记得导出备份。完整 JSON 备份包含本机上传的照片。导入完整备份会替换本机照片。</p>' +
         '<div class="btn-row"><button class="btn-text danger" id="clearBtn">清空本机数据</button></div>' +
       "</div>" +
 
@@ -1866,7 +1886,7 @@
     var off = el.querySelector("#syncOff");
     if (off) off.addEventListener("click", function () {
       if (!confirm("断开云同步？本机数据会保留，重新连接需再输入同一个密码。")) return;
-      sync.uid = ""; saveSync(); updateLed(); renderSettings(); toast("已断开云同步");
+      sync = { uid: "", token: "", rev: null, syncedAt: null, last: 0 }; syncConflict = false; dirty = false; saveSync(); updateLed(); renderSettings(); toast("已断开云同步");
     });
     el.querySelector("#expBtn").addEventListener("click", exportJSON);
     el.querySelector("#impBtn").addEventListener("click", function () { el.querySelector("#impFile").click(); });
@@ -1877,7 +1897,7 @@
       save(); renderSettings(); toast("已恢复全部预设面额");
     });
     el.querySelector("#clearBtn").addEventListener("click", function () {
-      var msg = sync.uid
+      var msg = connected()
         ? "清空这台设备上的全部收藏记录和本机照片？云端收藏不受影响，下次同步时会重新拉回来。"
         : "清空这台设备上的全部收藏记录和本机照片？此操作不可撤销。";
       if (!confirm(msg)) return;
@@ -1897,18 +1917,20 @@
     });
   }
 
-  function connectSync(pw) {
+  async function connectSync(pw) {
     pw = String(pw || "");
     if (pw.length < SYNC_PW_MIN) { toast("空间口令至少 " + SYNC_PW_MIN + " 位"); return; }
     if (!window.crypto || !crypto.subtle) { toast("需要通过 https 或 localhost 打开才能连接云端"); return; }
-    uidFromPassword(pw).then(function (buf) {
-      sync.uid = hex(buf).slice(0, 40);
-      saveSync();
-      updateLed();
-      return syncNow({ silent: false, onLogin: true });
-    }).then(function () { if (currentView === "settings") renderSettings(); });
+    try {
+      toast("正在派生空间凭证…");
+      var c = await credentials(pw);
+      sync = { uid: c.uid, token: c.token, rev: null, syncedAt: null, last: 0 };
+      syncConflict = false;
+      saveSync(); updateLed();
+      await syncNow({ onLogin: true, legacy: c.legacy });
+    } catch (e) { toast("连接失败，请检查浏览器和网络"); }
+    if (currentView === "settings") renderSettings();
   }
-
   function setLed(kind, text) {
     var dot = $("#syncLedDot"), t = $("#syncLedTxt");
     if (!dot) return;
@@ -1916,118 +1938,186 @@
     t.textContent = text;
   }
   function updateLed() {
-    if (!sync.uid || !SYNC_API) { setLed("off", "本地"); return; }
+    if (!connected() || !SYNC_API) { setLed("off", "本地"); return; }
     if (pushing) { setLed("sync", "同步中"); return; }
+    if (syncConflict) { setLed("warn", "同步冲突"); return; }
     if (dirty) { setLed("warn", "待同步"); return; }
     setLed("ok", "已同步");
   }
 
   var pushTimer = null;
   function queuePush() {
-    if (!sync.uid || !SYNC_API) return;
+    if (!connected() || !SYNC_API || syncConflict) return;
     clearTimeout(pushTimer);
     pushTimer = setTimeout(function () {
       if (navigator.onLine === false) { updateLed(); return; }
       syncNow({ silent: true });
     }, 1200);
   }
-
-  function syncHeaders(extra) {
-    var h = { "X-User": sync.uid };
-    if (SYNC_KEY) h["X-Key"] = SYNC_KEY;
-    if (extra) Object.keys(extra).forEach(function (k) { h[k] = extra[k]; });
-    return h;
+  function syncHeaders(session, extra) {
+    return Object.assign({ "X-User": session.uid, "X-Token": session.token }, extra || {});
   }
-  function syncNow(opts) {
+  async function syncNow(opts) {
     opts = opts || {};
-    if (!sync.uid || !SYNC_API) { if (!opts.silent) toast("未连接云同步"); return Promise.resolve(false); }
-    if (pushing) return Promise.resolve(false);
-    if (navigator.onLine === false) { dirty = true; updateLed(); if (!opts.silent) toast("当前离线，联网后会自动同步"); return Promise.resolve(false); }
-    var base = SYNC_API.replace(/\/+$/, "");
+    if (!connected() || !SYNC_API) { if (!opts.silent) toast("未连接云同步"); return false; }
+    if (pushing) return false;
+    if (navigator.onLine === false) { dirty = true; updateLed(); if (!opts.silent) toast("当前离线，联网后会自动同步"); return false; }
+    var session = sync, base = SYNC_API.replace(/\/+$/, ""), requeue = false;
+    function active() { return sync === session && connected(); }
+    function markConflict() {
+      syncConflict = true; dirty = true;
+      if (!opts.silent) toast("同步冲突，请在设置中再次同步并选择版本");
+    }
     pushing = true; updateLed();
-    var requeue = false; // 推送途中又有新改动 → 这次成功后需要再推一次
-    return fetch(base + "/api/state", { headers: syncHeaders(), cache: "no-store" })
-      .then(function (res) {
-        if (!res.ok) throw new Error("HTTP " + res.status);
-        return res.json().catch(function () { return {}; });
-      })
-      .then(function (remote) {
-        if (remote && remote.v && num(remote.updatedAt) > num(state.updatedAt)) {
-          state = normalizeState(remote);
-          invalidateStats();
+    try {
+      var res = await fetch(base + "/api/state", { headers: syncHeaders(session), cache: "no-store" });
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      var remote = await res.json();
+      if (!active()) return false;
+      if (!Number.isSafeInteger(remote.revision) || remote.revision < 0 || (remote.revision && (!remote.state || remote.state.v !== 1))) throw new Error("云端格式错误");
+      if (!remote.revision && opts.legacy) {
+        var old = await fetch(base + "/api/legacy", { headers: { "X-User": opts.legacy }, cache: "no-store" });
+        if (!active()) return false;
+        if (old.ok) {
+          var legacy = await old.json();
+          if (legacy && legacy.v === 1 && confirm("发现旧版云端收藏。确定载入旧版数据？取消将保留本机数据。")) {
+            state = normalizeState(legacy); save({ noSync: true }); route();
+          }
+        } else if (old.status !== 404) throw new Error("旧版空间检查失败");
+      }
+      var localChanged = session.syncedAt === null ? state.updatedAt > 0 : state.updatedAt !== session.syncedAt;
+      var remoteChanged = session.rev === null ? remote.revision > 0 : remote.revision !== session.rev;
+      if (remote.revision && remoteChanged && localChanged && JSON.stringify(state) !== JSON.stringify(remote.state)) {
+        if (opts.silent) { markConflict(); return false; }
+        if (confirm("本机和云端都有改动。确定载入云端版本？本机改动将被替换。")) {
+          state = normalizeState(remote.state); invalidateStats();
           try { localStorage.setItem(LS_STATE, JSON.stringify(state)); } catch (e) { storageFailed(e); }
-          dirty = false;
-          sync.last = Date.now(); saveSync();
-          route();
-          if (!opts.silent) toast("已从云端同步 ✓");
-          return true;
+          session.rev = remote.revision; session.syncedAt = state.updatedAt; session.last = Date.now();
+          dirty = false; syncConflict = false; saveSync(); route(); toast("已载入云端版本"); return true;
         }
-        var sending = JSON.stringify(state);
-        var sentAt = state.updatedAt;
-        return fetch(base + "/api/state", {
-          method: "POST",
-          headers: syncHeaders({ "Content-Type": "application/json" }),
-          body: sending
-        }).then(function (put) {
-          if (!put.ok) throw new Error("HTTP " + put.status);
-          if (state.updatedAt === sentAt) dirty = false;
-          else requeue = true;
-          sync.last = Date.now(); saveSync();
-          if (!opts.silent) toast("已同步到云端 ✓");
-          else if (opts.onLogin) toast("已连接并同步 ✓");
-          return true;
-        });
-      })
-      .catch(function (e) {
-        dirty = true; requeue = false;
-        if (!opts.silent) toast("同步失败：" + (e && e.message ? e.message : "网络错误"));
-        return false;
-      })
-      .then(function (r) {
-        pushing = false; updateLed();
-        if (requeue) { requeue = false; queuePush(); }
-        return r;
+        if (!confirm("保留本机并覆盖云端版本？此操作会替换云端收藏。")) { markConflict(); return false; }
+      } else if (remote.revision && remoteChanged && !localChanged) {
+        state = normalizeState(remote.state); invalidateStats();
+        try { localStorage.setItem(LS_STATE, JSON.stringify(state)); } catch (e) { storageFailed(e); }
+        session.rev = remote.revision; session.syncedAt = state.updatedAt; session.last = Date.now();
+        dirty = false; syncConflict = false; saveSync(); route();
+        if (!opts.silent) toast("已从云端同步"); return true;
+      }
+      if (remote.revision && JSON.stringify(state) === JSON.stringify(remote.state)) {
+        session.rev = remote.revision; session.syncedAt = state.updatedAt; session.last = Date.now();
+        dirty = false; syncConflict = false; saveSync();
+        if (!opts.silent) toast("已同步"); return true;
+      }
+      var sending = JSON.stringify(state), sentAt = state.updatedAt;
+      var put = await fetch(base + "/api/state", {
+        method: "POST", headers: syncHeaders(session, { "Content-Type": "application/json", "X-Revision": String(remote.revision) }), body: sending
       });
+      if (!active()) return false;
+      if (put.status === 409) { markConflict(); return false; }
+      if (!put.ok) throw new Error("HTTP " + put.status);
+      var result = await put.json();
+      if (!Number.isSafeInteger(result.revision)) throw new Error("云端格式错误");
+      session.rev = result.revision; session.syncedAt = sentAt; session.last = Date.now();
+      dirty = JSON.stringify(state) !== sending; syncConflict = false; requeue = dirty; saveSync();
+      if (!opts.silent) toast("已同步到云端"); return true;
+    } catch (e) {
+      if (active()) { dirty = true; if (!opts.silent) toast("同步失败：" + (e.message || "网络错误")); }
+      return false;
+    } finally {
+      pushing = false; updateLed();
+      if (requeue && active()) queuePush();
+    }
   }
 
   /* ───────── 导入导出 ───────── */
-  function exportJSON() {
-    var data = JSON.stringify(state, null, 2);
-    var blob = new Blob([data], { type: "application/json" });
-    var url = URL.createObjectURL(blob);
-    var a = document.createElement("a");
-    a.href = url;
-    a.download = "notedex-backup-" + today() + ".json";
-    document.body.appendChild(a);
-    a.click();
-    document.body.removeChild(a);
-    setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
-    toast("已导出备份");
+  var BACKUP_MAX = 64 * 1024 * 1024;
+  function photoEntries() {
+    return idb().then(function (db) {
+      return new Promise(function (resolve, reject) {
+        var tx = db.transaction("photos", "readonly"), store = tx.objectStore("photos");
+        var keys = store.getAllKeys(), values = store.getAll();
+        tx.oncomplete = function () { resolve(keys.result.map(function (k, i) { return [k, values.result[i]]; })); };
+        tx.onerror = tx.onabort = function () { reject(tx.error || new Error("IndexedDB")); };
+      });
+    });
   }
-  function importJSON(ev) {
+  function blobDataURL(blob) {
+    return new Promise(function (resolve, reject) {
+      var reader = new FileReader();
+      reader.onload = function () { resolve(String(reader.result)); };
+      reader.onerror = function () { reject(reader.error || new Error("读取照片失败")); };
+      reader.readAsDataURL(blob);
+    });
+  }
+  async function exportJSON() {
+    try {
+      var entries = await photoEntries(), photos = {};
+      for (var i = 0; i < entries.length; i++) {
+        if (validKey(entries[i][0]) && entries[i][1] instanceof Blob) {
+          photos[entries[i][0]] = await blobDataURL(entries[i][1]);
+        }
+      }
+      var data = JSON.stringify({ format: "notedex-backup", version: 2, state: state, photos: photos });
+      var blob = new Blob([data], { type: "application/json" });
+      if (blob.size > BACKUP_MAX) { toast("备份超过 64 MB，请先减少本机照片"); return; }
+      var url = URL.createObjectURL(blob), a = document.createElement("a");
+      a.href = url; a.download = "notedex-backup-" + today() + ".json";
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
+      setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+      toast("已导出收藏和本机照片");
+    } catch (e) { toast("导出失败，请检查浏览器存储权限"); }
+  }
+  function decodeBackupPhotos(raw) {
+    if (!raw || typeof raw !== "object" || Array.isArray(raw)) throw new Error("照片格式错误");
+    var keys = Object.keys(raw);
+    if (keys.length > 20000) throw new Error("照片数量过多");
+    return keys.map(function (key) {
+      var match = typeof raw[key] === "string" && raw[key].match(/^data:image\/(jpeg|png|webp);base64,([A-Za-z0-9+/]*={0,2})$/);
+      if (!validKey(key) || !match || match[2].length > 3 * 1024 * 1024) throw new Error("照片格式错误");
+      var binary = atob(match[2]), bytes = new Uint8Array(binary.length);
+      for (var i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
+      return [key, new Blob([bytes], { type: "image/" + match[1] })];
+    });
+  }
+  function restorePhotos(entries) {
+    return idb().then(function (db) {
+      return new Promise(function (resolve, reject) {
+        var tx = db.transaction("photos", "readwrite"), store = tx.objectStore("photos");
+        store.clear();
+        entries.forEach(function (entry) { store.put(entry[1], entry[0]); });
+        tx.oncomplete = function () {
+          photoURLs.forEach(function (url) { URL.revokeObjectURL(url); });
+          photoURLs.clear(); localPhotos.clear();
+          entries.forEach(function (entry) { localPhotos.add(entry[0]); });
+          resolve();
+        };
+        tx.onerror = tx.onabort = function () { reject(tx.error || new Error("IndexedDB")); };
+      });
+    });
+  }
+  async function importJSON(ev) {
     var file = ev.target.files && ev.target.files[0];
     if (!file) return;
-    var reader = new FileReader();
-    reader.onload = function () {
-      try {
-        var raw = JSON.parse(String(reader.result));
-        if (!raw || typeof raw !== "object" || typeof raw.owned !== "object") throw new Error("格式不对");
-        if (!confirm("导入会覆盖当前的全部收藏记录，确定？")) return;
-        state = normalizeState(raw);
-        save();
-        route();
-        toast("已导入备份");
-      } catch (e) {
-        toast("导入失败：文件不是有效的 NoteDex 备份");
-      } finally {
-        ev.target.value = "";
-      }
-    };
-    reader.readAsText(file);
+    try {
+      if (file.size > BACKUP_MAX) throw new Error("备份超过 64 MB");
+      var raw = JSON.parse(await file.text()), full = raw && raw.format === "notedex-backup" && raw.version === 2;
+      var incoming = full ? raw.state : raw;
+      if (!incoming || incoming.v !== 1 || !incoming.owned || typeof incoming.owned !== "object" || Array.isArray(incoming.owned)) throw new Error("格式错误");
+      var normalized = normalizeState(incoming), entries = full ? decodeBackupPhotos(raw.photos) : null;
+      if (!confirm(full ? "导入会替换本机收藏和照片，确定？" : "导入会替换本机收藏，现有本机照片保留，确定？")) return;
+      if (entries) await restorePhotos(entries);
+      state = normalized; save(); route(); toast("已导入备份");
+    } catch (e) { toast("导入失败：" + (e.message || "文件格式错误")); }
+    finally { ev.target.value = ""; }
   }
 
   /* ───────── 启动 ───────── */
   function boot() {
+    $(".skip-link").addEventListener("click", function (e) {
+      e.preventDefault();
+      $("#app").focus();
+      $("#app").scrollIntoView();
+    });
     window.addEventListener("hashchange", function () { closeSheet(); closeLightbox(); route(); });
     $("#sheetBackdrop").addEventListener("click", closeSheet);
     $("#lbClose").addEventListener("click", closeLightbox);
@@ -2077,7 +2167,7 @@
         if (currentView === "settings") renderSettings();
       }
     });
-    window.addEventListener("online", function () { updateLed(); if (sync.uid) syncNow({ silent: true }); });
+    window.addEventListener("online", function () { updateLed(); if (connected()) syncNow({ silent: true }); });
     window.addEventListener("offline", function () { updateLed(); });
 
     // 即使 IndexedDB 被其他标签页占用/不可用，也不能卡住首屏渲染；晚到的照片 key 需要补一次渲染
@@ -2091,7 +2181,7 @@
       var late = !keysLoaded;
       route();
       updateLed();
-      if (sync.uid && SYNC_API) syncNow({ silent: true });
+      if (connected() && SYNC_API) syncNow({ silent: true });
       if (late) photoKeys.then(function () {
         refreshUnderlying();
         if (currentView === "settings") renderSettings();

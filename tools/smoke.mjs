@@ -199,5 +199,25 @@ ok((await ev("document.querySelectorAll('#homeList .country-card').length")) ===
 await ev("location.hash='#/c/LA'; 0"); await sleep(500);
 ok((await ev("document.querySelectorAll('.note-card.owned').length")) === 2 && (await ev("document.querySelector('.note-card.owned[data-note=\"500\"] .nc-cnt')?.textContent")) === "3", "刷新后收藏与副本仍在");
 
+// Full backup includes local photos and can restore them.
+await ev("location.hash='#/settings'; 0"); await sleep(400);
+await ev(`window.__backupText = ""; window.__oldCreateURL = URL.createObjectURL;
+URL.createObjectURL = function(blob) {
+  if (blob.type === 'application/json') blob.text().then(t => window.__backupText = t);
+  return window.__oldCreateURL.call(URL, blob);
+};
+window.__oldAnchorClick = HTMLAnchorElement.prototype.click;
+HTMLAnchorElement.prototype.click = function() { if (!this.download) return window.__oldAnchorClick.call(this); };
+document.getElementById('expBtn').click(); 0`);
+await sleep(1000);
+ok((await ev("!!JSON.parse(window.__backupText || '{}').photos?.['LA:1000']")) === true, "完整备份包含本机照片");
+await ev("URL.createObjectURL = window.__oldCreateURL; HTMLAnchorElement.prototype.click = window.__oldAnchorClick; 0");
+await ev(`window.confirm = () => true; var dt = new DataTransfer();
+dt.items.add(new File([window.__backupText], 'backup.json', {type:'application/json'}));
+var input = document.getElementById('impFile'); input.files = dt.files;
+input.dispatchEvent(new Event('change')); 0`);
+await sleep(1000);
+await ev("location.hash='#/c/LA'; 0"); await sleep(600);
+ok((await ev("!!document.querySelector('.note-card[data-note=\"1000\"] img.note-photo[src^=\"blob:\"]')")) === true, "完整备份可恢复本机照片");
 ok(errors.length === 0, "无 JS 运行时错误" + (errors.length ? "：" + errors.join(" | ") : ""));
 ws.close();
