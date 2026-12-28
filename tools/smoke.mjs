@@ -179,7 +179,7 @@ await ev("document.querySelector('.pr-row[data-cont=\"EU\"]').click(); 0"); awai
 ok((await ev("document.querySelectorAll('#homeList .country-card').length")) === 20, "点大洲进度跳回图鉴并筛选");
 await ev("location.hash='#/settings'; 0"); await sleep(400);
 ok((await ev("!!document.getElementById('syncGo') && !!document.getElementById('expBtn')")) === true, "设置页同步与导出入口存在");
-ok((await ev("(function(){var t=document.querySelector('#view-settings .about-list').textContent;var cs=window.NOTEDEX_DATA.countries;var n=cs.reduce(function(a,c){return a+c.notes.length;},0);var p=cs.reduce(function(a,c){return a+c.notes.filter(function(x){return x.img;}).length;},0);return t.indexOf(n+' 个纸币面额')>=0 && t.indexOf(p+' 张真钞正面照片')>=0;})()")) === true, "关于图鉴的数字随数据实时统计");
+ok((await ev("(function(){var t=document.querySelector('#view-settings .about-list').textContent;var cs=window.NOTEDEX_DATA.countries;var n=cs.reduce(function(a,c){return a+c.notes.length;},0);var p=cs.reduce(function(a,c){return a+c.notes.filter(function(x){return x.img;}).length;},0);return t.indexOf(n+' 个纸币面额')>=0 && t.indexOf(p+' 张参考照片')>=0;})()")) === true, "关于图鉴的数字随数据实时统计");
 
 // 任一版集齐即算集齐（菲律宾纸钞版）
 await ev("location.hash='#/c/PH'; 0"); await sleep(500);
@@ -199,5 +199,55 @@ ok((await ev("document.querySelectorAll('#homeList .country-card').length")) ===
 await ev("location.hash='#/c/LA'; 0"); await sleep(500);
 ok((await ev("document.querySelectorAll('.note-card.owned').length")) === 2 && (await ev("document.querySelector('.note-card.owned[data-note=\"500\"] .nc-cnt')?.textContent")) === "3", "刷新后收藏与副本仍在");
 
+// Full backup includes local photos and can restore them.
+await ev("location.hash='#/settings'; 0"); await sleep(400);
+await ev(`window.__backupText = ""; window.__oldCreateURL = URL.createObjectURL;
+URL.createObjectURL = function(blob) {
+  if (blob.type === 'application/json') blob.text().then(t => window.__backupText = t);
+  return window.__oldCreateURL.call(URL, blob);
+};
+window.__oldAnchorClick = HTMLAnchorElement.prototype.click;
+HTMLAnchorElement.prototype.click = function() { if (!this.download) return window.__oldAnchorClick.call(this); };
+document.getElementById('expBtn').click(); 0`);
+await sleep(1000);
+ok((await ev("!!JSON.parse(window.__backupText || '{}').photos?.['LA:1000']")) === true, "完整备份包含本机照片");
+await ev("URL.createObjectURL = window.__oldCreateURL; HTMLAnchorElement.prototype.click = window.__oldAnchorClick; 0");
+await ev(`window.confirm = () => true; var dt = new DataTransfer();
+dt.items.add(new File([window.__backupText], 'backup.json', {type:'application/json'}));
+var input = document.getElementById('impFile'); input.files = dt.files;
+input.dispatchEvent(new Event('change')); 0`);
+await sleep(1000);
+await ev("location.hash='#/c/LA'; 0"); await sleep(600);
+ok((await ev("!!document.querySelector('.note-card[data-note=\"1000\"] img.note-photo[src^=\"blob:\"]')")) === true, "完整备份可恢复本机照片");
+await ev("location.hash='#/c/JP'; 0"); await sleep(500);
+ok((await ev("!!document.querySelector('.note-card[data-note=\"2000\"] img.note-photo')")) === true, "日本 2000 日元有照片");
+await ev("location.hash='#/c/VE'; 0"); await sleep(500);
+ok((await ev("!!document.querySelector('.note-card .portrait-frame.turn-cw img.note-photo')")) === true, "竖版照片按阅读方向显示");
+await ev("document.querySelector('.note-card').click(); 0"); await sleep(350);
+await ev("document.getElementById('ndArt').click(); 0"); await sleep(400);
+ok((await ev("!document.getElementById('lightbox').hidden && document.getElementById('lbImg').src.startsWith('data:image/')")) === true, "竖版大图可旋转预览");
+await ev("document.getElementById('lbClose').click(); document.querySelector('#sheet .js-close').click(); 0"); await sleep(300);
+// 私人条目只合并到已连接的空间。测试使用假的凭证并拦截远程请求。
+await send("Page.addScriptToEvaluateOnNewDocument", { source: `{
+  const originalFetch = window.fetch;
+  window.fetch = function(input, ...args) {
+    if (String(input).includes("workers.dev")) return Promise.reject(new Error("test offline"));
+    return originalFetch.call(this, input, ...args);
+  };
+}` });
+await ev("(function(){localStorage.setItem('notedex-sync-v1',JSON.stringify({uid:'a'.repeat(64),token:'b'.repeat(64)}));})()");
+await send("Page.reload", { ignoreCache: true }); await sleep(1600);
+await ev("location.hash='#/settings'; 0"); await sleep(400);
+await ev(`(function(){
+  window.confirm=()=>true;
+  const item={format:'notedex-private-item',version:1,countryId:'US',note:{id:'private-test',value:2,label:'2',legacy:'私人条目',img:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAECAIAAAA8r+mnAAAAFElEQVR4nGOMmnaJARtgwipKlgQArcAByoUEMCQAAAAASUVORK5CYII='}};
+  const dt=new DataTransfer(); dt.items.add(new File([JSON.stringify(item)],'item.json',{type:'application/json'}));
+  const input=document.getElementById('impFile'); input.files=dt.files; input.dispatchEvent(new Event('change'));
+})()`);
+await sleep(600);
+ok((await state()).extraNotes?.US?.some(n => n.id === "private-test" && n.img.startsWith("data:image/")) === true, "私人条目合并并保留图片");
+ok(!!(await state()).owned?.["LA:1000"], "私人导入保留已有收藏");
+await ev("location.hash='#/c/US'; 0"); await sleep(400);
+ok((await ev("!!document.querySelector('.note-card[data-note=\"private-test\"] img.note-photo')")) === true, "私人条目可在图鉴中展示");
 ok(errors.length === 0, "无 JS 运行时错误" + (errors.length ? "：" + errors.join(" | ") : ""));
 ws.close();

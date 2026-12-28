@@ -635,7 +635,7 @@
       "credit": "香港 10 纸币正面 · 来源网页 basemoney.ru",
       "source": "https://basemoney.ru/territory/?countries=32&id=66",
       "license": "来源网页公开图片（版权归原站点/发行方，仅作收藏图鉴参考）",
-      "series": "政府 10 元塑料袋",
+      "series": "政府 10 元聚合物钞",
       "side": "obverse",
       "verified": "2026-12-18"
     },
@@ -4588,16 +4588,8 @@
       "license": "作者自摄",
       "series": "纪念钞 2016",
       "side": "obverse",
-      "verified": "2026-12-21"
-    },
-    "US:2-gold": {
-      "url": "",
-      "credit": "美国 2 美元金箔纪念版（非流通工艺品）正面 · 作者自摄",
-      "source": "",
-      "license": "作者自摄",
-      "series": "金箔纪念版（工艺纪念品）",
-      "side": "obverse",
-      "verified": "2026-12-21"
+      "verified": "2026-12-21",
+      "verification": "https://en.nhandan.vn/state-bank-of-vietnam-issues-commemorative-banknote-to-mark-65th-anniversary-post40806.html"
     },
     "MX:20": {
       "url": "https://www.abanknote.com/storage/images/mexico/20_pesos_2006-2018-15441-obverse.jpg",
@@ -16199,6 +16191,14 @@
       "series": "上一版（2008）",
       "side": "obverse",
       "verified": "2026-12-23"
+    },
+    "JP:2000": {
+      "file": "2000 yen banknote (Series D), obverse.png",
+      "credit": "日本银行 / Wikimedia Commons · D 系列 2,000 日元正面",
+      "source": "https://commons.wikimedia.org/wiki/File:2000_yen_banknote_(Series_D),_obverse.png",
+      "license": "PD-Japan-exempt（日本；见来源页）",
+      "series": "D 系列（2000）",
+      "side": "obverse"
     }
   }
 }

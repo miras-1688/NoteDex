@@ -1,0 +1,221 @@
+/* NoteDex · 暖白展签与浅蓝底色 */
+body {
+  background:
+    radial-gradient(ellipse at 92% 0%, #dcecf9 0%, transparent 45%),
+    linear-gradient(155deg, #eaf4fc 0%, #f5f8f7 54%, #fff9ef 100%) fixed;
+}
+.bg-deco { opacity: .25; }
+.spark { animation: none; }
+.topbar {
+  background: rgba(255, 253, 247, .91);
+  border-bottom: 1px solid #d7c69e;
+}
+
+/* 卡片使用柔和阴影，避免重复边线。 */
+.hero, .cd-hero {
+  border: 1px solid transparent;
+  border-radius: 17px;
+  background-color: #fffdf7;
+  box-shadow: 0 3px 9px rgba(57, 51, 39, .13);
+}
+.country-card, .note-card {
+  border: 1px solid #b49a64;
+  border-radius: 17px;
+  background-color: #fffdf7;
+  box-shadow: 0 3px 9px rgba(57, 51, 39, .13);
+}
+.hero::before, .cd-hero::before {
+  background: repeating-radial-gradient(ellipse at center, transparent 0 5px, #d9bd7b 6px 7px);
+  opacity: .23;
+}
+.hero::after, .cd-hero::after { opacity: .16; }
+.country-card:hover, .note-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(57, 51, 39, .18);
+}
+.country-card:active, .note-card:active {
+  transform: translateY(1px);
+  box-shadow: 0 1px 4px rgba(57, 51, 39, .14);
+}
+.cc-emblem {
+  border: 1px solid #c2ae82;
+  border-radius: 11px;
+  background: color-mix(in srgb, var(--tint) 12%, #fffdf7);
+}
+.note-card.locked {
+  border: 1px solid transparent;
+  background: #f7f8f5;
+  box-shadow: 0 3px 8px rgba(57, 51, 39, .09);
+}
+.note-card.locked:hover { box-shadow: 0 6px 14px rgba(57, 51, 39, .14); }
+.note-card.owned.has-photo {
+  background: linear-gradient(160deg, #fff9eb, #fffdf8 65%);
+}
+.note-card .nc-art, .note-card.owned.has-photo .nc-art {
+  border-color: #bca477;
+  border-width: 1px;
+  border-radius: 9px;
+}
+.note-card.locked .nc-art { border-color: #c4c5bb; }
+
+/* 稀有面额保留醒目的橙金徽章，普通材质标签保持安静。 */
+.nc-tags i.rare, .nd-tags i.rare {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  color: #682509;
+  background: linear-gradient(#ffe391, #ffb452);
+  border: 1px solid #b95722;
+  border-radius: 5px;
+  box-shadow: inset 0 1px 0 #fff2bb, 0 2px 0 rgba(153, 69, 27, .32);
+  padding: 1px 6px;
+  font-weight: 800;
+}
+.nc-tags i.rare::before, .nd-tags i.rare::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  flex: none;
+  background: #9c3c13;
+  clip-path: polygon(50% 0, 61% 35%, 100% 50%, 61% 62%, 50% 100%, 38% 62%, 0 50%, 38% 35%);
+}
+.note-card.locked .nc-tags i.rare { opacity: 1; }
+.nc-tags i:not(.rare) { background: #f1f1e9; border-color: #d4d1bf; color: #565b69; }
+@media (max-width: 520px) {
+  .country-card, .note-card { border-radius: 14px; }
+}
+
+/* 导航与筛选 */
+.brand-mark { filter: drop-shadow(0 2px 2px rgba(93, 73, 35, .18)); }
+.brand-txt small { color: #596477; letter-spacing: .08em; }
+.sync-pill { border-width: 1px; border-color: #c4b38b; background: #fffdf7; }
+.controls { gap: 8px; }
+.searchbox {
+  background: #fffefa;
+  border: 1px solid #a99a78;
+  border-radius: 14px;
+  box-shadow: 0 2px 5px rgba(63, 57, 43, .10);
+}
+.searchbox:focus-within { border-color: #476f9b; box-shadow: 0 0 0 3px rgba(71,111,155,.20); }
+.filter-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.filter-label {
+  color: #545d70;
+  font-size: 11px;
+  font-weight: 800;
+  flex: none;
+  letter-spacing: .06em;
+}
+.filter-line .chip-row {
+  min-width: 0;
+  flex: 1;
+  scrollbar-width: thin;
+  scrollbar-color: #c6b894 transparent;
+}
+.filter-line .chip-row::-webkit-scrollbar { display: block; height: 3px; }
+.filter-line .chip-row::-webkit-scrollbar-thumb { background: #c6b894; border-radius: 9px; }
+.chip {
+  border-width: 1px;
+  border-color: #b9b4a4;
+  background: #fffdf7;
+  box-shadow: 0 2px 0 #d6d0be;
+}
+.chip.on { border-color: #8b743b; box-shadow: 0 2px 0 #b6a16a; }
+.chip-status.on { border-color: #47866b; }
+.tabbar {
+  border-width: 1px;
+  border-color: #c8b58b;
+  background: rgba(255, 253, 247, .96);
+  box-shadow: 0 3px 16px rgba(54, 48, 36, .19);
+}
+.tabbar a.active { background: #ffdf77; box-shadow: inset 0 -2px 0 #c5972e; }
+
+/* 展签信息与状态 */
+.stat, .hero-pct {
+  border-width: 1px;
+  border-color: #a58b53;
+  box-shadow: 0 2px 0 #c5ae77;
+}
+.stat { background: rgba(255,253,247,.90); }
+.stat span, .hero-sub { color: #555f74; }
+.cc-badge { border-width: 1px; }
+.cc-badge.todo { border-color: #c4c8d3; background: #f0f1f5; color: #555d75; }
+.cc-badge.doing { border-color: #75ac93; }
+.cc-badge.done { border-color: #b49443; }
+.pbar { border-width: 1px; border-color: #a6a99c; background: #e8eae2; }
+.cc-no, .nc-no { font-variant-numeric: tabular-nums; }
+.nc-no em.nc-era { border-width: 1px; }
+.nc-stamp, .nc-want { box-shadow: 0 2px 4px rgba(43,45,91,.22); }
+.note-card .nc-art.has-photo, .nd-art.has-photo { background-color: #fff; }
+.note-card.locked .nc-art.has-photo {
+  border: 1px solid #bca477;
+  background: #fff;
+}
+/* 横竖共用相框。竖向仅对调外框宽高，角标和卡片文字不转动。 */
+.nc-art:has(> .portrait-frame:not(.turn-half)) {
+  width: 50%;
+  aspect-ratio: 1 / 2;
+  align-self: center;
+  flex: none;
+}
+.nd-art:has(> .portrait-frame:not(.turn-half)) {
+  width: 23.5%;
+  max-width: 110px;
+  aspect-ratio: 1 / 2;
+}
+.portrait-frame {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  container-type: size;
+}
+.portrait-frame.turn-half .note-photo { transform: rotate(180deg); }
+/* 按内框可用尺寸旋转扫描图，留出与横版相同的衬边。 */
+.portrait-frame:is(.turn-cw, .turn-ccw) .note-photo {
+  inset: 50% auto auto 50%;
+  width: 100cqh;
+  height: 100cqw;
+  transform: translate(-50%, -50%) rotate(var(--turn));
+}
+.turn-cw { --turn: 90deg; }
+.turn-ccw { --turn: -90deg; }
+/* 阿鲁巴原图中，直立纸币约占白色画布宽度的 22%。 */
+.portrait-frame.turn-natural .note-photo {
+  left: 50%;
+  width: min(200cqh, 440cqw);
+  transform: translateX(-50%);
+}
+.panel {
+  border: 1px solid #b49a64;
+  border-radius: 17px;
+  background: #fffdf7;
+  box-shadow: 0 3px 9px rgba(57,51,39,.13);
+}
+.panel h2 { border-bottom: 1px solid #e2d6b9; padding-bottom: 8px; }
+.sheet {
+  background: #fffdf7;
+  border-color: #b49a64;
+  border-width: 1px;
+  box-shadow: 0 -5px 22px rgba(43,45,91,.19);
+}
+.sheet-head, .sheet-foot { border-color: #dfd0ac; border-width: 1px; border-style: solid; }
+.sheet-head { border-top: 0; border-left: 0; border-right: 0; }
+.sheet-foot { border-bottom: 0; border-left: 0; border-right: 0; }
+.nd-art { border-color: #c3ad7c; }
+.field label { color: #505a70; }
+.empty { background: #fffdf7; border-color: #c4b89b; }
+:where(button, a, input, select, textarea, [tabindex]):focus-visible {
+  outline: 3px solid #376b9d;
+  outline-offset: 3px;
+}
+.chip-row:focus-within { padding-bottom: 6px; }
+@media (hover: none) {
+  .country-card:hover, .note-card:hover { transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}

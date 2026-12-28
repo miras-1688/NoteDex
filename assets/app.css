@@ -545,20 +545,13 @@ img.flag-img { object-fit: cover; background: #fff; display: block; }
   box-shadow: inset 0 0 0 2px #fff, inset 0 0 0 4px rgba(43, 45, 91, .16);
   align-items: stretch; justify-content: stretch;
 }
-.note-card.owned.has-photo .nc-art .note-photo,
-.nd-art.has-photo .note-photo {
+.note-card.owned.has-photo .nc-art > :is(.note-photo, .portrait-frame),
+.nd-art.has-photo > :is(.note-photo, .portrait-frame) {
   position: absolute; inset: 6px;
   width: calc(100% - 12px); height: calc(100% - 12px);
   border-radius: 9px; border: 2px solid var(--ink);
   object-fit: contain; background: #fff;
   box-shadow: 0 1px 0 rgba(255, 255, 255, .55);
-}
-.note-card.owned.has-photo .nc-art::before,
-.nd-art.has-photo::before {
-  content: "✦"; position: absolute; z-index: 3; left: 2px; bottom: -2px;
-  font-size: 10px; line-height: 1; color: #fff;
-  text-shadow: 1px 1px 0 var(--ink), -1px -1px 0 var(--ink), 1px -1px 0 var(--ink), -1px 1px 0 var(--ink);
-  pointer-events: none;
 }
 .note-card.owned.has-photo .nc-art::after,
 .nd-art.has-photo::after {
@@ -666,3 +659,17 @@ img.flag-img { object-fit: cover; background: #fff; display: block; }
 
 /* 屏幕阅读器专用标题 */
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+/* Keyboard access to the main content. */
+.skip-link {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 1000;
+  padding: 10px 16px;
+  background: #fff;
+  color: #2b2d5b;
+  border: 2px solid #2b2d5b;
+  border-radius: 8px;
+  transform: translateY(-160%);
+}
+.skip-link:focus { transform: translateY(0); }

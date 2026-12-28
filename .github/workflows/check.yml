@@ -1,0 +1,40 @@
+name: Check
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Check data and tests
+        run: |
+          node --check assets/app.js
+          node --check sw.js
+          node --check worker/src/index.js
+          npm run check
+          npm test
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Run isolated browser smoke test
+        shell: bash
+        run: |
+          python3 -m http.server 8899 --bind 127.0.0.1 > "$RUNNER_TEMP/notedex-server.log" 2>&1 &
+          google-chrome --headless=new --no-sandbox --disable-gpu --no-first-run --user-data-dir="$RUNNER_TEMP/notedex-chrome" --remote-debugging-port=9223 about:blank > "$RUNNER_TEMP/notedex-chrome.log" 2>&1 &
+          for i in {1..40}; do
+            if curl -fsS http://127.0.0.1:9223/json/version > /dev/null && curl -fsS http://127.0.0.1:8899/ > /dev/null; then break; fi
+            sleep 1
+          done
+          node tools/smoke.mjs
+        env:
+          SITE_URL: http://127.0.0.1:8899/

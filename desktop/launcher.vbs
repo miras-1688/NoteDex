@@ -1,39 +1,46 @@
-' NoteDex · 世界纸币图鉴 —— Windows 桌面启动器
-' 双击后以 Edge / Chrome 的「应用窗口」模式打开 NoteDex（像独立桌面 App，无地址栏），
-' 与浏览器共用存储，所以你的收藏记录、云同步登录状态都在。
-' 想改地址（例如改成自建的 GitHub Pages），改下面的 url 即可。
-'
-' 版本自动跟进：每次发版只需改仓库里的 sw.js（CACHE_NAME = "notedex-shell-vNN"），
-' 启动器会读取它并把 ?v=NN 拼到地址后面 —— 地址一变，应用窗口就会重新加载到最新版，
-' 不会停在旧缓存版本。
 Option Explicit
-
-Dim sh, fso, url, edge, chrome, scriptDir, swPath, ver, ts, re, col
+Dim sh, fso, scriptDir, serverFile, node, url, ver, swPath, ts, re, matches, i, edge, chrome
 Set sh = CreateObject("WScript.Shell")
 Set fso = CreateObject("Scripting.FileSystemObject")
-url = "https://miras-1688.github.io/NoteDex/"
-
-' 从 ../sw.js 读取当前版本号（notedex-shell-vNN）
-ver = ""
 scriptDir = fso.GetParentFolderName(WScript.ScriptFullName)
+serverFile = fso.BuildPath(scriptDir, "local-server.cjs")
+url = "http://127.0.0.1:18765/"
+ver = ""
 swPath = fso.BuildPath(scriptDir, "..\sw.js")
 If fso.FileExists(swPath) Then
   On Error Resume Next
-  ts = fso.OpenTextFile(swPath, 1).ReadAll()
+  Set ts = fso.OpenTextFile(swPath, 1)
+  Dim contents
+  contents = ts.ReadAll
+  ts.Close
   Set re = New RegExp
   re.Pattern = "notedex-shell-v([0-9]+)"
   re.IgnoreCase = True
-  Set col = re.Execute(ts)
-  If col.Count > 0 Then ver = col(0).SubMatches(0)
+  Set matches = re.Execute(contents)
+  If matches.Count > 0 Then ver = matches(0).SubMatches(0)
   On Error GoTo 0
 End If
 If ver <> "" Then url = url & "?v=" & ver
 
+Function Healthy()
+  Dim req
+  Healthy = False
+  On Error Resume Next
+  Set req = CreateObject("WinHttp.WinHttpRequest.5.1")
+  req.SetTimeouts 300, 300, 300, 500
+  req.Open "GET", "http://127.0.0.1:18765/__notedex_health", False
+  req.Send
+  If Err.Number = 0 Then
+    If req.Status = 200 And req.ResponseText = "notedex-local-v1" Then Healthy = True
+  End If
+  On Error GoTo 0
+End Function
+
 Function PickExe(paths)
-  Dim i, p
+  Dim j, p
   PickExe = ""
-  For i = 0 To UBound(paths)
-    p = sh.ExpandEnvironmentStrings(paths(i))
+  For j = 0 To UBound(paths)
+    p = sh.ExpandEnvironmentStrings(paths(j))
     If fso.FileExists(p) Then
       PickExe = p
       Exit Function
@@ -41,15 +48,29 @@ Function PickExe(paths)
   Next
 End Function
 
-edge = PickExe(Array( _
-  "%ProgramFiles(x86)%\Microsoft\Edge\Application\msedge.exe", _
-  "%ProgramFiles%\Microsoft\Edge\Application\msedge.exe", _
-  "%LocalAppData%\Microsoft\Edge\Application\msedge.exe"))
-chrome = PickExe(Array( _
-  "%ProgramFiles%\Google\Chrome\Application\chrome.exe", _
-  "%ProgramFiles(x86)%\Google\Chrome\Application\chrome.exe", _
-  "%LocalAppData%\Google\Chrome\Application\chrome.exe"))
+If Not Healthy() Then
+  node = PickExe(Array("%ProgramFiles%\nodejs\node.exe", "%ProgramFiles(x86)%\nodejs\node.exe", "%LocalAppData%\Programs\nodejs\node.exe"))
+  If node = "" Then
+    MsgBox "Node.js was not found. Please install Node.js or run desktop\local-server.cjs with Node.js.", 48, "NoteDex"
+    WScript.Quit 1
+  End If
+  If Not fso.FileExists(serverFile) Then
+    MsgBox "The local NoteDex server file is missing.", 48, "NoteDex"
+    WScript.Quit 1
+  End If
+  sh.Run """" & node & """ """ & serverFile & """", 0, False
+  For i = 1 To 30
+    WScript.Sleep 200
+    If Healthy() Then Exit For
+  Next
+  If Not Healthy() Then
+    MsgBox "Could not start NoteDex on port 18765. Check whether the port is in use.", 48, "NoteDex"
+    WScript.Quit 1
+  End If
+End If
 
+edge = PickExe(Array("%ProgramFiles(x86)%\Microsoft\Edge\Application\msedge.exe", "%ProgramFiles%\Microsoft\Edge\Application\msedge.exe", "%LocalAppData%\Microsoft\Edge\Application\msedge.exe"))
+chrome = PickExe(Array("%ProgramFiles%\Google\Chrome\Application\chrome.exe", "%ProgramFiles(x86)%\Google\Chrome\Application\chrome.exe", "%LocalAppData%\Google\Chrome\Application\chrome.exe"))
 If edge <> "" Then
   sh.Run """" & edge & """ --app=" & url & " --window-size=1180,900", 1, False
 ElseIf chrome <> "" Then

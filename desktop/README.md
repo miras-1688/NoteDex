@@ -1,14 +1,19 @@
 # NoteDex 桌面启动器（Windows）
 
-双击 `launcher.vbs`（或桌面上的 **NoteDex** 快捷方式），会用 Edge / Chrome 的「应用窗口」模式打开 NoteDex 在线版——没有地址栏和标签页，像独立桌面 App，任务栏可固定。
+双击 `launcher.vbs` 或桌面上的 NoteDex 快捷方式，会启动本地项目并用 Edge / Chrome 的应用窗口打开。
 
-- 使用系统默认浏览器配置，和网页版共享收藏数据与云同步登录。
-- 没装 Edge / Chrome 时自动退回默认浏览器打开。
-- 想改成自己部署的地址：编辑 `launcher.vbs` 里的 `url`。
-- 手动做快捷方式：右键 `launcher.vbs` → 发送到 → 桌面快捷方式，再在属性里把图标改成 `NoteDex.ico`。
+## 本地运行
 
-## 版本自动更新
+- 需要 Node.js。启动器会查找常见安装路径中的 `node.exe`。
+- 本地地址为 `http://127.0.0.1:18765/`，服务只监听本机。首次启动后服务会在后台运行，关闭窗口不会停止服务。
+- 本地地址和 GitHub Pages 使用不同的浏览器存储。已有收藏可先在网页版导出，再在本地版导入。云同步需要服务端支持当前版本。
+- 修改项目文件后重新打开页面即可查看。若仍看到旧样式，先刷新页面。
+- 如果没有 Edge / Chrome，启动器会尝试使用系统默认浏览器。
 
-- `launcher.vbs` 每次启动都会读取仓库根目录 `sw.js` 里的 `SHELL_VERSION`（`notedex-shell-vNN`），自动把地址打开成 `https://miras-1688.github.io/NoteDex/?v=NN`。
-- 所以每次发版只要按流程改了 `sw.js` 的版本号，桌面启动器就跟着"换新地址"——应用窗口会直接加载最新版，不会停在旧缓存；无需重新创建快捷方式（桌面 NoteDex 快捷方式指向的就是本目录的 `launcher.vbs`）。
-- 如果 `sw.js` 读不到（例如只拷走了 launcher），就退回不带参数的原始地址。
+## 在线版
+
+在线版地址为 https://miras-1688.github.io/NoteDex/ 。在线版随 GitHub Pages 发布更新，本地修改不会自动发布。
+
+## 手动启动
+
+在项目根目录执行 `node desktop/local-server.cjs`，然后打开本地地址。按 Ctrl+C 停止手动启动的服务。
